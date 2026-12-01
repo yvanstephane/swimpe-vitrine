@@ -5,7 +5,7 @@
   "use strict";
 
   var DATA = { maj: "", offres: [] };
-  var state = { type: "tout", pays: "tout", ville: "tout", domaine: "tout", publication: "tout", selection: null, coches: {}, page: 1 };
+  var state = { q: "", type: "tout", pays: "tout", ville: "tout", domaine: "tout", publication: "tout", selection: null, coches: {}, page: 1 };
   var CONTACT_EMAIL = "contact@swimpe.com";
   var PAR_PAGE = 5;
 
@@ -96,7 +96,14 @@
     }
     return true;
   }
+  function sansAccents(s) { try { return String(s).normalize("NFD").replace(/[\u0300-\u036f]/g, ""); } catch (e) { return String(s); } }
+  function texteOffre(o) { return sansAccents([o.titre, o.organisation, o.ville, o.pays, o.domaine].filter(Boolean).join(" ")).toLowerCase(); }
   function passe(o, sauf) {
+    if (state.q) {
+      var mots = sansAccents(state.q).toLowerCase().split(/\s+/).filter(Boolean);
+      var tx = texteOffre(o);
+      for (var k = 0; k < mots.length; k++) { if (tx.indexOf(mots[k]) < 0) return false; }
+    }
     var cles = ["type", "pays", "ville", "domaine"];
     for (var i = 0; i < cles.length; i++) {
       var c = cles[i];
@@ -336,7 +343,8 @@
     b.innerHTML = esc(txt) + " \u2715";
     b.setAttribute("aria-label", "Retirer le filtre " + txt);
     b.addEventListener("click", function () {
-      state[cle] = "tout";
+      if (cle === "q") { state.q = ""; var i = $("#of-q"); if (i) i.value = ""; }
+      else state[cle] = "tout";
       if (cle === "pays") state.ville = "tout";
       if (cle === "type") state.domaine = "tout";
       state.page = 1; rendre();
@@ -348,12 +356,19 @@
   function rendreColle() {
     var z = $("#of-colle"); if (!z) return;
     z.innerHTML = "";
-    var b = el("button", "of-colle-btn"); b.type = "button"; b.textContent = "\u2630 Filtres";
+    var pano = $("#of-panneau");
+    var ouvert = pano && !pano.hidden;
+    var b = el("button", "of-colle-btn"); b.type = "button";
+    b.textContent = "\u2630 Filtres " + (ouvert ? "\u25B4" : "\u25BE");
+    b.setAttribute("aria-expanded", ouvert ? "true" : "false");
     b.addEventListener("click", function () {
-      var t = $("#of-fmenus");
-      if (t) window.scrollTo({ top: Math.max(0, t.getBoundingClientRect().top + window.pageYOffset - 70), behavior: "smooth" });
+      var t = $("#of-panneau"); if (!t) return;
+      t.hidden = !t.hidden;
+      rendreColle();
+      if (!t.hidden) window.scrollTo({ top: Math.max(0, t.getBoundingClientRect().top + window.pageYOffset - 70), behavior: "smooth" });
     });
     z.appendChild(b);
+    if (state.q) z.appendChild(pastille("\u00ab " + state.q + " \u00bb", "q"));
     var TYPES_LIB = { emploi: "Emploi", stage: "Stage", volontariat: "Volontariat", concours: "Concours", competition: "Comp\u00e9tition", formation: "Formations" };
     if (state.type !== "tout") z.appendChild(pastille(TYPES_LIB[state.type] || state.type, "type"));
     if (state.pays !== "tout") z.appendChild(pastille(state.pays, "pays"));
@@ -377,6 +392,11 @@
   }
 
   function brancherMenu() {
+    var champQ = $("#of-q");
+    if (champQ) champQ.addEventListener("input", function () {
+      state.q = this.value.trim(); state.page = 1;
+      rendreFiltres(); rendreColle(); rendreListe();
+    });
     var b = $("#btn-menu");
     if (b) b.addEventListener("click", function () {
       var m = $("#menu"); if (!m) return; var o = m.classList.toggle("open"); this.setAttribute("aria-expanded", o);
