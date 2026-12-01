@@ -18,13 +18,14 @@ var extras=[];var ar=String(champ('arnaque')||'');if(ar.indexOf('Oui')>=0)extras
 var duree=String(champ('combien')||'');if(duree.indexOf('6 mois')>=0||duree.indexOf('pas encore')>=0)extras.push('Chercher longtemps sans l\u00e2cher, c\u2019est la preuve d\u2019une vraie pers\u00e9v\u00e9rance.');
 if(p.indexOf('Employeur')<0)extras.push('La volont\u00e9, tu l\u2019as \u2014 Swimpe arrive pour te tenir la main, \u00e9tape par \u00e9tape. Garde espoir : ton prochain pas est plus proche que tu ne le penses.');
 return{titre:titre,textes:[phrase].concat(extras)}}
-function finish(){enregistrer();var r=resultat();var c=document.getElementById('res-carte');if(c)c.textContent=r.titre;var x=document.getElementById('res-texte');if(x){x.innerHTML='';r.textes.forEach(function(t){var pe=document.createElement('p');pe.textContent=t;x.appendChild(pe)})}document.getElementById('survey').classList.add('hidden');document.getElementById('done').classList.remove('hidden')}
+var resultatCourant=null;function finish(){enregistrer();var r=resultat();resultatCourant=r;var c=document.getElementById('res-carte');if(c)c.textContent=r.titre;var x=document.getElementById('res-texte');if(x){x.innerHTML='';r.textes.forEach(function(t){var pe=document.createElement('p');pe.textContent=t;x.appendChild(pe)})}document.getElementById('survey').classList.add('hidden');document.getElementById('done').classList.remove('hidden')}
 function downloadAnswers(){let data=questions.map((q,i)=>({question:q[0],reponse:responses[i]||''}));let blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='reponses-swimpe-survey.json';a.click();URL.revokeObjectURL(a.href)}
 function restart(){index=0;responses=Array(questions.length).fill(null);document.getElementById('done').classList.add('hidden');document.getElementById('survey').classList.remove('hidden');render()}
 
+function partager(){var r=resultatCourant||resultat();var texte='J\u2019ai fait le quiz Swimpe et mon r\u00e9sultat, c\u2019est : '+r.titre+' ! Fais le test toi aussi \ud83d\udc49 https://swimpe.com/avis';if(navigator.share){navigator.share({text:texte}).catch(function(){})}else{window.open('https://wa.me/?text='+encodeURIComponent(texte),'_blank')}}
 /* Relier les boutons fixes depuis le fichier (la CSP interdit onclick= dans la page) */
 function wireSondage(){
-  var liens={begin:begin,back:back,next:next,download:downloadAnswers,restart:restart};
+  var liens={begin:begin,back:back,next:next,download:downloadAnswers,restart:restart,share:partager};
   for(var id in liens){(function(el,fn){if(el)el.addEventListener('click',fn);})(document.getElementById(id),liens[id]);}
 }
 if(document.readyState!=='loading')wireSondage();else document.addEventListener('DOMContentLoaded',wireSondage);
