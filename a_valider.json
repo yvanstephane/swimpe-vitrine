@@ -19,6 +19,38 @@
       "alerte_arnaque_probable": true
     },
     {
+      "sujet": "Neuberger recrute un responsable pour sa gestion assurantielle à l'international - Citywire",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-01",
+      "liens": [
+        {
+          "lien": "https://citywire.com/fr/news/neuberger-recrute-un-responsable-pour-sa-gestion-assurantielle-à-l-international/a2504553",
+          "domaine": "citywire.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : citywire.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Netflix a raté Warner Bros mais recrute ses patrons du cinéma : De Luca et Abdy auront leur ...",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-01",
+      "liens": [
+        {
+          "lien": "https://fr.martincid.com/cinema/netflix-michael-de-luca-pamela-abdy-nouveau-label-cinema/",
+          "domaine": "fr.martincid.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : fr.martincid.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
       "sujet": "Lift recrute Alix Baron, ex-Publicis Media, en directrice conseil - The Media Leader FR",
       "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
       "recu_le": "2026-11-30",
@@ -32,6 +64,22 @@
       "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
       "diagnostic": [
         "🟡 domaine inconnu : fr.themedialeader.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Pochettino promete evolução do Man United: 'Ela vai aparecer' - OneFootball",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-11-30",
+      "liens": [
+        {
+          "lien": "https://onefootball.com/fr/video/pochettino-promete-evolucao-do-man-united-ela-vai-aparecer-43873299",
+          "domaine": "onefootball.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : onefootball.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
       ]
     },
     {
@@ -277,22 +325,6 @@
       ]
     },
     {
-      "sujet": "EmploisCI on X: \" PHOENIX CONSULTING GROUP CÔTE D'IVOIRE RECRUTE",
-      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
-      "recu_le": "2026-11-30",
-      "liens": [
-        {
-          "lien": "https://x.com/EmploisCi/status/2127381015379218924",
-          "domaine": "x.com"
-        }
-      ],
-      "statut": "a_valider",
-      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
-      "diagnostic": [
-        "🟡 domaine inconnu : x.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
-      ]
-    },
-    {
       "sujet": "EmploisCI on X: \" AGL CÔTE D'IVOIRE (AFRICA GLOBAL LOGISTICS) RECRUTE",
       "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
       "recu_le": "2026-11-30",
@@ -306,38 +338,6 @@
       "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
       "diagnostic": [
         "🟡 domaine inconnu : x.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
-      ]
-    },
-    {
-      "sujet": "OpenAI recrute un avocat, jusqu'à 315 000 dollars de salaire | Brief IA",
-      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
-      "recu_le": "2026-11-30",
-      "liens": [
-        {
-          "lien": "https://www.briefia.fr/article/openai-recrute-un-avocat-jusqu-a-315-000-dollars-de-salaire",
-          "domaine": "briefia.fr"
-        }
-      ],
-      "statut": "a_valider",
-      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
-      "diagnostic": [
-        "🟡 domaine inconnu : briefia.fr — à vérifier UNE fois puis ajouter à domaines_confiance.json"
-      ]
-    },
-    {
-      "sujet": "PME africaines : à Abidjan , la BAD et la BERD mobilisent les acteurs autour d'une coalition ...",
-      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
-      "recu_le": "2026-11-30",
-      "liens": [
-        {
-          "lien": "https://guineelive.com/2026/11/30/pme-africaines-a-abidjan-la-bad-et-la-berd-mobilisent-les-acteurs-autour-dune-coalition-tournee-vers-laction/",
-          "domaine": "guineelive.com"
-        }
-      ],
-      "statut": "a_valider",
-      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
-      "diagnostic": [
-        "🟡 domaine inconnu : guineelive.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
       ]
     },
     {
@@ -955,6 +955,22 @@
       ]
     },
     {
+      "sujet": "Recrutement Côte d´ivoire : Commercial, vente - Profil CV N° 1798083 - Bac+4 - Emploi.ci",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-01",
+      "liens": [
+        {
+          "lien": "https://www.emploi.ci/recrutement-cote-ivoire-cv/1798083",
+          "domaine": "emploi.ci"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : emploi.ci — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
       "sujet": "Côte d'Ivoire -AIP/ Le gouvernement mise sur la formation et la recherche pour développer le ...",
       "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
       "recu_le": "2026-12-01",
@@ -984,6 +1000,22 @@
       "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
       "diagnostic": [
         "🟡 domaine inconnu : aip.ci — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Côte d'Ivoire : plus de 4,7 milliards de dollars prévus pour le Programme Jeunesse 2026-2030",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-01",
+      "liens": [
+        {
+          "lien": "https://french.xinhuanet.com/20261201/a61a17580d3d435e8a0cab79bc2f69bc/c.html",
+          "domaine": "french.xinhuanet.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : french.xinhuanet.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
       ]
     },
     {
@@ -1224,39 +1256,6 @@
       "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
       "diagnostic": [
         "🟡 domaine inconnu : fr.apanews.net — à vérifier UNE fois puis ajouter à domaines_confiance.json"
-      ]
-    },
-    {
-      "sujet": "Fondation Orange : des projets éducatifs qui donnent une chance à chacun",
-      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
-      "recu_le": "2026-11-30",
-      "liens": [
-        {
-          "lien": "https://www.orange.com/fr/nos-actualites/fondation-orange-des-projets-educatifs-qui-donnent-une-chance-chacun",
-          "domaine": "orange.com"
-        }
-      ],
-      "statut": "a_valider",
-      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
-      "diagnostic": [
-        "🔴 orange.com ressemble au domaine officiel orange.ci — sosie probable, NE PAS diffuser"
-      ],
-      "alerte_arnaque_probable": true
-    },
-    {
-      "sujet": "La Banque africaine de développement investit 10 millions d'euros dans Scanning Systems ...",
-      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
-      "recu_le": "2026-11-30",
-      "liens": [
-        {
-          "lien": "https://www.afdb.org/fr/news-and-events/press-releases/banque-africaine-developpement-investit-10-99030",
-          "domaine": "afdb.org"
-        }
-      ],
-      "statut": "a_valider",
-      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
-      "diagnostic": [
-        "🟡 afdb.org est officiel mais la page n'a pas répondu (403 Client Error: Forbidden for url: https://www.afdb.org/fr/news-and-events/press-releases/banque-africaine-developpement-investit-10-99030)"
       ]
     },
     {
@@ -1549,6 +1548,71 @@
       ]
     },
     {
+      "sujet": "Bourse : Coris Bank Côte d'Ivoire signe une offre publique de vente éclair - Forbes Afrique",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-01",
+      "liens": [
+        {
+          "lien": "https://forbesafrique.com/bourse-coris-bank-cote-divoire-signe-une-offre-publique-de-vente-eclair/",
+          "domaine": "forbesafrique.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : forbesafrique.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "La Directrice du Centre national de la Fonction publique locale et de la Formation mise sur ...",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-01",
+      "liens": [
+        {
+          "lien": "https://lesoleil.sn/actualites/la-directrice-du-centre-national-de-la-fonction-publique-locale-et-de-la-formation-mise-sur-des-ressources-humaines-de-qualite/",
+          "domaine": "lesoleil.sn"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : lesoleil.sn — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Sénégal : un four solaire à Ndoyombouth et une formation à la cuisson solaire à Dakar",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-01",
+      "liens": [
+        {
+          "lien": "https://www.atlascuisinesolaire.com/fr/senegal-un-four-solaire-a-ndoyombouth-et-une-formation-a-la-cuisson-solaire-a-dakar/",
+          "domaine": "atlascuisinesolaire.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : atlascuisinesolaire.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Retour en images Tournée économique dans le Sénégal oriental Le projet PISTE au cœur ...",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-01",
+      "liens": [
+        {
+          "lien": "https://www.facebook.com/MEFPAIdirectionemploi/posts/retour-en-images-tournée-économique-dans-le-sénégal-oriental-le-projet-piste-au/1470369818619728/",
+          "domaine": "facebook.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🔴 facebook.com ressemble au domaine officiel facebook.com/business/learn — sosie probable, NE PAS diffuser"
+      ],
+      "alerte_arnaque_probable": true
+    },
+    {
       "sujet": "Sénégal : le président n'écarte pas une dissolution de l'Assemblée nationale - Boursorama",
       "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
       "recu_le": "2026-11-30",
@@ -1578,6 +1642,22 @@
       "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
       "diagnostic": [
         "🟡 domaine inconnu : dakaractu.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Remaniement : La décision catégorique de Bassirou Diomaye Faye pour le gouvernement",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-11-30",
+      "liens": [
+        {
+          "lien": "https://www.senenews.com/actualites/remaniement-la-decision-categorique-de-bassirou-diomaye-faye-pour-le-gouvernement_608094.html",
+          "domaine": "senenews.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : senenews.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
       ]
     },
     {
@@ -1754,6 +1834,87 @@
       "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
       "diagnostic": [
         "🟡 domaine inconnu : africafoot.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "EmploisCI on X: \" PHOENIX CONSULTING GROUP CÔTE D'IVOIRE RECRUTE",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-11-30",
+      "liens": [
+        {
+          "lien": "https://x.com/EmploisCi/status/2127381015379218924",
+          "domaine": "x.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : x.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "OpenAI recrute un avocat, jusqu'à 315 000 dollars de salaire | Brief IA",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-11-30",
+      "liens": [
+        {
+          "lien": "https://www.briefia.fr/article/openai-recrute-un-avocat-jusqu-a-315-000-dollars-de-salaire",
+          "domaine": "briefia.fr"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : briefia.fr — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "PME africaines : à Abidjan , la BAD et la BERD mobilisent les acteurs autour d'une coalition ...",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-11-30",
+      "liens": [
+        {
+          "lien": "https://guineelive.com/2026/11/30/pme-africaines-a-abidjan-la-bad-et-la-berd-mobilisent-les-acteurs-autour-dune-coalition-tournee-vers-laction/",
+          "domaine": "guineelive.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : guineelive.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Fondation Orange : des projets éducatifs qui donnent une chance à chacun",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-11-30",
+      "liens": [
+        {
+          "lien": "https://www.orange.com/fr/nos-actualites/fondation-orange-des-projets-educatifs-qui-donnent-une-chance-chacun",
+          "domaine": "orange.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🔴 orange.com ressemble au domaine officiel orange.ci — sosie probable, NE PAS diffuser"
+      ],
+      "alerte_arnaque_probable": true
+    },
+    {
+      "sujet": "La Banque africaine de développement investit 10 millions d'euros dans Scanning Systems ...",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-11-30",
+      "liens": [
+        {
+          "lien": "https://www.afdb.org/fr/news-and-events/press-releases/banque-africaine-developpement-investit-10-99030",
+          "domaine": "afdb.org"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 afdb.org est officiel mais la page n'a pas répondu (403 Client Error: Forbidden for url: https://www.afdb.org/fr/news-and-events/press-releases/banque-africaine-developpement-investit-10-99030)"
       ]
     },
     {
