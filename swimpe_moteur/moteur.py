@@ -2119,6 +2119,17 @@ def main():
     charger_sites_suivis(config)  # ajoute les sites « Suivre ce site » de l'app (si secret présent)
     res = executer(config)
     a_valider = res.pop("_a_valider", [])
+    # Pages qui ne sont pas des offres d'emploi (revues de presse, commentaires,
+    # récapitulatifs multi-offres, articles d'info) : jamais publiées.
+    re_pas_offre = re.compile(
+        r"^(revue de presse|commentaires? sur|informations? |annales? |my applications$)"
+        r"|grand r[ée]capitulatif|r[ée]capitulatif (du|des)|s[ée]lection des offres|à l[’']honneur",
+        re.I)
+    avant_po = len(res["offres"])
+    res["offres"] = [o for o in res["offres"] if not re_pas_offre.search((o.get("titre") or "").strip())]
+    if avant_po != len(res["offres"]):
+        print("  − %d page(s) qui ne sont pas des offres (revue de presse, récapitulatif…) retirée(s)."
+              % (avant_po - len(res["offres"])))
     # offres écartées à la main par l'admin : on ne les publie plus jamais
     ecartees = charger_ecartees()
     if ecartees:
