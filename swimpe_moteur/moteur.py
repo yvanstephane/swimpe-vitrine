@@ -1327,6 +1327,9 @@ def map_concours(htmltexts, source, pays_cibles=None):
         href = a.get("href") if a.has_attr("href") else ""
         if not titre or not href or len(titre) < long_min:
             continue
+        # Titre de RUBRIQUE (« Ouvertures Concours », « Résultats »…) = une page-liste, pas une offre.
+        if re.match(r"^(ouvertures?\s+(des\s+)?concours|concours|avis|r[ée]sultats?(\s+(des\s+)?concours)?|actualit[ée]s?|communiqu[ée]s?)\s*\.{0,3}$", titre, re.I):
+            continue
         if href.strip() in ("", "#") or href.strip().startswith(("#", "javascript:", "mailto:", "tel:")):
             continue
         # bruit de menu/pied de page — sauf si c'est clairement un avis (PDF ou titre fort)
