@@ -283,15 +283,33 @@ def ocr_image(contenu):
 
 
 def domaine_officiel_sur_entete(texte, confiance):
-    """Site imprimé sur l'en-tête -> domaine de confiance. Tolère UNE lettre d'OCR
-    fausse (ex. « univ-bertoua.em » lu pour univ-bertoua.cm), jamais un relais."""
-    for d in re.findall(r"(?:https?://)?(?:www\.)?([a-z0-9][a-z0-9.-]+\.[a-z]{2,})", _sans_accents(texte)):
-        if est_relais(d):
+    """Site imprimé sur l'en-tête -> domaine de confiance. Tolère les lettres d'OCR
+    fausses (« uniy-bertoua.em » lu pour univ-bertoua.cm : 1 faute sur un domaine court,
+    2 sur un domaine long), jamais un relais. À défaut de site, reconnaît l'ORGANISME
+    par son nom sur l'en-tête (« University of Bamenda » -> uniba.cm)."""
+    tn = _sans_accents(texte)
+    confiance = confiance or {}
+    for brut in re.findall(r"(?:https?://)?(?:www\.)?([a-z0-9][a-z0-9.-]+\.[a-z]{2,})", tn):
+        parts = brut.strip(".").split(".")
+        # « avww.uniy-bertoua.em » : on essaie aussi sans les premiers morceaux (déchets d'OCR)
+        for d in [".".join(parts[i:]) for i in range(0, max(1, len(parts) - 1))]:
+            if est_relais(d) or d.count(".") < 1:
+                continue
+            if d in confiance or any(d.endswith("." + c) for c in confiance):
+                return d
+            for c in confiance:
+                if est_relais(c) or len(c) < 8:
+                    continue
+                tol = 2 if len(c) >= 12 else 1
+                if _lev(d, c) <= tol:
+                    return c
+    # nom de l'organisme sur l'en-tête (étiquette du domaine de confiance)
+    for c, etiquette in confiance.items():
+        if est_relais(c):
             continue
-        if d in (confiance or {}) or any(d.endswith("." + c) for c in (confiance or {})):
-            return d
-        for c in (confiance or {}):
-            if len(c) >= 8 and _lev(d, c) <= 1 and not est_relais(c):
+        nom = _sans_accents((etiquette or "").split("—")[0].split("(")[0]).strip()
+        for variante in {nom, nom.replace("universite de", "university of"), nom.replace("university of", "universite de")}:
+            if len(variante) >= 12 and variante in tn:
                 return c
     return ""
 
