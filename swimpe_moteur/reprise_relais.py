@@ -139,7 +139,7 @@ def main():
     if ecartees:
         lignes.append("insert into offres_ecartees (source_url, postuler_valeur, titre) values " + ",\n  ".join(
             "(%s,%s,%s)" % (sql_txt(e.get("source_url")), sql_txt(e.get("postuler_valeur")), sql_txt(e.get("titre")))
-            for e in ecartees) + ";")
+            for e in ecartees) + " on conflict (source_url) do nothing;")
         lignes.append("delete from offres_locales where id in (%s);" % ",".join(sql_txt(e["id"]) for e in ecartees))
     lignes.append("commit;")
     open(os.path.join(DOSSIER, "reprise.sql"), "w", encoding="utf-8").write("\n".join(lignes) + "\n")
