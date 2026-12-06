@@ -1,6 +1,131 @@
 {
  "publiees": [
   {
+   "id": "cameroondesks_rss-02fad0c8f6",
+   "domaine_swimpe": "local",
+   "type": "emploi",
+   "titre": "Hilton",
+   "organisation": "",
+   "pays": "Cameroun",
+   "ville": "",
+   "domaine": "",
+   "description": "Hilton const HASHBANG_REGEX = /\\/?#\\/(job|requisitions|jobs)\\//; if (window.location.href.match(HASHBANG_REGEX)) { window.location.replace(window.location.href.replace(HASHBANG_REGEX, '/$1/')); } /* Styles ported over from original instance */ .apply-flow-block__form-list .input-row input[name=\"middleNames\"] { display: none; } .apply-flow-block__form-list .input-row label[for^=\"middleNames-\"] { display: none; } .apply-flow-block__form-list .input-row input[name=\"addressLine3\"] { display: none; } .apply-flow-block__form-list .input-row label[for^=\"addressLine3-\"] { display: none; } .apply-flow-block__form-list .input-row input[name=\"addlAddressAttribute4\"] { display: none; } .apply-flow-block__form-list .input-row label[for^=\"addlAddressAttribute4-\"] { display: none; } /* Roots / Variables */ :root { --hc-color--black: #000; --hc-color--white: #fff; --hc-color--offwhite-100: #fbf9f9; --hc-color--offwhite-200: #f0e9e6; --hc-color--offwhite-300: #e8ddd9; --hc-color--darkblue: #002f61; --hc-color--turquoise: #007293; --hc-color--teal: #06937E; --hc-color--green: #6BB030; --hc-color--bright-blue: #009cde; --hc-color--darker-blue: #002144; --hc-color--bright-green: #00ab9a; --hc-color--dark-green: #00567d; --hc-color--bright-purple: #c028b9; --hc-color--dark-purple: #601e7c; --hc-color--neutral-100: #f1f2f4; --hc-color--neutral-200: #e0e3e6; --hc-color--neutral-300: #bec4cb; --hc-color--neutral-400: #99a3ad; --hc-color--neutral-500: #727d88; --hc-color--neutral-600: #4d5660; --hc-color--neutral-700: #303840; --hc-color--neutral-800: #1b2127; --hc-color--neutral-900: #0c1217; --hc-color--headline: var(--hc-color--darkblue); --hc-color--text: var(--hc-color--neutral-600); --hc-color--label: var(--hc-color--black); --oj-html-font-family: var(--hc-font--body) !important; --hc-font--headline: \"Hilton Serif\", serif; --hc-font--body: \"Hilton Sans\", sans-serif; } @font-face { font-family: \"Hilton Sans\"; font-weight: 100 900; src: url(\"https://jobs-editor.hilton.com/wp-content/themes/hiltoncareers/assets/static/font/HiltonSansVF_W_Wght.woff2\") format(\"woff2-variations\"); src: url(\"https://jobs-editor.hilton.com/wp-content/themes/hiltoncareers/assets/static/font/HiltonSansVF_W_Wght.woff2\") format(\"woff2\") tech(\"variations\"); } /* Fonts */ @font-face { font-family: \"Hilton Serif\"; font-weight: 300; font-style: normal; src: url(\"https://jobs-editor.hilton.com/wp-content/themes/hiltoncareers/assets/static/font/HiltonSerif-Light.woff2\") format(\"woff2\"), url(\"https://jobs-edit…",
+   "comment_postuler": {
+    "mode": "lien",
+    "valeur": "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/231819"
+   },
+   "publie_le": "2026-12-04",
+   "expire_le": "2026-12-19",
+   "verifie": true,
+   "source_url": "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/231819",
+   "source_domaine": "efet.fa.us2.oraclecloud.com",
+   "methode_verif": "auto",
+   "verifie_le": "2026-12-06",
+   "ajoute_par": "veille-auto",
+   "profil_international": false,
+   "lien_relais": "https://www.cameroondesks.com/2026/11/recrutement-lhotel-hilton-yaounde-novembre-job.html"
+  },
+  {
+   "id": "cameroondesks_rss-be3a7f85e9",
+   "domaine_swimpe": "local",
+   "type": "concours",
+   "titre": "Concours ISAGO 2026",
+   "organisation": "MINESUP (Cameroun)",
+   "pays": "Cameroun",
+   "ville": "",
+   "domaine": "",
+   "description": "Portant Télécharger la décision portant ouverture du concours d’entrée en Quatrième année, (Cycle M, Ingénieur Halieute, Aquaculture) à l’Institut Supérieur d’Agriculture et de Gestion (ISAGO) d’Obala, au titre de l’année académique 2026-2027. Concours-en-4e-annee-a-lISAGO-sous-tutelle-de-lENSAH Lire aussi: Résultats Concours ENEF 2024 - École des Eaux et Forêts Lire aussi: Liste des Résultats des Examens Officiels et Concours Disponibles au Cameroun Réussir son concours des Grandes Ecoles: Préparation avec Intelligentsia Corporation ! Consulter la liste des concours actuellement au Cameroun (adsbygoogle = window.adsbygoogle || []).push({}); Plus d'information dans le groupe Telegram Suivez la chaîne Cameroon Desk sur WhatsApp pour plus d'informations",
+   "comment_postuler": {
+    "mode": "lien",
+    "valeur": "https://www.minesup.gov.cm/wp-content/uploads/2026/12/Concours-en-4e-annee-a-lISAGO-sous-tutelle-de-lENSAHV.pdf"
+   },
+   "publie_le": "2026-12-04",
+   "expire_le": "2026-12-19",
+   "verifie": true,
+   "source_url": "https://www.minesup.gov.cm/wp-content/uploads/2026/12/Concours-en-4e-annee-a-lISAGO-sous-tutelle-de-lENSAHV.pdf",
+   "source_domaine": "minesup.gov.cm",
+   "methode_verif": "auto",
+   "verifie_le": "2026-12-06",
+   "ajoute_par": "veille-auto",
+   "profil_international": false,
+   "lien_relais": "https://www.cameroondesks.com/2024/06/oncours-ish-2024.html"
+  },
+  {
+   "id": "cameroondesks_rss-6d15724b7d",
+   "domaine_swimpe": "local",
+   "type": "emploi",
+   "titre": "Recrutement Coordinator, Programmes – IFRC (Croix-Rouge) novembre 2027",
+   "organisation": "FICR (Fédération internationale des sociétés de la Croix-Rouge)",
+   "pays": "Cameroun",
+   "ville": "",
+   "domaine": "",
+   "description": "Coordinator, Programmes (Yaounde, Cameroon) Job Purpose The Programmes Coordinator (PC) will also provide technical support to the respective functional Departments and Teams of the four National Societies. Under the guidance of the HOD, the H&PC will consult with the NSs leadership specially SG and Programs Heads of the NSS , counterparts of Red Cross Red Crescent (RC/RC) Movement partners and external stakeholders, including local authorities, NGOs, UN agencies,. While carrying the responsibilities under this role, the PC liaises closely with the IFRC Africa Regional Office’s technical units. The Programmes Coordinator must play key roles in advancing implementation of Agenda for Renewal (AfR, 2.0), the Way of Working (WoW) and providing robust support to the 4 NSS in implementing National Society Investment Framework, regular monitoring of NSIF-Dashboard and other key NSD activities in an integrated programming manner. The Programmes Coordinator will be member of, and participate in wider Africa Regional Health, Disasters, Climate and Crises (HDCC) and other technical departmental meetings, and resource groups as needed. The role will contribute to technical and strategic alignment and harmony in health and care regionally as well as globally through the coordination platforms, and unified planning processes. The Programmes Coordinator oversees and guides all programmes, projects and emergency operations focusing on supporting, assisting, and advising programme/project sta",
+   "comment_postuler": {
+    "mode": "lien",
+    "valeur": "https://careers.ifrc.org/lumesse_jobdescription.html?jobId=162349"
+   },
+   "publie_le": "2026-12-02",
+   "expire_le": "2026-12-13",
+   "verifie": true,
+   "source_url": "https://careers.ifrc.org/lumesse_jobdescription.html?jobId=162349",
+   "source_domaine": "careers.ifrc.org",
+   "methode_verif": "auto",
+   "verifie_le": "2026-12-06",
+   "ajoute_par": "veille-auto",
+   "profil_international": false,
+   "lien_relais": "https://www.cameroondesks.com/2026/12/recrutement-coordinator-programmes-ifrc-croix-rouge-novembre-job.html"
+  },
+  {
+   "id": "cameroondesks_rss-dcd89fb211",
+   "domaine_swimpe": "local",
+   "type": "emploi",
+   "titre": "National Security Risk Management Advisor - GIZ-Kamerun",
+   "organisation": "",
+   "pays": "Cameroun",
+   "ville": "",
+   "domaine": "",
+   "description": "National Security Risk Management Advisor - GIZ-Kamerun :root { --color-default: #BE0700; } window.careers = {\"features\":{\"acpi18n\":true,\"llm_link_header_enabled\":true,\"prerender\":true,\"recaptcha\":false,\"site_editor_copilot_enabled\":false,\"smartSEODescription\":true,\"talentPoolToggleOnACPSave\":true,\"surveys\":false,\"featured-postings\":true,\"wjb_acp_turnstile_captcha_enabled\":true,\"wjb_google_drive_upload_enabled\":false},\"dimensions\":{\"i18n\":false,\"advanced\":true,\"hasCustomDomain\":false,\"cookieConsentDisabled\":false},\"config\":{\"turnstileWidgetSiteKey\":\"0x4AAAAAAAVY8hH3nz6RxaK0\"}}; .loader { display: -ms-flexbox; display: flex; margin: 0 auto; height: 100%; width: 100%; min-height: 360px; -ms-flex-align: center; align-items: center; -ms-flex-pack: center; justify-content: center; } .inner { display: block; width: 100px; height: 100px; position: relative; -webkit-transform: rotateZ(45deg); transform: rotateZ(45deg); will-change: auto; } .cube { float: left; width: 50%; height: 50%; position: relative; -webkit-transform: scale(1.1); transform: scale(1.1); } .cube:before { content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 100%; background-color: #00665b; background-color: var(--color-default, #00665b); -webkit-animation: unfold 2.4s infinite linear both; animation: unfold 2.4s infinite linear both; -webkit-transform-origin: 100% 100%; transform-origin: 100% 100%; } .second { -webkit-transform: scale(1.1) rotateZ(90deg); transform: scale(1.1) rotateZ(90deg); } .second:before { -webkit-animation-delay: 0.3s; animation-delay: 0.3s; } .third { -webkit-transform: scale(1.1) rotateZ(270deg); transform: scale(1.1) rotateZ(270deg); } .third:before { -webkit-animation-delay: 0.9s; animation-delay: 0.9s; } .fourth { -webkit-transform: scale(1.1) rotateZ(180deg); transform: scale(1.1) rotateZ(180deg); } .fourth:before { -webkit-animation-delay: 0.6s; animation-delay: 0.6s; } @-webkit-keyframes unfold { 0%, 10% { -webkit-transform: perspective(200px) rotateX(-180deg); transform: perspective(200px) rotateX(-180deg); opacity: 0; } 25%, 75% { -webkit-transform: perspective(200px) rotateX(0deg); transform: perspective(200px) rotateX(0deg); opacity: 1; } 90%, 100% { -webkit-transform: perspective(200px) rotateY(180deg); transform: perspective(200px) rotateY(180deg); opacity: 0; } } @keyframes unfold { 0%, 10% { -webkit-transform: perspective(200px) rotateX(-180deg); transform: perspective(200px) rotateX(-180deg); opacity: 0; } 25%, 75% { -webkit-transform: pe…",
+   "comment_postuler": {
+    "mode": "lien",
+    "valeur": "https://apply.workable.com/giz-kamerun/j/FF0444574E/"
+   },
+   "publie_le": "2026-12-02",
+   "expire_le": "2026-12-17",
+   "verifie": true,
+   "source_url": "https://apply.workable.com/giz-kamerun/j/FF0444574E/",
+   "source_domaine": "apply.workable.com",
+   "methode_verif": "auto",
+   "verifie_le": "2026-12-06",
+   "ajoute_par": "veille-auto",
+   "profil_international": false,
+   "lien_relais": "https://www.cameroondesks.com/2026/12/recrutement-ong-giz-cameroun-decembre-job.html"
+  },
+  {
+   "id": "cameroondesks_rss-21ff3a5882",
+   "domaine_swimpe": "local",
+   "type": "emploi",
+   "titre": "Fonds National de l'Emploi | Fonds National de l'Emploi",
+   "organisation": "FNE (Cameroun)",
+   "pays": "Cameroun",
+   "ville": "",
+   "domaine": "",
+   "description": "Fonds National de l'Emploi | Fonds National de l'Emploi {\"@context\":\"https://schema.org\",\"@type\":\"GovernmentOrganization\",\"name\":\"Fonds National de l'Emploi\",\"alternateName\":\"FNE Cameroun\",\"url\":\"https://fnecm.org/\",\"logo\":\"https://fnecm.org/assets/images/logo-fne.png\",\"email\":\"emploi@fnecm.org\",\"telephone\":\"(+237) 222 22 51 81\",\"address\":{\"@type\":\"PostalAddress\",\"addressLocality\":\"Yaoundé\",\"addressCountry\":\"CM\"},\"sameAs\":[\"https://web.facebook.com/fonds.emploi.9\"]} .navbar-nav .dropdown-toggle::after { display: none; } (+237) 222 22 51 81 emploi@fnecm.org 🇫🇷 FR | 🇬🇧 EN Fonds National de l'Emploi Un instrument de l'emploi au service de tous Accueil Le FNE Présentation du FNE Missions & Objectifs Nos Agences Tous les programmes PED-CI Programme Emploi Diplômé Citoyen USEP Programme Spécial d'Emplois Urbains PADER Programme d'Appui au Développement des Emplois Ruraux BUREAU Bureau Cadres MICROPAR Programme de parrainage des Micro entreprises CIIEJ Centre Intégré d'Information pour l'Entrepreneuriat des Jeunes PAIRPPEV Programme d'Appui à l'Insertion et la Réinsertion socio Professionnelle des Personnes Vulnérables PED Programme Emploi Diplômé PEJ Pacte pour l'Emploi des Jeunes PREJ Programme Retraite Emploi Jeune IMPULSION Impulsion PARIC Programme d'Appui au Retour des Immigrés Camerounais Employeurs Employeurs CVthèque Mesures d'appui aux entreprises Chercheurs d'emploi Chercheurs d'emploi Offres d'emploi Mesures d'appui Démarche de recherche d'emploi Bureau Cadres Actualités Contact Connexion S'inscrire Je suis Candidat Je suis employeur Service Public de l'Emploi Le FNE, un instrument de l'emploi au service de tous Le Fonds National de l'Emploi du Cameroun met gratuitement ses services à la disposition des chercheurs d'emploi et des employeurs pour une meilleure insertion professionnelle. Je cherche un emploi Je suis employeur Tous nos services sont 100% GRATUITS Offres d'emploi CVthèque Programmes Actualités Nos espaces Trouvez l'espace qui correspond à votre profil Employeurs Vous êtes notre partenaire privilégié. Nous vous offrons une panoplie de services sur mesure. Publier vos offres Consulter les CV Mesures d'appui Accéder à l'espace Le FNE Découvrez le Fonds National de l'Emploi, ses missions, son organisation et ses programmes. Présentation Nos programmes Nos agences En savoir plus Chercheurs d'emploi Nous mettons gratuitement nos services à votre disposition pour vous aider à trouver un emploi. Créer votre profil Consulter les offres Bénéficier …",
+   "comment_postuler": {
+    "mode": "email",
+    "valeur": "emploi@fnecm.org"
+   },
+   "publie_le": "2026-12-02",
+   "expire_le": "2026-12-17",
+   "verifie": true,
+   "source_url": "http://www.fnecm.org/",
+   "source_domaine": "fnecm.org",
+   "methode_verif": "auto",
+   "verifie_le": "2026-12-06",
+   "ajoute_par": "veille-auto",
+   "profil_international": false,
+   "lien_relais": "https://www.cameroondesks.com/2026/03/liste-des-emplois-niveau-bepc-probatoire-baccalaureat-dispoblible-en-2026-mic.html"
+  },
+  {
    "id": "cameroondesks_rss-b9b85787c3",
    "domaine_swimpe": "local",
    "type": "emploi",
@@ -24,6 +149,206 @@
    "ajoute_par": "veille-auto",
    "profil_international": false,
    "lien_relais": "https://www.cameroondesks.com/2026/12/peace-corps-cameroun-recrute-plusieurs-plusieurs-profils-salire-19millionsfcfa-an-job.html"
+  },
+  {
+   "id": "cameroondesks_rss-282de2da74",
+   "domaine_swimpe": "local",
+   "type": "emploi",
+   "titre": "Young Leaders - French African Foundation",
+   "organisation": "Fondation Franco-Africaine (Young Leaders)",
+   "pays": "Cameroun",
+   "ville": "",
+   "domaine": "",
+   "description": "Young Leaders - French African Foundation {\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https://french-african.org/young-leaders/\",\"url\":\"https://french-african.org/young-leaders/\",\"name\":\"Young Leaders - French African Foundation\",\"isPartOf\":{\"@id\":\"https://french-african.org/#website\"},\"primaryImageOfPage\":{\"@id\":\"https://french-african.org/young-leaders/#primaryimage\"},\"image\":{\"@id\":\"https://french-african.org/young-leaders/#primaryimage\"},\"thumbnailUrl\":\"https://french-african.org/wp-content/uploads/2024/12/logo-faf.svg\",\"datePublished\":\"2024-12-31T10:02:47+00:00\",\"dateModified\":\"2026-12-04T14:00:36+00:00\",\"description\":\"Le programme Young Leaders connecte des talents africains et français à des décideurs influents pour un impact durable et global.\",\"breadcrumb\":{\"@id\":\"https://french-african.org/young-leaders/#breadcrumb\"},\"inLanguage\":\"en-US\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https://french-african.org/young-leaders/\"]}]},{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https://french-african.org/young-leaders/#primaryimage\",\"url\":\"https://french-african.org/wp-content/uploads/2024/12/logo-faf.svg\",\"contentUrl\":\"https://french-african.org/wp-content/uploads/2024/12/logo-faf.svg\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://french-african.org/young-leaders/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Accueil\",\"item\":\"https://french-african.org/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Young Leaders\"}]},{\"@type\":\"WebSite\",\"@id\":\"https://french-african.org/#website\",\"url\":\"https://french-african.org/\",\"name\":\"French African Foundation\",\"description\":\"\",\"publisher\":{\"@id\":\"https://french-african.org/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://french-african.org/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Organization\",\"@id\":\"https://french-african.org/#organization\",\"name\":\"French African Foundation\",\"url\":\"https://french-african.org/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https://french-african.org/#/schema/logo/image/\",\"url\":\"https://french-african.org/wp-content/uploads/2024/12/logo_fond.svg\",\"contentUrl\":\"https://french-african.org/wp-content/uploads/2024/12/logo_fond.svg\",\"width\":380,\"height\":155,\"caption\":\"French African Foundation\"},\"image\":{\"@id\":\"https://french-africa…",
+   "comment_postuler": {
+    "mode": "lien",
+    "valeur": "https://french-african.org/en/young-leaders/"
+   },
+   "publie_le": "2026-12-01",
+   "expire_le": "2026-12-16",
+   "verifie": true,
+   "source_url": "https://french-african.org/en/young-leaders/",
+   "source_domaine": "french-african.org",
+   "methode_verif": "auto",
+   "verifie_le": "2026-12-06",
+   "ajoute_par": "veille-auto",
+   "profil_international": false,
+   "lien_relais": "https://www.cameroondesks.com/2026/12/young-leaders-2027-afrique-bou.html"
+  },
+  {
+   "id": "cameroondesks_rss-837723a9c9",
+   "domaine_swimpe": "local",
+   "type": "concours",
+   "titre": "Police Camerounaise | La Délégation Générale À La Sûreté Nationale",
+   "organisation": "DGSN",
+   "pays": "Cameroun",
+   "ville": "",
+   "domaine": "",
+   "description": "Police Camerounaise | La Délégation Générale À La Sûreté Nationale {\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":[\"Organization\",\"Person\"],\"@id\":\"https://www.dgsn.cm/#person\",\"name\":\"CMpolice19\",\"url\":\"https://www.dgsn.cm\",\"sameAs\":[\"https://www.facebook.com/dgsn.info/\"],\"logo\":{\"@type\":\"ImageObject\",\"@id\":\"https://www.dgsn.cm/#logo\",\"url\":\"https://www.dgsn.cm/wp-content/uploads/2019/11/cropped-01_logo-police-ok2-160x160-1.png\",\"contentUrl\":\"https://www.dgsn.cm/wp-content/uploads/2019/11/cropped-01_logo-police-ok2-160x160-1.png\",\"caption\":\"CMpolice19\",\"inLanguage\":\"fr-FR\",\"width\":\"160\",\"height\":\"160\"},\"image\":{\"@id\":\"https://www.dgsn.cm/#logo\"}},{\"@type\":\"WebSite\",\"@id\":\"https://www.dgsn.cm/#website\",\"url\":\"https://www.dgsn.cm\",\"name\":\"CMpolice19\",\"publisher\":{\"@id\":\"https://www.dgsn.cm/#person\"},\"inLanguage\":\"fr-FR\",\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":\"https://www.dgsn.cm/?s={search_term_string}\",\"query-input\":\"required name=search_term_string\"}},{\"@type\":\"ImageObject\",\"@id\":\"https://www.dgsn.cm/wp-content/uploads/2025/05/DSC_7451-1-2000x1333.jpg\",\"url\":\"https://www.dgsn.cm/wp-content/uploads/2025/05/DSC_7451-1-2000x1333.jpg\",\"inLanguage\":\"fr-FR\"},{\"@type\":\"WebPage\",\"@id\":\"https://www.dgsn.cm/#webpage\",\"url\":\"https://www.dgsn.cm/\",\"name\":\"Police Camerounaise | La D\\u00e9l\\u00e9gation G\\u00e9n\\u00e9rale \\u00c0 La S\\u00fbret\\u00e9 Nationale\",\"datePublished\":\"2016-11-09T22:50:43+01:00\",\"dateModified\":\"2026-12-01T17:47:10+01:00\",\"about\":{\"@id\":\"https://www.dgsn.cm/#person\"},\"isPartOf\":{\"@id\":\"https://www.dgsn.cm/#website\"},\"primaryImageOfPage\":{\"@id\":\"https://www.dgsn.cm/wp-content/uploads/2025/05/DSC_7451-1-2000x1333.jpg\"},\"inLanguage\":\"fr-FR\"},{\"@type\":\"Person\",\"@id\":\"https://www.dgsn.cm/auteur/cmpolice19/\",\"name\":\"CMpolice19\",\"url\":\"https://www.dgsn.cm/auteur/cmpolice19/\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https://secure.gravatar.com/avatar/f37552ef18f405ad4e230a4025b56fded671e9f3c0a5d9605d57f58b02e485e2?s=96&d=mm&r=g\",\"url\":\"https://secure.gravatar.com/avatar/f37552ef18f405ad4e230a4025b56fded671e9f3c0a5d9605d57f58b02e485e2?s=96&d=mm&r=g\",\"caption\":\"CMpolice19\",\"inLanguage\":\"fr-FR\"}},{\"@type\":\"\",\"headline\":\"Police Camerounaise | La D\\u00e9l\\u00e9gation G\\u00e9n\\u00e9rale \\u00c0 La S\\u00fbret\\u00e9 Nationale\",\"keywords\":\"D\\u00e9l\\u00e9gation G\\u00e9n\\u00e9rale \\u00c0 La S\\u00fbret\\u00e9 Nationale,Police Camerounaise,DGSN\",\"datePublished\":\"2016-11-09T22:50:43+01:00\",\"dateModified\":\"2026-12-01T17:47:10+01:00\",\"author\":{\"@id\":\"https://w…",
+   "comment_postuler": {
+    "mode": "lien",
+    "valeur": "https://www.dgsn.cm"
+   },
+   "publie_le": "2026-12-01",
+   "expire_le": "2026-12-16",
+   "verifie": true,
+   "source_url": "https://www.dgsn.cm",
+   "source_domaine": "dgsn.cm",
+   "methode_verif": "auto",
+   "verifie_le": "2026-12-06",
+   "ajoute_par": "veille-auto",
+   "profil_international": false,
+   "lien_relais": "https://www.cameroondesks.com/2026/11/concours-police-rate-changer-methode-blog-aug.html"
+  },
+  {
+   "id": "cameroondesks_rss-633bc2e0c9",
+   "domaine_swimpe": "local",
+   "type": "emploi",
+   "titre": "Résultats du CRESA de l’UDs",
+   "organisation": "MINESUP (Cameroun)",
+   "pays": "Cameroun",
+   "ville": "",
+   "domaine": "",
+   "description": "Télécharger les résultats du concours d’entrée en cycle de MASTER PROFESSIONNEL du Centre Régional d’Enseignement Spécialisé d’Agriculture (CRESA) Forêt-Bois de la Faculté D’Agronomie et des Sciences Agricoles de l’Université de Dschang, au titre de l’année académique 2026-2027. Résultats-CRESA-UDs-2026_Cycle-Master-professionnel_2026 A lire aussi : Réussir son concours des Grandes Ecoles: Préparation avec Intelligentsia Corporation ! (adsbygoogle = window.adsbygoogle || []).push({}); Consulter la liste des concours actuellement au Cameroun Plus d'information dans le groupe Telegram Suivez la chaîne Cameroon Desk sur WhatsApp pour plus d'informations",
+   "comment_postuler": {
+    "mode": "lien",
+    "valeur": "https://www.minesup.gov.cm/wp-content/uploads/2026/11/Re%CC%81sultats-CRESA-UDs-2026_Cycle-Master-professionnel_2026.pdf"
+   },
+   "publie_le": "2026-12-01",
+   "expire_le": "2026-12-16",
+   "verifie": true,
+   "source_url": "https://www.minesup.gov.cm/wp-content/uploads/2026/11/Re%CC%81sultats-CRESA-UDs-2026_Cycle-Master-professionnel_2026.pdf",
+   "source_domaine": "minesup.gov.cm",
+   "methode_verif": "auto",
+   "verifie_le": "2026-12-06",
+   "ajoute_par": "veille-auto",
+   "profil_international": false,
+   "lien_relais": "https://www.cameroondesks.com/2024/07/resultats-concours-master-pro-cresa-2026-res.html"
+  },
+  {
+   "id": "cameroondesks_rss-05c90e4078",
+   "domaine_swimpe": "local",
+   "type": "emploi",
+   "titre": "CMR_CHARGE(E) DE STRATEGIE MARKETING & IMPACT - Advans Cameroun",
+   "organisation": "Advans Cameroun (microfinance)",
+   "pays": "Cameroun",
+   "ville": "",
+   "domaine": "",
+   "description": "CMR_CHARGE(E) DE STRATEGIE MARKETING & IMPACT - Advans Cameroun window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);} gtag('consent', 'default', {\"ad_personalization\":\"denied\",\"ad_storage\":\"denied\",\"ad_user_data\":\"denied\",\"analytics_storage\":\"denied\",\"functionality_storage\":\"denied\",\"security_storage\":\"denied\",\"personalization_storage\":\"denied\",\"region\":[\"AT\",\"BE\",\"BG\",\"CH\",\"CY\",\"CZ\",\"DE\",\"DK\",\"EE\",\"ES\",\"FI\",\"FR\",\"GB\",\"GR\",\"HR\",\"HU\",\"IE\",\"IS\",\"IT\",\"LI\",\"LT\",\"LU\",\"LV\",\"MT\",\"NL\",\"NO\",\"PL\",\"PT\",\"RO\",\"SE\",\"SI\",\"SK\"],\"wait_for_update\":500}); window._googlesitekitConsentCategoryMap = {\"statistics\":[\"analytics_storage\"],\"marketing\":[\"ad_storage\",\"ad_user_data\",\"ad_personalization\"],\"functional\":[\"functionality_storage\",\"security_storage\"],\"preferences\":[\"personalization_storage\"]}; window._googlesitekitConsents = {\"ad_personalization\":\"denied\",\"ad_storage\":\"denied\",\"ad_user_data\":\"denied\",\"analytics_storage\":\"denied\",\"functionality_storage\":\"denied\",\"security_storage\":\"denied\",\"personalization_storage\":\"denied\",\"region\":[\"AT\",\"BE\",\"BG\",\"CH\",\"CY\",\"CZ\",\"DE\",\"DK\",\"EE\",\"ES\",\"FI\",\"FR\",\"GB\",\"GR\",\"HR\",\"HU\",\"IE\",\"IS\",\"IT\",\"LI\",\"LT\",\"LU\",\"LV\",\"MT\",\"NL\",\"NO\",\"PL\",\"PT\",\"RO\",\"SE\",\"SI\",\"SK\"],\"wait_for_update\":500}; img:is([sizes=auto i],[sizes^=\"auto,\" i]){contain-intrinsic-size:3000px 1500px} :root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg…",
+   "comment_postuler": {
+    "mode": "lien",
+    "valeur": "https://www.advanscameroun.com/jobs/cmrchargee-de-strategie-marketing-impact/"
+   },
+   "publie_le": "2026-11-30",
+   "expire_le": "2026-12-08",
+   "verifie": true,
+   "source_url": "https://www.advanscameroun.com/jobs/cmrchargee-de-strategie-marketing-impact/",
+   "source_domaine": "advanscameroun.com",
+   "methode_verif": "auto",
+   "verifie_le": "2026-12-06",
+   "ajoute_par": "veille-auto",
+   "profil_international": false,
+   "lien_relais": "https://www.cameroondesks.com/2026/11/advans-cameroun-recrute-deux-postes-en-marketing-communication-job.html"
+  },
+  {
+   "id": "concoursn_rss-395e472209",
+   "domaine_swimpe": "local",
+   "type": "emploi",
+   "titre": "(2) Responsable de Programmes Desk - Siège Dakar - H/F / (2) Programs Manager, Desk - Dakar Headquarters - M/F | My Website",
+   "organisation": "ALIMA (ONG médicale)",
+   "pays": "Sénégal",
+   "ville": "",
+   "domaine": "",
+   "description": "(2) Responsable de Programmes Desk - Siège Dakar - H/F / (2) Programs Manager, Desk - Dakar Headquarters - M/F | My Website var odoo = { csrf_token: \"03a61cb5f6a5078ea11cb291f74d916fc327e24bo1828088583\", debug: \"\", }; odoo.__session_info__ = {\"is_admin\": false, \"is_system\": false, \"is_public\": true, \"is_internal_user\": false, \"is_website_user\": true, \"uid\": null, \"is_frontend\": true, \"profile_session\": null, \"profile_collectors\": null, \"profile_params\": null, \"show_effect\": true, \"currencies\": {\"69\": {\"symbol\": \"Fr\", \"position\": \"after\", \"digits\": [69, 2]}, \"125\": {\"symbol\": \"\\u20ac\", \"position\": \"after\", \"digits\": [69, 2]}, \"143\": {\"symbol\": \"\\u00a3\", \"position\": \"before\", \"digits\": [69, 2]}, \"92\": {\"symbol\": \"KSh\", \"position\": \"after\", \"digits\": [69, 2]}, \"140\": {\"symbol\": \"\\u062c.\\u0633.\", \"position\": \"after\", \"digits\": [69, 2]}, \"1\": {\"symbol\": \"$\", \"position\": \"before\", \"digits\": [69, 2]}, \"42\": {\"symbol\": \"FCFA\", \"position\": \"after\", \"digits\": [69, 0]}, \"41\": {\"symbol\": \"CFA\", \"position\": \"after\", \"digits\": [69, 0]}}, \"quick_login\": true, \"bundle_params\": {\"lang\": \"fr_FR\", \"website_id\": 1}, \"test_mode\": false, \"websocket_worker_version\": \"18.0-7\", \"translationURL\": \"/website/translations\", \"cache_hashes\": {\"translations\": \"92e13413013843e52307d277c4ad5fb07e33e0f3\"}, \"geoip_country_code\": \"US\", \"geoip_phone_code\": 1, \"lang_url_code\": \"fr\"}; if (!/(^|;\\s)tz=/.test(document.cookie)) { const userTZ = Intl.DateTimeFormat().resolvedOptions().timeZone; document.cookie = `tz=${userTZ}; path=/`; } Se rendre au contenu Postes Contact Français English (US) Français Se connecter Contactez-nous Postes Contact Français English (US) Français Se connecter Contactez-nous Toutes les offres d'emploi (2) Responsable de Programmes Desk - Siège Dakar - H/F / (2) Programs Manager, Desk - Dakar Headquarters - M/F -- ALIMA France -- Postuler maintenant ! ALIMA recrute deux Responsables de Programmes Desk (H/F) Siège Dakar, Sénégal · CDI de droit sénégalais · Déplacements terrain fréquents (30 %) · Prise de poste : 2027 Vous souhaitez mettre votre expertise opérationnelle au service de projets humanitaires à fort impact et contribuer aux orientations stratégiques d’une organisation médicale internationale ? Rejoignez-nous ! Au sein de la Direction des opérations, ALIMA ouvre deux postes de Responsable de Programmes, chacun à la tête d’un Desk couvrant quatre pays d’intervention. Vous serez le lien entre le siège, les équipes de coordination pays et les équipes opérationnelles…",
+   "comment_postuler": {
+    "mode": "lien",
+    "valeur": "https://alliance.alima.ngo/jobs/2-responsable-de-programmes-desk-siege-dakar-h-f-2-programs-manager-desk-dakar-headquarters-m-f-567"
+   },
+   "publie_le": "2026-11-29",
+   "expire_le": "2026-12-17",
+   "verifie": true,
+   "source_url": "https://alliance.alima.ngo/jobs/2-responsable-de-programmes-desk-siege-dakar-h-f-2-programs-manager-desk-dakar-headquarters-m-f-567",
+   "source_domaine": "alliance.alima.ngo",
+   "methode_verif": "auto",
+   "verifie_le": "2026-12-06",
+   "ajoute_par": "veille-auto",
+   "profil_international": false,
+   "lien_relais": "https://concoursn.com/alima-recrute-02-responsables-de-programmes-desk-h-f/"
+  },
+  {
+   "id": "cameroondesks_rss-5a0c88aeb8",
+   "domaine_swimpe": "local",
+   "type": "concours",
+   "titre": "Police Camerounaise | La Délégation Générale À La Sûreté Nationale",
+   "organisation": "DGSN",
+   "pays": "Cameroun",
+   "ville": "",
+   "domaine": "",
+   "description": "Police Camerounaise | La Délégation Générale À La Sûreté Nationale {\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":[\"Organization\",\"Person\"],\"@id\":\"https://www.dgsn.cm/#person\",\"name\":\"CMpolice19\",\"url\":\"https://www.dgsn.cm\",\"sameAs\":[\"https://www.facebook.com/dgsn.info/\"],\"logo\":{\"@type\":\"ImageObject\",\"@id\":\"https://www.dgsn.cm/#logo\",\"url\":\"https://www.dgsn.cm/wp-content/uploads/2019/11/cropped-01_logo-police-ok2-160x160-1.png\",\"contentUrl\":\"https://www.dgsn.cm/wp-content/uploads/2019/11/cropped-01_logo-police-ok2-160x160-1.png\",\"caption\":\"CMpolice19\",\"inLanguage\":\"fr-FR\",\"width\":\"160\",\"height\":\"160\"},\"image\":{\"@id\":\"https://www.dgsn.cm/#logo\"}},{\"@type\":\"WebSite\",\"@id\":\"https://www.dgsn.cm/#website\",\"url\":\"https://www.dgsn.cm\",\"name\":\"CMpolice19\",\"publisher\":{\"@id\":\"https://www.dgsn.cm/#person\"},\"inLanguage\":\"fr-FR\",\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":\"https://www.dgsn.cm/?s={search_term_string}\",\"query-input\":\"required name=search_term_string\"}},{\"@type\":\"ImageObject\",\"@id\":\"https://www.dgsn.cm/wp-content/uploads/2025/05/DSC_7451-1-2000x1333.jpg\",\"url\":\"https://www.dgsn.cm/wp-content/uploads/2025/05/DSC_7451-1-2000x1333.jpg\",\"inLanguage\":\"fr-FR\"},{\"@type\":\"WebPage\",\"@id\":\"https://www.dgsn.cm/#webpage\",\"url\":\"https://www.dgsn.cm/\",\"name\":\"Police Camerounaise | La D\\u00e9l\\u00e9gation G\\u00e9n\\u00e9rale \\u00c0 La S\\u00fbret\\u00e9 Nationale\",\"datePublished\":\"2016-11-09T22:50:43+01:00\",\"dateModified\":\"2026-12-01T17:47:10+01:00\",\"about\":{\"@id\":\"https://www.dgsn.cm/#person\"},\"isPartOf\":{\"@id\":\"https://www.dgsn.cm/#website\"},\"primaryImageOfPage\":{\"@id\":\"https://www.dgsn.cm/wp-content/uploads/2025/05/DSC_7451-1-2000x1333.jpg\"},\"inLanguage\":\"fr-FR\"},{\"@type\":\"Person\",\"@id\":\"https://www.dgsn.cm/auteur/cmpolice19/\",\"name\":\"CMpolice19\",\"url\":\"https://www.dgsn.cm/auteur/cmpolice19/\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https://secure.gravatar.com/avatar/f37552ef18f405ad4e230a4025b56fded671e9f3c0a5d9605d57f58b02e485e2?s=96&d=mm&r=g\",\"url\":\"https://secure.gravatar.com/avatar/f37552ef18f405ad4e230a4025b56fded671e9f3c0a5d9605d57f58b02e485e2?s=96&d=mm&r=g\",\"caption\":\"CMpolice19\",\"inLanguage\":\"fr-FR\"}},{\"@type\":\"\",\"headline\":\"Police Camerounaise | La D\\u00e9l\\u00e9gation G\\u00e9n\\u00e9rale \\u00c0 La S\\u00fbret\\u00e9 Nationale\",\"keywords\":\"D\\u00e9l\\u00e9gation G\\u00e9n\\u00e9rale \\u00c0 La S\\u00fbret\\u00e9 Nationale,Police Camerounaise,DGSN\",\"datePublished\":\"2016-11-09T22:50:43+01:00\",\"dateModified\":\"2026-12-01T17:47:10+01:00\",\"author\":{\"@id\":\"https://w…",
+   "comment_postuler": {
+    "mode": "lien",
+    "valeur": "https://www.dgsn.cm"
+   },
+   "publie_le": "2026-11-27",
+   "expire_le": "2026-12-11",
+   "verifie": true,
+   "source_url": "https://www.dgsn.cm",
+   "source_domaine": "dgsn.cm",
+   "methode_verif": "auto",
+   "verifie_le": "2026-12-06",
+   "ajoute_par": "veille-auto",
+   "profil_international": false,
+   "lien_relais": "https://www.cameroondesks.com/2026/11/calendrier-oraux-incorporation-concours-police-2025-con.html"
+  },
+  {
+   "id": "cameroondesks_rss-d6b4cabbc2",
+   "domaine_swimpe": "local",
+   "type": "emploi",
+   "titre": "Agriculture au Cameroun : 14 milliards FCFA pour accompagner et financer PME et coopératives",
+   "organisation": "CAFI",
+   "pays": "Cameroun",
+   "ville": "",
+   "domaine": "",
+   "description": "Décision du Conseil d'administration de CAFI Secteur privé – Approbation du projet « Investissement et Paiement pour les services environnementaux au Cameroun » mis en œuvre par IDH – The Sustainable Trade Initiative Adoptée par courrier électronique le 21 janvier 2026 EB.2026.02 Considérant : • La déclaration CAFI et le défi persistant de la déforestation et de la sécurité alimentaire dans la région d'Afrique centrale. • La décision EB.2023.24 approuvant le lancement de l'appel à manifestation d'intérêt pour la fenêtre régionale pour le secteur privé en date du 14 septembre 2023 (2023/09/private). • La décision EB.2024.01 invitant IDH à élaborer un document de projet pour le projet « Façonner des chaînes de valeur agricoles sans déforestation dans la région du bassin du Congo en créant un pôle de développement des investissements, Catalytic Seed Capital and Finance Network » avec un budget de 55 millions de dollars US, dont 25 millions provenant de CAFI et 35 millions de cofinancement pour une période de 3 à 5 ans ; et de soumettre une demande de subvention préparatoire de 500 000 dollars US pour examen par le Secrétariat. • La décision EB.2024.33 sur la vérification indépendante des projets. • La décision EB.2024.41 accordant l'accès au fonds CAFI et approuvant une subvention préparatoire pour The Sustainable Trade Initiative (IDH). • La décision EB.2024.42 adoptant les critères d'évaluation des documents de projet du secteur privé. • La feuille de route nationale pour le déploiement des PSE au Cameroun élaborée lors de la Conférence interministérielle internationale sur le déploiement des PSE en Afrique centrale, qui s'est tenue à Kinshasa du 27 au 29 janvier 2025. • Le lancement des outils de planification et de gestion des PSE lors de la Conférence interministérielle internationale sur le déploiement des paiements pour services environnementaux en Afrique centrale, qui s'est tenue à Kinshasa du 27 au 29 janvier 2025. • La décision EB.2025.26 adoptant la politique de CAFI sur la programmation basée sur la performance dans les projets agricoles, forestiers et d'utilisation des terres. • Le document de projet soumis par l'IDH le 10 octobre 2025. • Le rapport de synthèse des évaluations indépendantes et des recommandations préparé par le Secrétariat et communiqué au Conseil d'administration le 17 novembre 2025. Le Conseil d'administration : 1. Remercie l'IDH – The Sustainable Trade Initiative (IDH) (ci-après dénommée « l'organisation chargée de la mise en…",
+   "comment_postuler": {
+    "mode": "lien",
+    "valeur": "https://cafi.org/app/uploads/2026/01/EB.2026.02-Approbation-de-projet-IDH_FINAL_revisee-1.pdf"
+   },
+   "publie_le": "2026-11-26",
+   "expire_le": "2026-12-10",
+   "verifie": true,
+   "source_url": "https://cafi.org/app/uploads/2026/01/EB.2026.02-Approbation-de-projet-IDH_FINAL_revisee-1.pdf",
+   "source_domaine": "cafi.org",
+   "methode_verif": "auto",
+   "verifie_le": "2026-12-06",
+   "ajoute_par": "veille-auto",
+   "profil_international": false,
+   "lien_relais": "https://www.cameroondesks.com/2026/11/agriculture-cameroun-14-milliards-pme-cooperatives-sty.html"
+  },
+  {
+   "id": "cameroondesks_rss-f315fdf4f8",
+   "domaine_swimpe": "local",
+   "type": "stage",
+   "titre": "IOM",
+   "organisation": "",
+   "pays": "Cameroun",
+   "ville": "",
+   "domaine": "",
+   "description": "IOM const HASHBANG_REGEX = /\\/?#\\/(job|requisitions|jobs)\\//; if (window.location.href.match(HASHBANG_REGEX)) { window.location.replace(window.location.href.replace(HASHBANG_REGEX, '/$1/')); } .schedule-info__element { display: none; } .candidate-self-service__delete-profile-button { visibility: hidden; }",
+   "comment_postuler": {
+    "mode": "lien",
+    "valeur": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24155?lastSelectedFacet=LOCATIONS&amp;selectedLocationsFacet=100000023580502%3B300000000471571&amp;fbclid=IwY2xjawV04idleHRuA2FlbQIxMABwZG9mAWJyaWQRMUV6MlJWSUJNOG1YSzNucjFzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfd3Jf8ceG6-xFlrAUj4k6u4oA4rYGibmtZmU49gcSzif5moM8-WH8M12zHpU_aem_-PVMFmACb_IR8FyzvbgswA"
+   },
+   "publie_le": "2026-11-26",
+   "expire_le": "2026-12-10",
+   "verifie": true,
+   "source_url": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24155?lastSelectedFacet=LOCATIONS&amp;selectedLocationsFacet=100000023580502%3B300000000471571&amp;fbclid=IwY2xjawV04idleHRuA2FlbQIxMABwZG9mAWJyaWQRMUV6MlJWSUJNOG1YSzNucjFzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfd3Jf8ceG6-xFlrAUj4k6u4oA4rYGibmtZmU49gcSzif5moM8-WH8M12zHpU_aem_-PVMFmACb_IR8FyzvbgswA",
+   "source_domaine": "fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com",
+   "methode_verif": "auto",
+   "verifie_le": "2026-12-06",
+   "ajoute_par": "veille-auto",
+   "profil_international": false,
+   "lien_relais": "https://www.cameroondesks.com/2026/11/loim-cameroun-recrute-une-stagiaire-protection-sta.html"
   },
   {
    "id": "cameroondesks_rss-bb6616a6eb",
@@ -51,6 +376,81 @@
    "lien_relais": "https://www.cameroondesks.com/2026/11/concours-isppa-douala-fs-maroua-con.html"
   },
   {
+   "id": "cameroondesks_rss-77eaa65bf5",
+   "domaine_swimpe": "local",
+   "type": "concours",
+   "titre": "Police Camerounaise | La Délégation Générale À La Sûreté Nationale",
+   "organisation": "DGSN",
+   "pays": "Cameroun",
+   "ville": "",
+   "domaine": "",
+   "description": "Police Camerounaise | La Délégation Générale À La Sûreté Nationale {\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":[\"Organization\",\"Person\"],\"@id\":\"https://www.dgsn.cm/#person\",\"name\":\"CMpolice19\",\"url\":\"https://www.dgsn.cm\",\"sameAs\":[\"https://www.facebook.com/dgsn.info/\"],\"logo\":{\"@type\":\"ImageObject\",\"@id\":\"https://www.dgsn.cm/#logo\",\"url\":\"https://www.dgsn.cm/wp-content/uploads/2019/11/cropped-01_logo-police-ok2-160x160-1.png\",\"contentUrl\":\"https://www.dgsn.cm/wp-content/uploads/2019/11/cropped-01_logo-police-ok2-160x160-1.png\",\"caption\":\"CMpolice19\",\"inLanguage\":\"fr-FR\",\"width\":\"160\",\"height\":\"160\"},\"image\":{\"@id\":\"https://www.dgsn.cm/#logo\"}},{\"@type\":\"WebSite\",\"@id\":\"https://www.dgsn.cm/#website\",\"url\":\"https://www.dgsn.cm\",\"name\":\"CMpolice19\",\"publisher\":{\"@id\":\"https://www.dgsn.cm/#person\"},\"inLanguage\":\"fr-FR\",\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":\"https://www.dgsn.cm/?s={search_term_string}\",\"query-input\":\"required name=search_term_string\"}},{\"@type\":\"ImageObject\",\"@id\":\"https://www.dgsn.cm/wp-content/uploads/2025/05/DSC_7451-1-2000x1333.jpg\",\"url\":\"https://www.dgsn.cm/wp-content/uploads/2025/05/DSC_7451-1-2000x1333.jpg\",\"inLanguage\":\"fr-FR\"},{\"@type\":\"WebPage\",\"@id\":\"https://www.dgsn.cm/#webpage\",\"url\":\"https://www.dgsn.cm/\",\"name\":\"Police Camerounaise | La D\\u00e9l\\u00e9gation G\\u00e9n\\u00e9rale \\u00c0 La S\\u00fbret\\u00e9 Nationale\",\"datePublished\":\"2016-11-09T22:50:43+01:00\",\"dateModified\":\"2026-12-01T17:47:10+01:00\",\"about\":{\"@id\":\"https://www.dgsn.cm/#person\"},\"isPartOf\":{\"@id\":\"https://www.dgsn.cm/#website\"},\"primaryImageOfPage\":{\"@id\":\"https://www.dgsn.cm/wp-content/uploads/2025/05/DSC_7451-1-2000x1333.jpg\"},\"inLanguage\":\"fr-FR\"},{\"@type\":\"Person\",\"@id\":\"https://www.dgsn.cm/auteur/cmpolice19/\",\"name\":\"CMpolice19\",\"url\":\"https://www.dgsn.cm/auteur/cmpolice19/\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https://secure.gravatar.com/avatar/f37552ef18f405ad4e230a4025b56fded671e9f3c0a5d9605d57f58b02e485e2?s=96&d=mm&r=g\",\"url\":\"https://secure.gravatar.com/avatar/f37552ef18f405ad4e230a4025b56fded671e9f3c0a5d9605d57f58b02e485e2?s=96&d=mm&r=g\",\"caption\":\"CMpolice19\",\"inLanguage\":\"fr-FR\"}},{\"@type\":\"\",\"headline\":\"Police Camerounaise | La D\\u00e9l\\u00e9gation G\\u00e9n\\u00e9rale \\u00c0 La S\\u00fbret\\u00e9 Nationale\",\"keywords\":\"D\\u00e9l\\u00e9gation G\\u00e9n\\u00e9rale \\u00c0 La S\\u00fbret\\u00e9 Nationale,Police Camerounaise,DGSN\",\"datePublished\":\"2016-11-09T22:50:43+01:00\",\"dateModified\":\"2026-12-01T17:47:10+01:00\",\"author\":{\"@id\":\"https://w…",
+   "comment_postuler": {
+    "mode": "lien",
+    "valeur": "https://www.dgsn.cm"
+   },
+   "publie_le": "2026-11-26",
+   "expire_le": "2026-12-10",
+   "verifie": true,
+   "source_url": "https://www.dgsn.cm",
+   "source_domaine": "dgsn.cm",
+   "methode_verif": "auto",
+   "verifie_le": "2026-12-06",
+   "ajoute_par": "veille-auto",
+   "profil_international": false,
+   "lien_relais": "https://www.cameroondesks.com/2026/11/liste-additive-concours-police-2026-fre.html"
+  },
+  {
+   "id": "concoursn_rss-95ab5aa36d",
+   "domaine_swimpe": "local",
+   "type": "emploi",
+   "titre": "Mastercard Foundation recrute 01 Partenaire, Services aux employés",
+   "organisation": "",
+   "pays": "Sénégal",
+   "ville": "",
+   "domaine": "",
+   "description": "window.workday = window.workday || { tenant: \"mastercardfoundation\", siteId: \"mastercardfdn\", locale: \"en-US\", requestLocale: \"en-US\", supportedLocales:[\"en-US\"], clientOrigin: \"https://wd10.myworkday.com\", language: null, cdnEndpoint: \"prod-wd10.myworkdaycdn.com\", useCdn: true, maintenancePageUrl: \"https://wd10.myworkday.com/wday/drs/outage?t=mastercardfoundation&s=mastercardfdn\", token: \"OGU0MzE1Y2ItNjg2ZC00NDE4LWE3OTYtYTUxMDQ5YWVjNDE2OjE3OTY1NTMwMTgyODQ6bWFzdGVyY2FyZGZvdW5kYXRpb246SXw3NmIzYTY5Yi00ZjQ5LTQzYWMtYjNiNC0xZDJlNmViNTcwM2U6VjBSRFF6RXVNSVFBSlFBQUlFVWRISDU0SmZ1MUFTT0dnK2JNVlFONlU3Ymc4Q0c4UU55ZnFGWkI2QTZ4QUFDTUFCWUJNUUFRNWYxS1F5TWk1SHUxQXkyd0Ivc2gvZ0FBQURobE5ETXhOV05pTFRZNE5tUXRORFF4T0MxaE56azJMV0UxTVRBME9XRmxZelF4TmpveE56azJOVFV6TURFNE1qZzBPbTFoYzNSbGNtTmhjbVJtYjNWdVpHRjBhVzl1T2tsOE56WmlNMkUyT1dJdE5HWTBPUzAwTTJGakxXSXpZalF0TVdReVpUWmxZalUzTURObA==\", environment: \"PROD\", isExternal: true, appName: \"cxs\", loggingEndpoint: \"https://wd10.myworkday.com/wday/microscope/prelogin\", postingAvailable: false, allowedFileTypes: [], blockedFileTypes: [\"bas\",\"bat\",\"com\",\"exe\",\"js\",\"lnk\",\"ocx\",\"reg\",\"sct\",\"sys\",\"vb\",\"vbe\",\"vbs\",\"wsc\",\"wsf\",\"wsh\"], toggles: [\"b9739002c86510002015dea9402c0000\",\"36ce9cb779e5100019c1a5050b9a0000\",\"32bccbf501f610002313c4ee6e9c0000\",\"e702eb48468610000d6ad4a553cb0000\",\"812c4a153c711000151c5ca11e310000\",\"0d6ebcfdc39a10001bc8f95b3aac0000\",\"43b4d9d7cb8e10000a703bad20420000\",\"532bfa92863b100019ab08f4c04b0000\",\"dac26076be8510002347bab78d5a0000\",\"badb3f02bef210000e20c92ac0260000\",\"e466d0b066ff10000c3605be74f10000\",\"292c4bafc34210001a28e93bebcf0000\",\"b3999fdcfb7310001ed650a18cc80000\",\"e42e6d1d2524100010042528c43e0000\",\"f45271d06fcd10001b2d8737149f0000\",\"b8ce26d67ff9100014ec4b645b840000\",\"bc9894c7142610001616fde6e0700000\",\"6edcf8e6cd7f10001b1f86c9e3ef0000\",\"a969fb8f4cfd10000ad4ba96cd820000\",\"459bb3f1e4a9100014b8f73a20850000\",\"ab2374beb65d10002c8233ca9b5a0000\",\"13809c87a71610001b62b41c11800000\",\"31177c86226910001079dc24b7110000\",\"4706b65dd8ee100015f0034e1e480000\",\"6c7d10abcf8e100015455f96664e0000\",\"7d2bc1254b7d10000e2b5811864a0000\",\"78b52d8385791000141adb10f19a0000\",\"560b3d5bfd701000208972c8730e0000\",\"158e13f2980210000e5f46c2d5ae0000\",\"b6678cba4dbc10000a476842e3bb0000\",\"2e8eb95af853100024f8c97124d40000\",\"65f18e16aea0100010c0b34df7700000\",\"96cc49ab4185100014c0824814050000\",\"e4f054463fea1000274c8a0d22ad0000\",\"d1584fca3857100011d5595041c00000\",\"5f2ac4f6ebaa1029dd2637abafdb0000\",\"d72ef83634b710001a93a11d485b0000\",\"48edcaace569100023d25fb8d50a0000\"…",
+   "comment_postuler": {
+    "mode": "lien",
+    "valeur": "https://mastercardfoundation.wd10.myworkdayjobs.com/en-US/mastercardfdn/job/Dakar-Senegal/Partner--People-Services_JR-0000000784"
+   },
+   "publie_le": "2026-11-25",
+   "expire_le": "2026-12-16",
+   "verifie": true,
+   "source_url": "https://mastercardfoundation.wd10.myworkdayjobs.com/en-US/mastercardfdn/job/Dakar-Senegal/Partner--People-Services_JR-0000000784",
+   "source_domaine": "mastercardfoundation.wd10.myworkdayjobs.com",
+   "methode_verif": "auto",
+   "verifie_le": "2026-12-06",
+   "ajoute_par": "veille-auto",
+   "profil_international": false,
+   "lien_relais": "https://concoursn.com/mastercard-foundation-recrute-01-partenaire-services-aux-employes/"
+  },
+  {
+   "id": "cameroondesks_rss-622ef96f67",
+   "domaine_swimpe": "local",
+   "type": "emploi",
+   "titre": "Rejoignez la première cohorte de l’École des Activistes d’Afrique centrale | CED",
+   "organisation": "CED",
+   "pays": "Cameroun",
+   "ville": "",
+   "domaine": "",
+   "description": "Rejoignez la première cohorte de l’École des Activistes d’Afrique centrale | CED [{\"@context\":\"https://schema.org\",\"@type\":\"NGO\",\"name\":\"Centre pour l’Environnement et le Développement (CED)\",\"alternateName\":\"CED Cameroun\",\"url\":\"https://cedcameroun.org\",\"logo\":\"https://cedcameroun.org/kit-media/logo-ced-couleur.png\",\"foundingDate\":\"1994\",\"areaServed\":\"Cameroun\",\"address\":{\"@type\":\"PostalAddress\",\"addressLocality\":\"Yaoundé\",\"addressCountry\":\"CM\"},\"sameAs\":[\"https://www.facebook.com/ong.ced\",\"https://x.com/CED_Cameroun\",\"https://www.youtube.com/@cedcameroun\",\"https://www.linkedin.com/company/cedcameroun/\",\"https://whatsapp.com/channel/0029Vb5uStj8V0tvyajS8q1E\",\"https://www.instagram.com/cedcameroun\",\"https://www.tiktok.com/@cedcameroun\"]},{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"CED Cameroun\",\"url\":\"https://cedcameroun.org\",\"inLanguage\":\"fr\"}] if(/^\\/en(\\/|$)/.test(location.pathname)){var d=document.documentElement;d.lang='en';d.classList.add('i18n-wait');setTimeout(function(){d.classList.remove('i18n-wait')},3000);window.__i18n=fetch('/api/i18n/?p='+encodeURIComponent(location.pathname.replace(/^\\/en(?=\\/|$)/,'')||'/')).then(function(r){return r.json()}).catch(function(){return {}})} addEventListener('error',function(e){var t=e.target,u=t&&(t.href||t.src)||'';if(!/\\/_next\\/static\\//.test(u))return;try{var n=Date.now();if(n-(+sessionStorage.getItem('ced-heal')||0) Rechercher FR EN Se connecter Accueil À propos Droit Actualité Ressources Évènements Thématiques Autres plateformes Accueil › Opportunités › École des Activistes Appel à candidatures Rejoignez la première cohorte de l’École des Activistes d’Afrique centrale Vous menez un combat sur le terrain pour la justice sociale ou environnementale ? Passez à l’échelle supérieure. 11 décembre 2026 Date limite 10 activistes Femmes et hommes 01 an Minimum 11 pays d’Afrique centrale 🇦🇴 🇧🇮 🇨🇲 🇨🇬 🇬🇦 🇬🇶 🇨🇫 🇨🇩 🇷🇼 🇸🇹 🇹🇩 Clôture dans -- j : -- h : -- min : -- s Postuler maintenant → Le Centre pour l’Environnement et le Développement (CED) lance un appel à candidatures pour recruter dix (10) activistes (hommes et femmes) engagés en Afrique centrale. Ce programme constitue les prémices de la future École des Activistes d’Afrique centrale : un espace d’apprentissage par l’action, de mentorat et de solidarité pour amplifier l’impact de celles et ceux qui font bouger les lignes. 01. De quoi s’agit-il ? Nous ne cherchons pas de simples théoriciens, mais des acteurs de terrain qui portent déjà une cause préc…",
+   "comment_postuler": {
+    "mode": "lien",
+    "valeur": "https://cedcameroun.org/opportunites/activistes2026/"
+   },
+   "publie_le": "2026-11-25",
+   "expire_le": "2026-12-11",
+   "verifie": true,
+   "source_url": "https://cedcameroun.org/opportunites/activistes2026/",
+   "source_domaine": "cedcameroun.org",
+   "methode_verif": "auto",
+   "verifie_le": "2026-12-06",
+   "ajoute_par": "veille-auto",
+   "profil_international": false,
+   "lien_relais": "https://www.cameroondesks.com/2026/11/long-ced-recrute-10-activistes-en-afrique-centrale-bourses-coaching-bou.html"
+  },
+  {
    "id": "concoursn_rss-4dec9791da",
    "domaine_swimpe": "local",
    "type": "emploi",
@@ -59,7 +459,7 @@
    "pays": "Sénégal",
    "ville": "",
    "domaine": "",
-   "description": "Seeker - Login @font-face { font-family: \"fontSpy\"; font-style: normal; font-weight: normal; src: url('/dos-era/font/fontSpy.eot'); src: url('/dos-era/font/fontSpy.eot?#iefix') format('embedded-opentype'), url('/dos-era/font/fontSpy.woff') format('woff'), url('/dos-era/font/fontSpy.ttf') format('truetype'), url('/dos-era/font/fontSpy.svg') format('svg'); } @font-face { font-family: 'Nunito Variable'; font-style: normal; font-display: swap; font-weight: 200 1000; src: url('/dos-era/font/nunito-latin-wght-normal.woff2') format('woff2-variations'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; } @font-face { font-family: \"Nunito\"; font-style: normal; font-weight: 400; src: url('/dos-era/font/nunito-latin-400-normal.woff2') format('woff2'); } $(document).ready(function(){ $('body').addClass('webfont-disabled'); fontSpy('fontSpy', { failure: function() { $('head').append(' '); $('head').append(' '); }, success: function() { $('body').removeClass('webfont-disabled'); } }); }) var isNewOBMode = false; function addErrorMessage(errorMsg) { $(\"#loginError\").empty(); $(\"#loginError\").attr('aria-live', \"assertive \"); var html = ' Your login attempt was not successful. Reason: ' if (errorMsg == 'invalid') { html += 'The Email address and/or password was invalid. Please try again. '; } else if (errorMsg == 'locked') { html += 'Your login attempt was not successful. The e-mail address and/or password is invalid. Please try again or contact your Agency representative. '; } else if (errorMsg == 'totp') { html += 'The Verification Code is invalid. Please try again. '; } $('#loginError').append(html); } // 0 && back.charAt(0)=='&'){ back = back.substring(1, back.length); } }else{ front = url.substring(0, firstQuestionIndex+1); back = url.substring(firstQuestionIndex+1, url.length); } if(back.length==0){ return front+'_ref=dfh6dxhnpt0'; }else if(back.charAt(0)=='#'){ return front+'_ref=dfh6dxhnpt0'+back; }else if(url.indexOf('&',firstQuestionIndex)!=-1){ return front+'_ref=dfh6dxhnpt0&'+back; }else{ return front+'_ref=dfh6dxhnpt0&'+back; } } } /* * Overriding the default window.open functionality to add the _ref token */ var originalWindowOpen = window.open; window.open = function(url, windowName, windowFeatures){ return originalWindowOpen(addRefToUrl(url), windowName, windowFeatures); } } /* * Only internal domain urls will receive the CSRF token */ func…",
+   "description": "Seeker - Login @font-face { font-family: \"fontSpy\"; font-style: normal; font-weight: normal; src: url('/dos-era/font/fontSpy.eot'); src: url('/dos-era/font/fontSpy.eot?#iefix') format('embedded-opentype'), url('/dos-era/font/fontSpy.woff') format('woff'), url('/dos-era/font/fontSpy.ttf') format('truetype'), url('/dos-era/font/fontSpy.svg') format('svg'); } @font-face { font-family: 'Nunito Variable'; font-style: normal; font-display: swap; font-weight: 200 1000; src: url('/dos-era/font/nunito-latin-wght-normal.woff2') format('woff2-variations'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; } @font-face { font-family: \"Nunito\"; font-style: normal; font-weight: 400; src: url('/dos-era/font/nunito-latin-400-normal.woff2') format('woff2'); } $(document).ready(function(){ $('body').addClass('webfont-disabled'); fontSpy('fontSpy', { failure: function() { $('head').append(' '); $('head').append(' '); }, success: function() { $('body').removeClass('webfont-disabled'); } }); }) var isNewOBMode = false; function addErrorMessage(errorMsg) { $(\"#loginError\").empty(); $(\"#loginError\").attr('aria-live', \"assertive \"); var html = ' Your login attempt was not successful. Reason: ' if (errorMsg == 'invalid') { html += 'The Email address and/or password was invalid. Please try again. '; } else if (errorMsg == 'locked') { html += 'Your login attempt was not successful. The e-mail address and/or password is invalid. Please try again or contact your Agency representative. '; } else if (errorMsg == 'totp') { html += 'The Verification Code is invalid. Please try again. '; } $('#loginError').append(html); } // 0 && back.charAt(0)=='&'){ back = back.substring(1, back.length); } }else{ front = url.substring(0, firstQuestionIndex+1); back = url.substring(firstQuestionIndex+1, url.length); } if(back.length==0){ return front+'_ref=ttkvd3lbpt0'; }else if(back.charAt(0)=='#'){ return front+'_ref=ttkvd3lbpt0'+back; }else if(url.indexOf('&',firstQuestionIndex)!=-1){ return front+'_ref=ttkvd3lbpt0&'+back; }else{ return front+'_ref=ttkvd3lbpt0&'+back; } } } /* * Overriding the default window.open functionality to add the _ref token */ var originalWindowOpen = window.open; window.open = function(url, windowName, windowFeatures){ return originalWindowOpen(addRefToUrl(url), windowName, windowFeatures); } } /* * Only internal domain urls will receive the CSRF token */ func…",
    "comment_postuler": {
     "mode": "lien",
     "valeur": "https://erajobs.state.gov/dos-era/vacancy/viewVacancyDetail.hms?_ref=y1raos93pt0&amp;returnToSearch=true&amp;jnum=79306&amp;orgId=17"
@@ -84,7 +484,7 @@
    "pays": "Sénégal",
    "ville": "",
    "domaine": "",
-   "description": "Seeker - Login @font-face { font-family: \"fontSpy\"; font-style: normal; font-weight: normal; src: url('/dos-era/font/fontSpy.eot'); src: url('/dos-era/font/fontSpy.eot?#iefix') format('embedded-opentype'), url('/dos-era/font/fontSpy.woff') format('woff'), url('/dos-era/font/fontSpy.ttf') format('truetype'), url('/dos-era/font/fontSpy.svg') format('svg'); } @font-face { font-family: 'Nunito Variable'; font-style: normal; font-display: swap; font-weight: 200 1000; src: url('/dos-era/font/nunito-latin-wght-normal.woff2') format('woff2-variations'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; } @font-face { font-family: \"Nunito\"; font-style: normal; font-weight: 400; src: url('/dos-era/font/nunito-latin-400-normal.woff2') format('woff2'); } $(document).ready(function(){ $('body').addClass('webfont-disabled'); fontSpy('fontSpy', { failure: function() { $('head').append(' '); $('head').append(' '); }, success: function() { $('body').removeClass('webfont-disabled'); } }); }) var isNewOBMode = false; function addErrorMessage(errorMsg) { $(\"#loginError\").empty(); $(\"#loginError\").attr('aria-live', \"assertive \"); var html = ' Your login attempt was not successful. Reason: ' if (errorMsg == 'invalid') { html += 'The Email address and/or password was invalid. Please try again. '; } else if (errorMsg == 'locked') { html += 'Your login attempt was not successful. The e-mail address and/or password is invalid. Please try again or contact your Agency representative. '; } else if (errorMsg == 'totp') { html += 'The Verification Code is invalid. Please try again. '; } $('#loginError').append(html); } // 0 && back.charAt(0)=='&'){ back = back.substring(1, back.length); } }else{ front = url.substring(0, firstQuestionIndex+1); back = url.substring(firstQuestionIndex+1, url.length); } if(back.length==0){ return front+'_ref=nvj3unz3pt0'; }else if(back.charAt(0)=='#'){ return front+'_ref=nvj3unz3pt0'+back; }else if(url.indexOf('&',firstQuestionIndex)!=-1){ return front+'_ref=nvj3unz3pt0&'+back; }else{ return front+'_ref=nvj3unz3pt0&'+back; } } } /* * Overriding the default window.open functionality to add the _ref token */ var originalWindowOpen = window.open; window.open = function(url, windowName, windowFeatures){ return originalWindowOpen(addRefToUrl(url), windowName, windowFeatures); } } /* * Only internal domain urls will receive the CSRF token */ func…",
+   "description": "Seeker - Login @font-face { font-family: \"fontSpy\"; font-style: normal; font-weight: normal; src: url('/dos-era/font/fontSpy.eot'); src: url('/dos-era/font/fontSpy.eot?#iefix') format('embedded-opentype'), url('/dos-era/font/fontSpy.woff') format('woff'), url('/dos-era/font/fontSpy.ttf') format('truetype'), url('/dos-era/font/fontSpy.svg') format('svg'); } @font-face { font-family: 'Nunito Variable'; font-style: normal; font-display: swap; font-weight: 200 1000; src: url('/dos-era/font/nunito-latin-wght-normal.woff2') format('woff2-variations'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; } @font-face { font-family: \"Nunito\"; font-style: normal; font-weight: 400; src: url('/dos-era/font/nunito-latin-400-normal.woff2') format('woff2'); } $(document).ready(function(){ $('body').addClass('webfont-disabled'); fontSpy('fontSpy', { failure: function() { $('head').append(' '); $('head').append(' '); }, success: function() { $('body').removeClass('webfont-disabled'); } }); }) var isNewOBMode = false; function addErrorMessage(errorMsg) { $(\"#loginError\").empty(); $(\"#loginError\").attr('aria-live', \"assertive \"); var html = ' Your login attempt was not successful. Reason: ' if (errorMsg == 'invalid') { html += 'The Email address and/or password was invalid. Please try again. '; } else if (errorMsg == 'locked') { html += 'Your login attempt was not successful. The e-mail address and/or password is invalid. Please try again or contact your Agency representative. '; } else if (errorMsg == 'totp') { html += 'The Verification Code is invalid. Please try again. '; } $('#loginError').append(html); } // 0 && back.charAt(0)=='&'){ back = back.substring(1, back.length); } }else{ front = url.substring(0, firstQuestionIndex+1); back = url.substring(firstQuestionIndex+1, url.length); } if(back.length==0){ return front+'_ref=tzftrgfrpt0'; }else if(back.charAt(0)=='#'){ return front+'_ref=tzftrgfrpt0'+back; }else if(url.indexOf('&',firstQuestionIndex)!=-1){ return front+'_ref=tzftrgfrpt0&'+back; }else{ return front+'_ref=tzftrgfrpt0&'+back; } } } /* * Overriding the default window.open functionality to add the _ref token */ var originalWindowOpen = window.open; window.open = function(url, windowName, windowFeatures){ return originalWindowOpen(addRefToUrl(url), windowName, windowFeatures); } } /* * Only internal domain urls will receive the CSRF token */ func…",
    "comment_postuler": {
     "mode": "lien",
     "valeur": "https://erajobs.state.gov/dos-era/vacancy/viewVacancyDetail.hms?_ref=y1raos93pt0&amp;returnToSearch=true&amp;jnum=79171&amp;orgId=17"
@@ -101,29 +501,204 @@
    "lien_relais": "https://concoursn.com/ambassade-des-etats-unis-au-senegal-recrute-01-coordinateurtrice-de-formation-spear/"
   },
   {
-   "id": "cameroondesks_rss-d5dd21dafe",
+   "id": "cameroondesks_rss-694f340246",
    "domaine_swimpe": "local",
-   "type": "concours",
-   "titre": "Jeunes artistes du Cameroun : Faites parler votre créativité et votre talent ! | EEAS",
-   "organisation": "Délégation de l'Union européenne au Cameroun",
+   "type": "emploi",
+   "titre": "MTN EXTERNAL CAREER SITE",
+   "organisation": "",
    "pays": "Cameroun",
    "ville": "",
    "domaine": "",
-   "description": "Jeunes artistes du Cameroun : Faites parler votre créativité et votre talent ! | EEAS @font-face { font-family: 'EEAS-Icon-Font'; src: url('/themes/custom/eeas_website/fonts/eeas-font/EEAS-Icon-Font.eot?tx01cf'); src: url('/themes/custom/eeas_website/fonts/eeas-font/EEAS-Icon-Font.eot?tx01cf#iefix') format('embedded-opentype'), url('/themes/custom/eeas_website/fonts/eeas-font/EEAS-Icon-Font.ttf?tx01cf') format('truetype'), url('/themes/custom/eeas_website/fonts/eeas-font/EEAS-Icon-Font.woff?tx01cf') format('woff'), url('/themes/custom/eeas_website/fonts/eeas-font/EEAS-Icon-Font.svg?tx01cf#EEAS-Icon-Font') format('svg'); font-weight: normal; font-style: normal; font-display: block; } @font-face { font-family: 'Raleway'; src: url('/themes/custom/eeas_website/fonts/Raleway/Raleway-VariableFont_wght.ttf'); font-style: normal; } @font-face { font-family: 'Raleway'; src: url('/themes/custom/eeas_website/fonts/Raleway/Raleway-Italic-VariableFont_wght.ttf'); font-style: italic; } @font-face { font-family: 'Roboto'; src: url('/themes/custom/eeas_website/fonts/RobotoFlex-VariableFont_GRAD,XTRA,YOPQ,YTAS,YTDE,YTFI,YTLC,YTUC,opsz,slnt,wdth,wght.ttf'); font-style: normal; } Sorry, you need to enable JavaScript to visit this website. Skip to main content {\"utility\":\"globan\",\"theme\":\"dark\",\"logo\":true,\"link\":true,\"mode\":false} Délégation de l'Union européenne en République du Cameroun et pour la Guinée Equatoriale À propos de nous Notre mission A propos de l'Ambassadeur Voir aussi Le coin de l’Ambassadeur Le siège du SEAE Relations avec l'UE Informations pratiques Informations pratiques Voir aussi Voyager et Étudier Soutien consulaire Projets Global Gateway Projets Voir aussi Voir tous les projets Opportunités Opportunités Voir aussi Postes vacants Subventions Appel d’offres Vente aux enchères Rédaction et ressources Rédaction et ressources Voir aussi Matériels de presse Articles et blogs Publications Campagnes Médiathèque EEAS ARCHIVES Language Website Language English Français Page Translation English Български Español Čeština Dansk Deutsch Eesti Ελληνικά Gaeilge Hrvatski Italiano Latviešu Lietuvių Magyar Malti Nederlands Polski Português Română Slovenčina Slovenščina Suomi Svenska Русский Українська { \"service\": \"etrans\", \"renderAs\": { \"icon\": false, \"button\": false, \"link\": false }, \"exclude\": \".skip-etrans\" } RECHERCHE Search From To Breadcrumb EEAS Cameroun Jeunes artistes du Cameroun : Faites parler votre créativité et votre talent ! {\"service\":\"share\",\"version\":\"…",
+   "description": "MTN EXTERNAL CAREER SITE const HASHBANG_REGEX = /\\/?#\\/(job|requisitions|jobs)\\//; if (window.location.href.match(HASHBANG_REGEX)) { window.location.replace(window.location.href.replace(HASHBANG_REGEX, '/$1/')); } /* 1. General Elements */ img.app-header__logo-image { width: 100px; } button { color: #000000 !important; } hr.candidate-self-service__separator { display: none; } .cs-sign-in__container .buttons-bar__spacer { display: none !important; } li.categories-list__group { background: #ffffff; color: black; border-radius: 4px; transition:all .3s ease-in-out; } li.categories-list__group:hover{ background-color: #000000; } li.categories-list__group:hover a{ text-decoration: none; color:#ffffff !important; cursor:pointer; } .button.apply-flow-pagination__button--prev::before,.button.apply-flow-profile-item-tile__new-tile::before{ background: transparent !important; border: 1px solid #000000 !important; } .button.apply-flow-pagination__button--prev::before{ border: 1px solid #FFCB04 !important } .button::before { border-radius: 90px; background:#FFCB04 !important; z-index:-1; border:none !important; transition: all .3s ease-in-out; } .offer-content-wrapper .button::before { border-radius: 90px; background: #FFCB04 !important; z-index: 0 !important; border: none !important; transition: all .3s ease-in-out; } .offer-content-wrapper .button span.button__label { position: relative; } button.apply-flow-dialog__button--primary::before{ border-radius: 90px; z-index:-1; transition: all .3s ease-in-out; } button.apply-flow-dialog__button--primary:hover::before{ border:1px solid #000000; text-decoration: none; box-shadow: 0px 2px 2px rgb(0 0 0 / 29%); } button.button.apply-flow-profile-item-tile__new-tile { display: flex; width: auto; margin-right: auto !important; } .button:hover::before{ text-decoration: none; box-shadow: 0px 2px 2px rgb(0 0 0 / 29%); } button.app-dialog__close span.app-dialog__close-label { display: none; } button.button.buttons-bar__button.theme-color-1::before { position: absolute; z-index: 0; } .apply-flow__content button.button.buttons-bar__button.theme-color-1 span.button__arrow.button__arrow--right { display: none; } .apply-flow__content button.button.buttons-bar__button.theme-color-1 span.button__label { position: relative; } .apply-flow-pagination__buttons button.apply-flow-pagination__button.apply-flow-pagination__button--prev { background-repeat: no-repeat; background-position: 12px 24px; } .apply-flow-block.apply-flow-block--personal-id…",
    "comment_postuler": {
     "mode": "lien",
-    "valeur": "https://www.eeas.europa.eu/delegations/cameroun/jeunes-artistes-du-cameroun-faites-parler-votre-creativite-et-votre-talent_fr"
+    "valeur": "https://ehle.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs/preview/7571"
    },
    "publie_le": "2026-11-24",
-   "expire_le": "2026-12-07",
+   "expire_le": "2026-12-08",
    "verifie": true,
-   "source_url": "https://www.eeas.europa.eu/delegations/cameroun/jeunes-artistes-du-cameroun-faites-parler-votre-creativite-et-votre-talent_fr",
-   "source_domaine": "eeas.europa.eu",
+   "source_url": "https://ehle.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs/preview/7571",
+   "source_domaine": "ehle.fa.em2.oraclecloud.com",
    "methode_verif": "auto",
    "verifie_le": "2026-12-06",
    "ajoute_par": "veille-auto",
    "profil_international": false,
-   "lien_relais": "https://www.cameroondesks.com/2026/11/concours-dessine-moi-la-carte-de-vux-ue-cameroun-ordinateur-gagner-con.html"
+   "lien_relais": "https://www.cameroondesks.com/2026/10/recrutement-mtn-cameroon-octobre-2026.html"
+  },
+  {
+   "id": "cameroondesks_rss-445af5eaeb",
+   "domaine_swimpe": "local",
+   "type": "emploi",
+   "titre": "Entrée express : Sélection axée sur les catégories (ensembles) - Canada.ca",
+   "organisation": "Gouvernement du Canada (immigration, Entrée express)",
+   "pays": "Cameroun",
+   "ville": "",
+   "domaine": "",
+   "description": "Entrée express : Sélection axée sur les catégories (ensembles) - Canada.ca !function(a){var e=\"https://s.go-mpulse.net/boomerang/\",t=\"addEventListener\";if(\"False\"==\"True\")a.BOOMR_config=a.BOOMR_config||{},a.BOOMR_config.PageParams=a.BOOMR_config.PageParams||{},a.BOOMR_config.PageParams.pci=!0,e=\"https://s2.go-mpulse.net/boomerang/\";if(window.BOOMR_API_key=\"KBFUZ-C9D7G-RB8SX-GRGEN-HGMC9\",function(){function n(e){a.BOOMR_onload=e&&e.timeStamp||(new Date).getTime()}if(!a.BOOMR||!a.BOOMR.version&&!a.BOOMR.snippetExecuted){a.BOOMR=a.BOOMR||{},a.BOOMR.snippetExecuted=!0;var i,_,o,r=document.createElement(\"iframe\");if(a[t])a[t](\"load\",n,!1);else if(a.attachEvent)a.attachEvent(\"onload\",n);r.src=\"javascript:void(0)\",r.title=\"\",r.role=\"presentation\",(r.frameElement||r).style.cssText=\"width:0;height:0;border:0;display:none;\",o=document.getElementsByTagName(\"script\")[0],o.parentNode.insertBefore(r,o);try{_=r.contentWindow.document}catch(O){i=document.domain,r.src=\"javascript:var d=document.open();d.domain='\"+i+\"';void(0);\",_=r.contentWindow.document}_.open()._l=function(){var a=this.createElement(\"script\");if(i)this.domain=i;a.id=\"boomr-if-as\",a.src=e+\"KBFUZ-C9D7G-RB8SX-GRGEN-HGMC9\",BOOMR_lstart=(new Date).getTime(),this.body.appendChild(a)},_.write(\" '),_.close()}}(),\"\".length>0)if(a&&\"performance\"in a&&a.performance&&\"function\"==typeof a.performance.setResourceTimingBufferSize)a.performance.setResourceTimingBufferSize();!function(){if(BOOMR=a.BOOMR||{},BOOMR.plugins=BOOMR.plugins||{},!BOOMR.plugins.AK){var e=\"\"==\"true\"?1:0,t=\"\",n=\"crri5yicc2txg2yvhmmq-f-ad5e3f380-clientnsv4-s.akamaihd.net\",i=\"false\"==\"true\"?2:1,_={\"ak.v\":\"41\",\"ak.cp\":\"653406\",\"ak.ai\":parseInt(\"231651\",10),\"ak.ol\":\"0\",\"ak.cr\":11,\"ak.ipv\":4,\"ak.proto\":\"http/1.1\",\"ak.rid\":\"206b2e08\",\"ak.r\":51208,\"ak.a2\":e,\"ak.m\":\"dscb\",\"ak.n\":\"essl\",\"ak.cport\":6212,\"ak.gh\":\"23.209.83.15\",\"ak.quicv\":\"\",\"ak.tlsv\":\"tls1.3\",\"ak.0rtt\":\"\",\"ak.0rtt.ed\":\"\",\"ak.csrc\":\"-\",\"ak.acc\":\"bbr\",\"ak.t\":\"1796553497\",\"ak.ak\":\"hOBiQwZUYzCg5VSAfCLimQ==WBF30Yfzr3REMTQ9wrEGzOZNZGLJ2haigxptfo3Bi2AGv7Ev7W1T6KHiQe/deYXEkALFIwvXVsKwseW+CksOqWuRGEeiK2F+zjAmuXMZoNtYhbFD+Y7JPSYF2gEm9fwhiolynmhyYkMJ7oWSm2h21Mf1US92kmvQhkfnWiaDQ59RIUkHfzOHPDqW7Bua4j2ZMfB9nYVEkq9ACSUn6KTAsOeMUyHC89lLht4D396Kh0pwTQiJgsK9KiZmvE9CLMSyCwz7gkKJsvKvesXpxyacUKZOVTxi+5KDbvDIt/hw0CV63s/7PcTvzQVISu9w6RQcnqTIdGuXVcpJgrv3I6pflHFXH6knTxXP3417nCxnptduuaup4jmMg8RwVb29kxlT/qY3nX+7Pp8j1ybc0PwvDCzdpCO1znioIZy2pBvdVfw=\",\"ak.pv\":\"851\",\"ak.dpoabenc\":\"\",\"ak.tf\":i};if(\"\"!==t)_[\"ak.ruds\"]=t;va…",
+   "comment_postuler": {
+    "mode": "lien",
+    "valeur": "https://www.canada.ca/fr/immigration-refugies-citoyennete/services/immigrer-canada/entree-express/soumettre-profil/selections-candidats/selection-axee-ensembles.html"
+   },
+   "publie_le": "2026-11-23",
+   "expire_le": "2026-12-07",
+   "verifie": true,
+   "source_url": "https://www.canada.ca/fr/immigration-refugies-citoyennete/services/immigrer-canada/entree-express/soumettre-profil/selections-candidats/selection-axee-ensembles.html",
+   "source_domaine": "canada.ca",
+   "methode_verif": "auto",
+   "verifie_le": "2026-12-06",
+   "ajoute_par": "veille-auto",
+   "profil_international": false,
+   "lien_relais": "https://www.cameroondesks.com/2026/11/entree-express-sante-infirmiers-aides-soignants-sty.html"
+  },
+  {
+   "id": "cameroondesks_rss-ee1ed2e02c",
+   "domaine_swimpe": "local",
+   "type": "emploi",
+   "titre": "Sud Forum 2026, le futur dépôt pétrolier de Kribi en vitrine - Société Camerounaise des Dépôts Pétroliers (SCDP)",
+   "organisation": "SCDP",
+   "pays": "Cameroun",
+   "ville": "",
+   "domaine": "",
+   "description": "var litespeed_docref=sessionStorage.getItem(\"litespeed_docref\");litespeed_docref&&(Object.defineProperty(document,\"referrer\",{get:function(){return litespeed_docref}}),sessionStorage.removeItem(\"litespeed_docref\")); Sud Forum 2026, le futur dépôt pétrolier de Kribi en vitrine - Société Camerounaise des Dépôts Pétroliers (SCDP) {\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"Article\",\"@id\":\"https:\\/\\/scdp.cm\\/sud-forum-2026-le-futur-depot-petrolier-de-kribi-en-vitrine\\/#article\",\"isPartOf\":{\"@id\":\"https:\\/\\/scdp.cm\\/sud-forum-2026-le-futur-depot-petrolier-de-kribi-en-vitrine\\/\"},\"author\":{\"name\":\"Patrick Backinday\",\"@id\":\"https:\\/\\/scdp.cm\\/#\\/schema\\/person\\/bcd68346373c8e9e995b0329cf45ff8a\"},\"headline\":\"Sud Forum 2026, le futur dépôt pétrolier de Kribi en vitrine\",\"datePublished\":\"2026-11-13T06:10:17+00:00\",\"dateModified\":\"2026-11-24T09:37:49+00:00\",\"mainEntityOfPage\":{\"@id\":\"https:\\/\\/scdp.cm\\/sud-forum-2026-le-futur-depot-petrolier-de-kribi-en-vitrine\\/\"},\"wordCount\":478,\"publisher\":{\"@id\":\"https:\\/\\/scdp.cm\\/#organization\"},\"image\":{\"@id\":\"https:\\/\\/scdp.cm\\/sud-forum-2026-le-futur-depot-petrolier-de-kribi-en-vitrine\\/#primaryimage\"},\"thumbnailUrl\":\"https:\\/\\/scdp.cm\\/wp-content\\/uploads\\/2026\\/11\\/35b961ea-2876-4a53-837f-5c0e1371686f.jpeg\",\"articleSection\":[\"actualités\",\"Notre actualité\",\"Vie de l'entreprise\"],\"inLanguage\":\"fr-FR\"},{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/scdp.cm\\/sud-forum-2026-le-futur-depot-petrolier-de-kribi-en-vitrine\\/\",\"url\":\"https:\\/\\/scdp.cm\\/sud-forum-2026-le-futur-depot-petrolier-de-kribi-en-vitrine\\/\",\"name\":\"Sud Forum 2026, le futur dépôt pétrolier de Kribi en vitrine - Société Camerounaise des Dépôts Pétroliers (SCDP)\",\"isPartOf\":{\"@id\":\"https:\\/\\/scdp.cm\\/#website\"},\"primaryImageOfPage\":{\"@id\":\"https:\\/\\/scdp.cm\\/sud-forum-2026-le-futur-depot-petrolier-de-kribi-en-vitrine\\/#primaryimage\"},\"image\":{\"@id\":\"https:\\/\\/scdp.cm\\/sud-forum-2026-le-futur-depot-petrolier-de-kribi-en-vitrine\\/#primaryimage\"},\"thumbnailUrl\":\"https:\\/\\/scdp.cm\\/wp-content\\/uploads\\/2026\\/11\\/35b961ea-2876-4a53-837f-5c0e1371686f.jpeg\",\"datePublished\":\"2026-11-13T06:10:17+00:00\",\"dateModified\":\"2026-11-24T09:37:49+00:00\",\"description\":\"Au Sud Forum 2026 à Kribi, la SCDP a présenté sur son stand le projet du Terminal à Hydrocarbures de Kribi (THK), futur dépôt pétrolier de la région.\",\"inLanguage\":\"fr-FR\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/scdp.cm\\/sud-forum-2026-le-futur-depot-petrolier-de-kribi-en-vitrine\\/\"]}]},{\"@type\"…",
+   "comment_postuler": {
+    "mode": "lien",
+    "valeur": "https://scdp.cm/sud-forum-2026-le-futur-depot-petrolier-de-kribi-en-vitrine/"
+   },
+   "publie_le": "2026-11-23",
+   "expire_le": "2026-12-07",
+   "verifie": true,
+   "source_url": "https://scdp.cm/sud-forum-2026-le-futur-depot-petrolier-de-kribi-en-vitrine/",
+   "source_domaine": "scdp.cm",
+   "methode_verif": "auto",
+   "verifie_le": "2026-12-06",
+   "ajoute_par": "veille-auto",
+   "profil_international": false,
+   "lien_relais": "https://www.cameroondesks.com/2026/11/emplois-scdp-kribi-terminal-petrolier-sty.html"
+  },
+  {
+   "id": "cameroondesks_rss-264a5d238f",
+   "domaine_swimpe": "local",
+   "type": "emploi",
+   "titre": "Seeker - Login",
+   "organisation": "Portail ERA",
+   "pays": "Cameroun",
+   "ville": "",
+   "domaine": "",
+   "description": "Seeker - Login @font-face { font-family: \"fontSpy\"; font-style: normal; font-weight: normal; src: url('/dos-era/font/fontSpy.eot'); src: url('/dos-era/font/fontSpy.eot?#iefix') format('embedded-opentype'), url('/dos-era/font/fontSpy.woff') format('woff'), url('/dos-era/font/fontSpy.ttf') format('truetype'), url('/dos-era/font/fontSpy.svg') format('svg'); } @font-face { font-family: 'Nunito Variable'; font-style: normal; font-display: swap; font-weight: 200 1000; src: url('/dos-era/font/nunito-latin-wght-normal.woff2') format('woff2-variations'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; } @font-face { font-family: \"Nunito\"; font-style: normal; font-weight: 400; src: url('/dos-era/font/nunito-latin-400-normal.woff2') format('woff2'); } $(document).ready(function(){ $('body').addClass('webfont-disabled'); fontSpy('fontSpy', { failure: function() { $('head').append(' '); $('head').append(' '); }, success: function() { $('body').removeClass('webfont-disabled'); } }); }) var isNewOBMode = false; function addErrorMessage(errorMsg) { $(\"#loginError\").empty(); $(\"#loginError\").attr('aria-live', \"assertive \"); var html = ' Your login attempt was not successful. Reason: ' if (errorMsg == 'invalid') { html += 'The Email address and/or password was invalid. Please try again. '; } else if (errorMsg == 'locked') { html += 'Your login attempt was not successful. The e-mail address and/or password is invalid. Please try again or contact your Agency representative. '; } else if (errorMsg == 'totp') { html += 'The Verification Code is invalid. Please try again. '; } $('#loginError').append(html); } // 0 && back.charAt(0)=='&'){ back = back.substring(1, back.length); } }else{ front = url.substring(0, firstQuestionIndex+1); back = url.substring(firstQuestionIndex+1, url.length); } if(back.length==0){ return front+'_ref=z2dlvepnpt0'; }else if(back.charAt(0)=='#'){ return front+'_ref=z2dlvepnpt0'+back; }else if(url.indexOf('&',firstQuestionIndex)!=-1){ return front+'_ref=z2dlvepnpt0&'+back; }else{ return front+'_ref=z2dlvepnpt0&'+back; } } } /* * Overriding the default window.open functionality to add the _ref token */ var originalWindowOpen = window.open; window.open = function(url, windowName, windowFeatures){ return originalWindowOpen(addRefToUrl(url), windowName, windowFeatures); } } /* * Only internal domain urls will receive the CSRF token */ func…",
+   "comment_postuler": {
+    "mode": "lien",
+    "valeur": "https://erajobs.state.gov/dos-era/vacancy/viewVacancyDetail.hms?_ref=dgznv0nnpt0&amp;returnToSearch=true&amp;jnum=79224&amp;orgId=73"
+   },
+   "publie_le": "2026-11-23",
+   "expire_le": "2026-12-07",
+   "verifie": true,
+   "source_url": "https://erajobs.state.gov/dos-era/vacancy/viewVacancyDetail.hms?_ref=dgznv0nnpt0&amp;returnToSearch=true&amp;jnum=79224&amp;orgId=73",
+   "source_domaine": "erajobs.state.gov",
+   "methode_verif": "auto",
+   "verifie_le": "2026-12-06",
+   "ajoute_par": "veille-auto",
+   "profil_international": false,
+   "lien_relais": "https://www.cameroondesks.com/2026/11/recrutement-ambassade-des-etats-unis-yaounde-novembre-job.html"
+  },
+  {
+   "id": "concoursn_rss-727151aa03",
+   "domaine_swimpe": "local",
+   "type": "emploi",
+   "titre": "Contact Centre Team Leader - Senegal - BURN MANUFACTURING - Career Page",
+   "organisation": "",
+   "pays": "Sénégal",
+   "ville": "",
+   "domaine": "",
+   "description": "Contact Centre Team Leader - Senegal - BURN MANUFACTURING - Career Page Date.now = Date.now || function() { return +new Date; }; (window.NREUM||(NREUM={})).init={\"privacy\":{\"cookies_enabled\":true},\"ajax\":{\"deny_list\":[\"bam.nr-data.net\"]},\"feature_flags\":[\"rum_v2\"],\"distributed_tracing\":{\"enabled\":true}};(window.NREUM||(NREUM={})).loader_config={\"agentID\":\"29127180\",\"accountID\":\"135748\",\"trustKey\":\"28811\",\"xpid\":\"VQUCVlJbGwEJVVNVBgYC\",\"licenseKey\":\"7232591015\",\"applicationID\":\"29127175\",\"browserID\":\"29127180\"};;/*! For license information please see nr-loader-spa-1.324.1.min.js.LICENSE.txt */ (()=>{var e={8122(e,t,r){\"use strict\";r.d(t,{a:()=>i});var n=r(944);function i(e,t){try{if(!e||\"object\"!=typeof e)return(0,n.R)(3);if(!t||\"object\"!=typeof t)return(0,n.R)(4);const r=Object.create(Object.getPrototypeOf(t),Object.getOwnPropertyDescriptors(t)),s=0===Object.keys(r).length?e:r;for(let a in s)if(void 0!==e[a])try{if(null===e[a]){r[a]=null;continue}Array.isArray(e[a])&&Array.isArray(t[a])?r[a]=Array.from(new Set([...e[a],...t[a]])):e[a]instanceof Map||e[a]instanceof Set||e[a]instanceof Date||e[a]instanceof RegExp?r[a]=e[a]:\"object\"==typeof e[a]&&null!==t[a]&&\"object\"==typeof t[a]?r[a]=i(e[a],t[a]):r[a]=e[a]}catch(e){r[a]||(0,n.R)(1,e)}return r}catch(e){(0,n.R)(2,e)}}},2555(e,t,r){\"use strict\";r.d(t,{f:()=>a});var n=r(384),i=r(8122);const s={beacon:n.NT.beacon,errorBeacon:n.NT.errorBeacon,licenseKey:void 0,applicationID:void 0,sa:void 0,queueTime:void 0,applicationTime:void 0,ttGuid:void 0,user:void 0,account:void 0,product:void 0,extra:void 0,jsAttributes:{},userAttributes:void 0,atts:void 0,transactionName:void 0,tNamePlain:void 0};function a(e){try{return!!e.licenseKey&&!!e.errorBeacon&&!!e.applicationID}catch(e){return!1}}r.d(t,[\"D\",0,e=>(0,i.a)(e,s)])},7699(e,t,r){\"use strict\";var n=r(860);const i=1e6,s={[n.K7.logging]:!0,[n.K7.genericEvents]:!0,[n.K7.jserrors]:!0,[n.K7.ajax]:!0};r.d(t,[\"It\",0,i,\"KC\",0,s,\"qh\",0,\"SESSION_ERROR\",\"zd\",0,5e5])},9324(e,t,r){\"use strict\";r.d(t,[\"A\",0,\"@newrelic/rrweb\",\"x\",0,\"1.324.1\"])},981(e,t,r){\"use strict\";r.d(t,[\"R\",0,{AJAX:\"AjaxRequest\",PA:\"PageAction\",UA:\"UserAction\",BP:\"BrowserPerformance\",WS:\"WebSocket\",SPV:\"SecurityPolicyViolation\",JSE:\"JavaScriptError\",LOG:\"Log\",PVE:\"PageView\",PVT:\"PageViewTiming\",SR:\"SessionReplay\",ST:\"SessionTrace\",BI:\"BrowserInteraction\"}])},9752(e,t,r){\"use strict\";const n=\"newrelic-iframe-\",i=n+\"timing-update\",s=n+\"api\",a=n+\"api-response\",o=n+\"vitals-update\",c=n+\"ajax\";r.d(t,[\"$8\",0,o,\"Gi\",0,a,\"…",
+   "comment_postuler": {
+    "mode": "lien",
+    "valeur": "https://burnmanufacturing.applytojob.com/apply/4uebtrcqCG/Contact-Centre-Team-Leader-Senegal"
+   },
+   "publie_le": "2026-11-23",
+   "expire_le": "2026-12-14",
+   "verifie": true,
+   "source_url": "https://burnmanufacturing.applytojob.com/apply/4uebtrcqCG/Contact-Centre-Team-Leader-Senegal",
+   "source_domaine": "burnmanufacturing.applytojob.com",
+   "methode_verif": "auto",
+   "verifie_le": "2026-12-06",
+   "ajoute_par": "veille-auto",
+   "profil_international": false,
+   "lien_relais": "https://concoursn.com/burn-manufacturing-recrute-01-cheffe-dequipe-du-centre-de-contact/"
+  },
+  {
+   "id": "concoursn_rss-bcc2c38994",
+   "domaine_swimpe": "local",
+   "type": "emploi",
+   "titre": "Talentech - Page Overview",
+   "organisation": "",
+   "pays": "Cameroun",
+   "ville": "",
+   "domaine": "",
+   "description": "Talentech - Page Overview $(document).ready(function () { if (window.self !== window.top){ $('.zoom').hide(); } }); navigator.sayswho = (function () { var ua = navigator.userAgent, tem, M = ua.match(/(opera|chrome|safari|firefox|msie|trident(?=\\/))\\/?\\s*(\\d+)/i) || []; if (/trident/i.test(M[1])) { tem = /\\brv[ :]+(\\d+)/g.exec(ua) || []; return 'IE ' + (tem[1] || ''); } if (M[1] === 'Chrome') { tem = ua.match(/\\b(OPR|Edg|Edge|UBrowser)\\/(\\d+)/); if (tem != null) return tem.slice(1).join(' ').replace('OPR', 'Opera'); } // check if it is a web view. //var is_uiwebview = /(iPhone|iPod|iPad).*AppleWebKit(?!.*Safari)/i.test(navigator.userAgent); //if (is_uiwebview) { // return \"webview 0\"; //} //detection of iphone/ipad/ipod if (M.length === 0) { if (iOS()) { return \"webview 0\"; } } M = M[2] ? [M[1], M[2]] : [navigator.appName, navigator.appVersion, '-?']; if ((tem = ua.match(/version\\/(\\d+)/i)) != null) M.splice(1, 1, tem[1]); return M.join(' '); })(); function iOS() { return [ 'iPad Simulator', 'iPhone Simulator', 'iPod Simulator', 'iPad', 'iPhone', 'iPod' ].includes(navigator.platform) // iPad on iOS 13 detection || (navigator.userAgent.includes(\"Mac\") && \"ontouchend\" in document) } $(document).ready(function () { //Check cookie and show/hide warning if ($(\"#ctl00_ctl00_HiddenField_browserCookie\").val() == 'true') { $('#Div_WarningPopup').hide(); } else { var str = navigator.sayswho; var browser = str.substring(0, str.indexOf(\" \")); browser = browser.toLowerCase(); var validbrowser = [\"firefox\", \"safari\", \"opera\", \"edge\", \"edg\", \"chrome\", \"webview\"]; if (validbrowser.indexOf(browser) >= 0) { $('#Div_WarningPopup').hide(); } else { //$('#span_debugInfo').text(\"Your browser details(browser : \" + browser + // \", userAgent : \" + navigator.userAgent + // \", platform : \" + navigator.platform + \", appName : \" + // navigator.appName + \", appVersion : \" + navigator.appVersion + \")\"); $('#Div_WarningPopup').show(); } } }); var hostName = window.location.hostname; var trackerId = \"GTM-TJ222W\"; // default // if (hostName == \"candidate.hr-manager.net\" || hostName == \"stage-candidate.hr-manager.net\") { // trackerId = \"GTM-TJ222W\"; // } try { document.write(unescape( \"%3Cscript%3E\\n\" + \"dataLayer = [{\\n\" + \"'customerId': '1036',\\n\" + \"'sessionId': '4jqtc4iwhnyodegeyukklywj'\\n\" + \"}];\\n\" + \"%3C/script%3E\\n\"+ \"%3C!-- Google Tag Manager --%3E\\n\" + '%3Cnoscript%3E%3Ciframe src=\"//www.googletagmanager.com/ns.html?id=' + trackerId + '&customerId=1036&sessionId=4jqtc4iwhnyodegeyuk…",
+   "comment_postuler": {
+    "mode": "lien",
+    "valeur": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=1036&amp;ProjectId=177228&amp;DepartmentId=19109&amp;MediaId=5"
+   },
+   "publie_le": "2026-11-21",
+   "expire_le": "2026-12-12",
+   "verifie": true,
+   "source_url": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=1036&amp;ProjectId=177228&amp;DepartmentId=19109&amp;MediaId=5",
+   "source_domaine": "candidate.hr-manager.net",
+   "methode_verif": "auto",
+   "verifie_le": "2026-12-06",
+   "ajoute_par": "veille-auto",
+   "profil_international": false,
+   "lien_relais": "https://concoursn.com/drc-recrute-01-project-manager-open-to-nationals-and-expatriates/"
+  },
+  {
+   "id": "lesopportunites_rss-fa45faac13",
+   "domaine_swimpe": "local",
+   "type": "emploi",
+   "titre": "Recrutement d'enquêteurs.trices terrain – Coopération sécuritaire et droits humains - Coordination SUD",
+   "organisation": "Coordination SUD",
+   "pays": "Côte d'Ivoire",
+   "ville": "",
+   "domaine": "",
+   "description": "(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-KRRQC38H'); window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',{\"ad_personalization\":\"denied\",\"ad_storage\":\"denied\",\"ad_user_data\":\"denied\",\"analytics_storage\":\"denied\",\"functionality_storage\":\"denied\",\"security_storage\":\"denied\",\"personalization_storage\":\"denied\",\"region\":[\"AT\",\"BE\",\"BG\",\"CH\",\"CY\",\"CZ\",\"DE\",\"DK\",\"EE\",\"ES\",\"FI\",\"FR\",\"GB\",\"GR\",\"HR\",\"HU\",\"IE\",\"IS\",\"IT\",\"LI\",\"LT\",\"LU\",\"LV\",\"MT\",\"NL\",\"NO\",\"PL\",\"PT\",\"RO\",\"SE\",\"SI\",\"SK\"],\"wait_for_update\":500});window._googlesitekitConsentCategoryMap={\"statistics\":[\"analytics_storage\"],\"marketing\":[\"ad_storage\",\"ad_user_data\",\"ad_personalization\"],\"functional\":[\"functionality_storage\",\"security_storage\"],\"preferences\":[\"personalization_storage\"]};window._googlesitekitConsents={\"ad_personalization\":\"denied\",\"ad_storage\":\"denied\",\"ad_user_data\":\"denied\",\"analytics_storage\":\"denied\",\"functionality_storage\":\"denied\",\"security_storage\":\"denied\",\"personalization_storage\":\"denied\",\"region\":[\"AT\",\"BE\",\"BG\",\"CH\",\"CY\",\"CZ\",\"DE\",\"DK\",\"EE\",\"ES\",\"FI\",\"FR\",\"GB\",\"GR\",\"HR\",\"HU\",\"IE\",\"IS\",\"IT\",\"LI\",\"LT\",\"LU\",\"LV\",\"MT\",\"NL\",\"NO\",\"PL\",\"PT\",\"RO\",\"SE\",\"SI\",\"SK\"],\"wait_for_update\":500}; Recrutement d'enquêteurs.trices terrain – Coopération sécuritaire et droits humains - Coordination SUD {\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/www.coordinationsud.org\\/appel-offre\\/recrutement-des-charge%c2%b7e-de-recherche-terrain-cooperation-securitaire-et-droits-humains\\/\",\"url\":\"https:\\/\\/www.coordinationsud.org\\/appel-offre\\/recrutement-des-charge%c2%b7e-de-recherche-terrain-cooperation-securitaire-et-droits-humains\\/\",\"name\":\"Recrutement d'enquêteurs.trices terrain – Coopération sécuritaire et droits humains - Coordination SUD\",\"isPartOf\":{\"@id\":\"https:\\/\\/www.coordinationsud.org\\/#website\"},\"primaryImageOfPage\":{\"@id\":\"https:\\/\\/www.coordinationsud.org\\/appel-offre\\/recrutement-des-charge%c2%b7e-de-recherche-terrain-cooperation-securitaire-et-droits-humains\\/#primaryimage\"},\"image\":{\"@id\":\"https:\\/\\/www.coordinationsud.org\\/appel-offre\\/recrutement-des-charge%c2%b7e-de-recherche-terrain-cooperation-securitaire-et-droits-humains\\/…",
+   "comment_postuler": {
+    "mode": "lien",
+    "valeur": "https://www.coordinationsud.org/appel-offre/recrutement-des-charge·e-de-recherche-terrain-cooperation-securitaire-et-droits-humains/"
+   },
+   "publie_le": "2026-11-20",
+   "expire_le": "2026-12-11",
+   "verifie": true,
+   "source_url": "https://www.coordinationsud.org/appel-offre/recrutement-des-charge·e-de-recherche-terrain-cooperation-securitaire-et-droits-humains/",
+   "source_domaine": "coordinationsud.org",
+   "methode_verif": "auto",
+   "verifie_le": "2026-12-06",
+   "ajoute_par": "veille-auto",
+   "profil_international": false,
+   "lien_relais": "https://www.lesopportunites.com/opportunite/afrique/avis-de-recrutement/droit/avis-de-recrutement-des-enqueteurs-trices-terrain-dans-le-cadre-du-projet-cooperations-securitaires-et-droits-humains-en-afrique-benin-burundi-tchad-congo-cote-divoire-gab/?utm_source=rss&utm_medium=rss&utm_campaign=avis-de-recrutement-des-enqueteurs-trices-terrain-dans-le-cadre-du-projet-cooperations-securitaires-et-droits-humains-en-afrique-benin-burundi-tchad-congo-cote-divoire-gab"
+  },
+  {
+   "id": "veille-d41ab50c79",
+   "domaine_swimpe": "local",
+   "type": "emploi",
+   "titre": "Recrutement d'enquêteurs.trices terrain – Coopération sécuritaire et droits humains - Coordination SUD",
+   "organisation": "Coordination SUD",
+   "pays": "Côte d'Ivoire",
+   "ville": "",
+   "domaine": "",
+   "description": "(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-KRRQC38H'); window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',{\"ad_personalization\":\"denied\",\"ad_storage\":\"denied\",\"ad_user_data\":\"denied\",\"analytics_storage\":\"denied\",\"functionality_storage\":\"denied\",\"security_storage\":\"denied\",\"personalization_storage\":\"denied\",\"region\":[\"AT\",\"BE\",\"BG\",\"CH\",\"CY\",\"CZ\",\"DE\",\"DK\",\"EE\",\"ES\",\"FI\",\"FR\",\"GB\",\"GR\",\"HR\",\"HU\",\"IE\",\"IS\",\"IT\",\"LI\",\"LT\",\"LU\",\"LV\",\"MT\",\"NL\",\"NO\",\"PL\",\"PT\",\"RO\",\"SE\",\"SI\",\"SK\"],\"wait_for_update\":500});window._googlesitekitConsentCategoryMap={\"statistics\":[\"analytics_storage\"],\"marketing\":[\"ad_storage\",\"ad_user_data\",\"ad_personalization\"],\"functional\":[\"functionality_storage\",\"security_storage\"],\"preferences\":[\"personalization_storage\"]};window._googlesitekitConsents={\"ad_personalization\":\"denied\",\"ad_storage\":\"denied\",\"ad_user_data\":\"denied\",\"analytics_storage\":\"denied\",\"functionality_storage\":\"denied\",\"security_storage\":\"denied\",\"personalization_storage\":\"denied\",\"region\":[\"AT\",\"BE\",\"BG\",\"CH\",\"CY\",\"CZ\",\"DE\",\"DK\",\"EE\",\"ES\",\"FI\",\"FR\",\"GB\",\"GR\",\"HR\",\"HU\",\"IE\",\"IS\",\"IT\",\"LI\",\"LT\",\"LU\",\"LV\",\"MT\",\"NL\",\"NO\",\"PL\",\"PT\",\"RO\",\"SE\",\"SI\",\"SK\"],\"wait_for_update\":500}; Recrutement d'enquêteurs.trices terrain – Coopération sécuritaire et droits humains - Coordination SUD {\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/www.coordinationsud.org\\/appel-offre\\/recrutement-des-charge%c2%b7e-de-recherche-terrain-cooperation-securitaire-et-droits-humains\\/\",\"url\":\"https:\\/\\/www.coordinationsud.org\\/appel-offre\\/recrutement-des-charge%c2%b7e-de-recherche-terrain-cooperation-securitaire-et-droits-humains\\/\",\"name\":\"Recrutement d'enquêteurs.trices terrain – Coopération sécuritaire et droits humains - Coordination SUD\",\"isPartOf\":{\"@id\":\"https:\\/\\/www.coordinationsud.org\\/#website\"},\"primaryImageOfPage\":{\"@id\":\"https:\\/\\/www.coordinationsud.org\\/appel-offre\\/recrutement-des-charge%c2%b7e-de-recherche-terrain-cooperation-securitaire-et-droits-humains\\/#primaryimage\"},\"image\":{\"@id\":\"https:\\/\\/www.coordinationsud.org\\/appel-offre\\/recrutement-des-charge%c2%b7e-de-recherche-terrain-cooperation-securitaire-et-droits-humains\\/…",
+   "comment_postuler": {
+    "mode": "lien",
+    "valeur": "https://www.coordinationsud.org/appel-offre/recrutement-des-charge·e-de-recherche-terrain-cooperation-securitaire-et-droits-humains/"
+   },
+   "publie_le": "2026-11-20",
+   "expire_le": "2026-12-11",
+   "verifie": true,
+   "source_url": "https://www.coordinationsud.org/appel-offre/recrutement-des-charge·e-de-recherche-terrain-cooperation-securitaire-et-droits-humains/",
+   "source_domaine": "coordinationsud.org",
+   "methode_verif": "auto",
+   "verifie_le": "2026-12-06",
+   "ajoute_par": "veille-auto",
+   "profil_international": false,
+   "lien_relais": "https://www.lesopportunites.com/opportunite/afrique/avis-de-recrutement/droit/avis-de-recrutement-des-enqueteurs-trices-terrain-dans-le-cadre-du-projet-cooperations-securitaires-et-droits-humains-en-afrique-benin-burundi-tchad-congo-cote-divoire-gab/"
   },
   {
    "id": "veille-28cc185fbe",
@@ -149,6 +724,106 @@
    "ajoute_par": "veille-auto",
    "profil_international": false,
    "lien_relais": "https://www.lesopportunites.com/opportunite/cameroun/volontaires/sciences-sociales/unicef-recrute-20-volontaires-mobilisateurs-communautaires-en-republique-centrafricaine-rca/"
+  },
+  {
+   "id": "concoursn_rss-7fd26be232",
+   "domaine_swimpe": "local",
+   "type": "formation",
+   "titre": "Talentech - Page Overview",
+   "organisation": "",
+   "pays": "Cameroun",
+   "ville": "",
+   "domaine": "",
+   "description": "Talentech - Page Overview $(document).ready(function () { if (window.self !== window.top){ $('.zoom').hide(); } }); navigator.sayswho = (function () { var ua = navigator.userAgent, tem, M = ua.match(/(opera|chrome|safari|firefox|msie|trident(?=\\/))\\/?\\s*(\\d+)/i) || []; if (/trident/i.test(M[1])) { tem = /\\brv[ :]+(\\d+)/g.exec(ua) || []; return 'IE ' + (tem[1] || ''); } if (M[1] === 'Chrome') { tem = ua.match(/\\b(OPR|Edg|Edge|UBrowser)\\/(\\d+)/); if (tem != null) return tem.slice(1).join(' ').replace('OPR', 'Opera'); } // check if it is a web view. //var is_uiwebview = /(iPhone|iPod|iPad).*AppleWebKit(?!.*Safari)/i.test(navigator.userAgent); //if (is_uiwebview) { // return \"webview 0\"; //} //detection of iphone/ipad/ipod if (M.length === 0) { if (iOS()) { return \"webview 0\"; } } M = M[2] ? [M[1], M[2]] : [navigator.appName, navigator.appVersion, '-?']; if ((tem = ua.match(/version\\/(\\d+)/i)) != null) M.splice(1, 1, tem[1]); return M.join(' '); })(); function iOS() { return [ 'iPad Simulator', 'iPhone Simulator', 'iPod Simulator', 'iPad', 'iPhone', 'iPod' ].includes(navigator.platform) // iPad on iOS 13 detection || (navigator.userAgent.includes(\"Mac\") && \"ontouchend\" in document) } $(document).ready(function () { //Check cookie and show/hide warning if ($(\"#ctl00_ctl00_HiddenField_browserCookie\").val() == 'true') { $('#Div_WarningPopup').hide(); } else { var str = navigator.sayswho; var browser = str.substring(0, str.indexOf(\" \")); browser = browser.toLowerCase(); var validbrowser = [\"firefox\", \"safari\", \"opera\", \"edge\", \"edg\", \"chrome\", \"webview\"]; if (validbrowser.indexOf(browser) >= 0) { $('#Div_WarningPopup').hide(); } else { //$('#span_debugInfo').text(\"Your browser details(browser : \" + browser + // \", userAgent : \" + navigator.userAgent + // \", platform : \" + navigator.platform + \", appName : \" + // navigator.appName + \", appVersion : \" + navigator.appVersion + \")\"); $('#Div_WarningPopup').show(); } } }); var hostName = window.location.hostname; var trackerId = \"GTM-TJ222W\"; // default // if (hostName == \"candidate.hr-manager.net\" || hostName == \"stage-candidate.hr-manager.net\") { // trackerId = \"GTM-TJ222W\"; // } try { document.write(unescape( \"%3Cscript%3E\\n\" + \"dataLayer = [{\\n\" + \"'customerId': '1036',\\n\" + \"'sessionId': 'aep4t4qwq1p4ohlwgd33strl'\\n\" + \"}];\\n\" + \"%3C/script%3E\\n\"+ \"%3C!-- Google Tag Manager --%3E\\n\" + '%3Cnoscript%3E%3Ciframe src=\"//www.googletagmanager.com/ns.html?id=' + trackerId + '&customerId=1036&sessionId=aep4t4qwq1p4ohlwgd3…",
+   "comment_postuler": {
+    "mode": "lien",
+    "valeur": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=1036&amp;ProjectId=177214&amp;DepartmentId=19109&amp;SkipAdvertisement=true"
+   },
+   "publie_le": "2026-11-17",
+   "expire_le": "2026-12-08",
+   "verifie": true,
+   "source_url": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=1036&amp;ProjectId=177214&amp;DepartmentId=19109&amp;SkipAdvertisement=true",
+   "source_domaine": "candidate.hr-manager.net",
+   "methode_verif": "auto",
+   "verifie_le": "2026-12-06",
+   "ajoute_par": "veille-auto",
+   "profil_international": false,
+   "lien_relais": "https://concoursn.com/drc-recrute-01-chargee-gestion-de-linformation/"
+  },
+  {
+   "id": "concoursn_rss-e9e378ce87",
+   "domaine_swimpe": "local",
+   "type": "stage",
+   "titre": "HR Manager - Talent Recruiter",
+   "organisation": "",
+   "pays": "Cameroun",
+   "ville": "",
+   "domaine": "",
+   "description": "ï»¿ HR Manager - Talent Recruiter function GetQueryParameter(name) { name = name.replace(/[\\[]/, \"\\\\\\[\").replace(/[\\]]/, \"\\\\\\]\"); var regexS = \"[\\\\?&]\" + name + \"=([^&#]*)\"; var regex = new RegExp(regexS); var results = regex.exec(window.location.href); if (results == null) { return ''; } else { return results[1]; } } function SetLanguage(lang) { if (lang == null || lang == typeof ('undefined') || lang == '') { lang = GetQueryParameter('language'); } if (lang == null || lang == typeof ('undefined') || lang == '') { lang = 'en'; // Default fallback } var messageWrapper = document.getElementById('message-wrapper'); var divs = messageWrapper.getElementsByTagName('div'); if (lang != null && lang != typeof ('undefined')) { for (var i = 0; i body, p, br, nobr, div, table, tr, th, td, a, textarea, input, select, option { color: #4E4D4D; font-family: Verdana,Arial,Helvetica,sans-serif; font-size: 11px; } table { border-collapse: collapse; } #message-wrapper div { margin: 15px; } p { line-height: 25px; margin-top: 0; } a { white-space: nowrap; } a:link { color: #147ECF; text-decoration: none; } a:visited { color: #147ECF; text-decoration: none; } a:hover { color: #F17903; text-decoration: none; } a:active { color: #147ECF; text-decoration: none; } Deutsch | Dansk | English | EspaÃ±ol | Eesti | Suomi Norsk | Polski | Svenska | LietuviÅ¡kai | LatvieÅ¡u | Ð ÑÑÑÐºÐ¸Ð¹ Wir bedauern... Im System ist ein unerwarteter Fehler aufgetreten, wir bedauern die hiermit verbundenen Unannehmlichkeiten. Der Vorfall wurde protokolliert und wir werden versuchen, den Fehler baldmöglichst zu beheben. Falls der Fehler weiterhin auftritt, teilen Sie uns dies bitte unter Angabe von Tag und Uhrzeit des Auftretens mit. Unsere Kontaktdaten finden Sie auf unserer Internetseite unter http://www.hr-manager.net « Zurück Vi beklagerâ¦ LÃ¸sningen er stÃ¸dt pÃ¥ en uventet fejl. Vi beklager den ulejlighed, som dette mÃ¥tte medfÃ¸re for dig. HÃ¦ndelsen er blevet registreret, og vore teknikere er i fuld gang med at undersÃ¸ge sagen. SÃ¥fremt fejlen vedbliver med at optrÃ¦de, tag da venligst kontakt med os med information om dato og klokkeslÃ¦t for hÃ¦ndelsen. Du kan finde vore supportoplysninger pÃ¥ vor hjemmeside http://www.hr-manager.net « Go Back We apologize... The system has encountered an unexpected error. We apologize for the inconvenience. This incident has been logged and we are looking into the issue. If this error persists, please contact us and state the day and time that you received t…",
+   "comment_postuler": {
+    "mode": "lien",
+    "valeur": "https://candidate.hr-manager.net/ApplicationForm/SinglePageApplicationForm.aspx?cid=1036&amp;departmentId=19109&amp;ProjectId=177213"
+   },
+   "publie_le": "2026-11-17",
+   "expire_le": "2026-12-08",
+   "verifie": true,
+   "source_url": "https://candidate.hr-manager.net/ApplicationForm/SinglePageApplicationForm.aspx?cid=1036&amp;departmentId=19109&amp;ProjectId=177213",
+   "source_domaine": "candidate.hr-manager.net",
+   "methode_verif": "auto",
+   "verifie_le": "2026-12-06",
+   "ajoute_par": "veille-auto",
+   "profil_international": false,
+   "lien_relais": "https://concoursn.com/drc-recrute-01-specialiste-partenariats-subventions-et-reporting-recrutement-interne-et-externe/"
+  },
+  {
+   "id": "concoursn_rss-111555aea1",
+   "domaine_swimpe": "local",
+   "type": "emploi",
+   "titre": "Talentech - Page Overview",
+   "organisation": "",
+   "pays": "Cameroun",
+   "ville": "",
+   "domaine": "",
+   "description": "Talentech - Page Overview $(document).ready(function () { if (window.self !== window.top){ $('.zoom').hide(); } }); navigator.sayswho = (function () { var ua = navigator.userAgent, tem, M = ua.match(/(opera|chrome|safari|firefox|msie|trident(?=\\/))\\/?\\s*(\\d+)/i) || []; if (/trident/i.test(M[1])) { tem = /\\brv[ :]+(\\d+)/g.exec(ua) || []; return 'IE ' + (tem[1] || ''); } if (M[1] === 'Chrome') { tem = ua.match(/\\b(OPR|Edg|Edge|UBrowser)\\/(\\d+)/); if (tem != null) return tem.slice(1).join(' ').replace('OPR', 'Opera'); } // check if it is a web view. //var is_uiwebview = /(iPhone|iPod|iPad).*AppleWebKit(?!.*Safari)/i.test(navigator.userAgent); //if (is_uiwebview) { // return \"webview 0\"; //} //detection of iphone/ipad/ipod if (M.length === 0) { if (iOS()) { return \"webview 0\"; } } M = M[2] ? [M[1], M[2]] : [navigator.appName, navigator.appVersion, '-?']; if ((tem = ua.match(/version\\/(\\d+)/i)) != null) M.splice(1, 1, tem[1]); return M.join(' '); })(); function iOS() { return [ 'iPad Simulator', 'iPhone Simulator', 'iPod Simulator', 'iPad', 'iPhone', 'iPod' ].includes(navigator.platform) // iPad on iOS 13 detection || (navigator.userAgent.includes(\"Mac\") && \"ontouchend\" in document) } $(document).ready(function () { //Check cookie and show/hide warning if ($(\"#ctl00_ctl00_HiddenField_browserCookie\").val() == 'true') { $('#Div_WarningPopup').hide(); } else { var str = navigator.sayswho; var browser = str.substring(0, str.indexOf(\" \")); browser = browser.toLowerCase(); var validbrowser = [\"firefox\", \"safari\", \"opera\", \"edge\", \"edg\", \"chrome\", \"webview\"]; if (validbrowser.indexOf(browser) >= 0) { $('#Div_WarningPopup').hide(); } else { //$('#span_debugInfo').text(\"Your browser details(browser : \" + browser + // \", userAgent : \" + navigator.userAgent + // \", platform : \" + navigator.platform + \", appName : \" + // navigator.appName + \", appVersion : \" + navigator.appVersion + \")\"); $('#Div_WarningPopup').show(); } } }); var hostName = window.location.hostname; var trackerId = \"GTM-TJ222W\"; // default // if (hostName == \"candidate.hr-manager.net\" || hostName == \"stage-candidate.hr-manager.net\") { // trackerId = \"GTM-TJ222W\"; // } try { document.write(unescape( \"%3Cscript%3E\\n\" + \"dataLayer = [{\\n\" + \"'customerId': '1036',\\n\" + \"'sessionId': 'wvzchz3wesxyp2po5demgtb1'\\n\" + \"}];\\n\" + \"%3C/script%3E\\n\"+ \"%3C!-- Google Tag Manager --%3E\\n\" + '%3Cnoscript%3E%3Ciframe src=\"//www.googletagmanager.com/ns.html?id=' + trackerId + '&customerId=1036&sessionId=wvzchz3wesxyp2po5de…",
+   "comment_postuler": {
+    "mode": "lien",
+    "valeur": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=1036&amp;ProjectId=177215&amp;DepartmentId=19109&amp;SkipAdvertisement=true"
+   },
+   "publie_le": "2026-11-17",
+   "expire_le": "2026-12-08",
+   "verifie": true,
+   "source_url": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=1036&amp;ProjectId=177215&amp;DepartmentId=19109&amp;SkipAdvertisement=true",
+   "source_domaine": "candidate.hr-manager.net",
+   "methode_verif": "auto",
+   "verifie_le": "2026-12-06",
+   "ajoute_par": "veille-auto",
+   "profil_international": false,
+   "lien_relais": "https://concoursn.com/drc-recrute-01-chargee-protection-et-cohesion-sociale-garoua-boulai/"
+  },
+  {
+   "id": "concoursn_rss-43be6ccfdd",
+   "domaine_swimpe": "local",
+   "type": "emploi",
+   "titre": "Epidémies et maladies émergentes - ALIMA",
+   "organisation": "ALIMA (ONG médicale)",
+   "pays": "Sénégal",
+   "ville": "",
+   "domaine": "",
+   "description": "#moove_gdpr_cookie_info_bar,#moove_gdpr_cookie_modal,#moove_gdpr_save_popup_settings_button{display:none!important} /* ydu_alima_gtm */ (function () { function showBanner() { var s = document.getElementById('ydu-alima-gdpr-hide'); if (s) { s.remove(); } } function outside() { // hors Europe : pas de banniere, consentement accorde (Moove le refuse par defaut), puis GTM window.dataLayer = window.dataLayer || []; function gtag() { dataLayer.push(arguments); } gtag('consent', 'update', {ad_storage: 'granted', analytics_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', functionality_storage: 'granted', personalization_storage: 'granted', security_storage: 'granted'}); // Moove peut deja avoir charge ce conteneur (reglages Google Tag Manager de Moove) : pas de doublon if (document.querySelector('script[src*=\"id=GTM-MVMS4CL\"]') || (window.google_tag_manager && window.google_tag_manager['GTM-MVMS4CL'])) { return; } (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0], j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src= 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f); })(window,document,'script','dataLayer','GTM-MVMS4CL'); } // Moove (scripts differes) pose son propre consentement \"denied\" ; on attend ce signal (max 4 s) avant d'accorder le notre, sinon il ecrase le notre function afterMoove(done) { var n = 0; (function poll() { var dl = window.dataLayer || [], seen = false; for (var i = 0; i 40) { setTimeout(done, 50); } else { setTimeout(poll, 100); } })(); } function decide(isOutside) { if (!isOutside) { showBanner(); return; } afterMoove(outside); } // Reponse memorisee 24 h dans le navigateur (juste un booleen) : l'appel admin-ajax (boot WP ~0,6 s) n'est plus fait a chaque page vue var KEY = 'ydu_alima_geo', c = null; try { c = JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (e) { c = null; } if (c && typeof c.o === 'boolean' && Date.now() - c.t Epidémies et maladies émergentes - ALIMA .flying-press-lazy-bg{background-image:none!important;} {\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Place\",\"@id\":\"https://alima.ngo/#place\",\"geo\":{\"@type\":\"GeoCoordinates\",\"latitude\":\"48.850440979003906\",\"longitude\":\"2.4081737995147705\"},\"hasMap\":\"https://www.google.com/maps/search/?api=1&query=48.850440979003906,2.4081737995147705\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"1 Rue Philidor\",\"addres…",
+   "comment_postuler": {
+    "mode": "lien",
+    "valeur": "https://alima.ngo/decouvrir/expertises/epidemies-maladies-emergentes/"
+   },
+   "publie_le": "2026-11-15",
+   "expire_le": "2026-12-07",
+   "verifie": true,
+   "source_url": "https://alima.ngo/decouvrir/expertises/epidemies-maladies-emergentes/",
+   "source_domaine": "alima.ngo",
+   "methode_verif": "auto",
+   "verifie_le": "2026-12-06",
+   "ajoute_par": "veille-auto",
+   "profil_international": false,
+   "lien_relais": "https://concoursn.com/alima-recrute-01-chargee-de-communication-operations-et-campagnes-siege-dakar-h-f/"
   }
  ],
  "restantes": [
@@ -177,32 +852,10 @@
    "liens_trouves": []
   },
   {
-   "id": "cameroondesks_rss-02fad0c8f6",
-   "titre": "Recrutement à l'hôtel HILTON YAOUNDE decembre 2026 : plusieurs profils",
-   "diagnostic": [
-    "🟡 domaine inconnu : efet.fa.us2.oraclecloud.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : cameroondeskacademy.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : bonus.paripesa.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
-   ],
-   "liens_trouves": [
-    "efet.fa.us2.oraclecloud.com",
-    "cameroondeskacademy.com",
-    "bonus.paripesa.cm"
-   ]
-  },
-  {
-   "id": "cameroondesks_rss-be3a7f85e9",
-   "titre": "Concours ISAGO 2026",
-   "diagnostic": [
-    "aucun lien exploitable"
-   ],
-   "liens_trouves": []
-  },
-  {
    "id": "concoursn_rss-52728fb0a0",
    "titre": "Le SIF recrute 01 Coordinateur logistique volant H/F",
    "diagnostic": [
-    "🟡 domaine inconnu : recrutement.secours-islamique.org — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "🟡 recrutement.secours-islamique.org officiel, mais titre/pays cible non détectés sur la page — à confirmer"
    ],
    "liens_trouves": [
     "recrutement.secours-islamique.org"
@@ -220,7 +873,7 @@
    "id": "concoursn_rss-129fc0d661",
    "titre": "SIF recrute 01 Responsable logistique DPOI H/F",
    "diagnostic": [
-    "🟡 domaine inconnu : app.beetween.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "🟡 app.beetween.com officiel, mais titre/pays cible non détectés sur la page — à confirmer"
    ],
    "liens_trouves": [
     "app.beetween.com"
@@ -230,7 +883,7 @@
    "id": "concoursn_rss-468f0d57a5",
    "titre": "ALIMA recruis 01 Nursing Activity Manager – YOBE- M/F",
    "diagnostic": [
-    "🟡 domaine inconnu : alliance.alima.ngo — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "🟡 alliance.alima.ngo officiel, mais titre/pays cible non détectés sur la page — à confirmer"
    ],
    "liens_trouves": [
     "alliance.alima.ngo"
@@ -250,17 +903,15 @@
    "id": "concoursn_rss-528e3fa558",
    "titre": "Apprentis d’Auteuil recrute 01 Educateur scolaire Collège CDI TPlein H/F",
    "diagnostic": [
-    "🟡 domaine inconnu : aplitrak.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "aucun lien exploitable"
    ],
-   "liens_trouves": [
-    "aplitrak.com"
-   ]
+   "liens_trouves": []
   },
   {
    "id": "concoursn_rss-23db48c2e2",
    "titre": "SIF recrute 01 Chargé éducation et bien être de l’enfant H/F",
    "diagnostic": [
-    "🟡 domaine inconnu : app.beetween.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "🟡 app.beetween.com officiel, mais titre/pays cible non détectés sur la page — à confirmer"
    ],
    "liens_trouves": [
     "app.beetween.com"
@@ -270,51 +921,41 @@
    "id": "lesopportunites_rss-1673261f39",
    "titre": "Le Centre Suisse de Recherches Scientifiques en Côte d’Ivoire (CSRS) recrute un(e) stagiaire en Ressources Humaines",
    "diagnostic": [
-    "🟡 domaine inconnu : addtoany.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "aucun lien exploitable"
    ],
-   "liens_trouves": [
-    "addtoany.com"
-   ]
+   "liens_trouves": []
   },
   {
    "id": "afriqueemplois-270866eeb2",
    "titre": "EXCLUSIF Stages Witti Finances recrute un(e) Stagiaire Réseau Système et Télécommunication RECRUTEMENT D’UN STAGIAIRE RESEAU SYSTEME ET TELE",
    "diagnostic": [
-    "🟡 domaine inconnu : yahoo.frsite — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "aucun lien exploitable"
    ],
-   "liens_trouves": [
-    "yahoo.frsite"
-   ]
+   "liens_trouves": []
   },
   {
    "id": "afriqueemplois-dbe59ba71f",
    "titre": "EXCLUSIF Niveau BAC+3 Zind Naaba Appart Hôtel recrute un(e) Chef de Réception OPPORTUNITÉS DE CARRIÈREREJOIGNEZ NOTRE ÉQUIPEChef de Réceptio",
    "diagnostic": [
-    "🟡 domaine inconnu : yahoo.frsite — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "aucun lien exploitable"
    ],
-   "liens_trouves": [
-    "yahoo.frsite"
-   ]
+   "liens_trouves": []
   },
   {
    "id": "afriqueemplois-42612d6b79",
    "titre": "Non Précisé Zind Naaba Appart Hôtel recrute un(e) Chef Pâtissier (H/F) OPPORTUNITÉS DE CARRIÈRE REJOIGNEZ NOTRE ÉQUIPEChef Pâtissier (H/F)Re",
    "diagnostic": [
-    "🟡 domaine inconnu : zind-naaba.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "aucun lien exploitable"
    ],
-   "liens_trouves": [
-    "zind-naaba.com"
-   ]
+   "liens_trouves": []
   },
   {
    "id": "afriqueemplois-b51095e28c",
    "titre": "Niveau BAC+2 Zind Naaba Appart Hôtel recrute un(e) Réceptionniste OPPORTUNITÉS DE CARRIÈRE REJOIGNEZ NOTRE ÉQUIPE RéceptionnisteFront Office",
    "diagnostic": [
-    "🟡 domaine inconnu : zind-naaba.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "aucun lien exploitable"
    ],
-   "liens_trouves": [
-    "zind-naaba.com"
-   ]
+   "liens_trouves": []
   },
   {
    "id": "concoursn_rss-be690c3a67",
@@ -368,13 +1009,9 @@
    "id": "cameroondesks_rss-76dae49f8d",
    "titre": "Salaire d'un infirmier au Cameroun : public et privé",
    "diagnostic": [
-    "🟡 domaine inconnu : cameroondeskacademy.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : bonus.paripesa.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "aucun lien exploitable"
    ],
-   "liens_trouves": [
-    "cameroondeskacademy.com",
-    "bonus.paripesa.cm"
-   ]
+   "liens_trouves": []
   },
   {
    "id": "veille-cb3cbca100",
@@ -388,9 +1025,11 @@
    "id": "cameroondesks_rss-84d10910be",
    "titre": "Recrutement ONG Global Health Systems Solutions (GHSS) novembre 2026 : plusieurs postes ouverts",
    "diagnostic": [
-    "aucun lien exploitable"
+    "🟡 domaine inconnu : ghsscm.org — à vérifier UNE fois puis ajouter à domaines_confiance.json"
    ],
-   "liens_trouves": []
+   "liens_trouves": [
+    "ghsscm.org"
+   ]
   },
   {
    "id": "concoursn_rss-ed713c5048",
@@ -420,43 +1059,33 @@
    "id": "afriqueemplois-f02d216dc9",
    "titre": "Niveau BAC+2 Recrutemen d'un(e) Responsable adjoint d’exploitation agricole et d’élevage – Spécialisation aviculture Entreprise : MAICARA SE",
    "diagnostic": [
-    "🟡 domaine inconnu : emploisburkina.bf — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "aucun lien exploitable"
    ],
-   "liens_trouves": [
-    "emploisburkina.bf"
-   ]
+   "liens_trouves": []
   },
   {
    "id": "cameroondesks_rss-c122e3ee17",
    "titre": "Diplômé mais sans emploi ? Voici pourquoi, et comment y remédier en 2 semaines",
    "diagnostic": [
-    "🟡 domaine inconnu : cameroondeskacademy.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : bonus.paripesa.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "aucun lien exploitable"
    ],
-   "liens_trouves": [
-    "cameroondeskacademy.com",
-    "bonus.paripesa.cm"
-   ]
+   "liens_trouves": []
   },
   {
    "id": "veille-034df2b274",
    "titre": "Le Centre Suisse de Recherches Scientifiques en Côte d’Ivoire (CSRS) recrute un(e) stagiaire en Ressources Humaines - Opportunités du Monde",
    "diagnostic": [
-    "🟡 domaine inconnu : addtoany.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "aucun lien exploitable"
    ],
-   "liens_trouves": [
-    "addtoany.com"
-   ]
+   "liens_trouves": []
   },
   {
    "id": "concoursn_rss-f69b802772",
    "titre": "La CRF recrute 01 Coordinateur d’équipe éducative-MECS-MNA",
    "diagnostic": [
-    "🟡 domaine inconnu : aplitrak.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "aucun lien exploitable"
    ],
-   "liens_trouves": [
-    "aplitrak.com"
-   ]
+   "liens_trouves": []
   },
   {
    "id": "cameroondesks_rss-2d6e88bf06",
@@ -480,7 +1109,7 @@
    "id": "concoursn_rss-d6980c94e8",
    "titre": "France terre d’asile recrute 01 Chef de service CADA F/H – SAINT DENIS – CDI",
    "diagnostic": [
-    "🟡 domaine inconnu : france-terre-asile.gestmax.fr — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "🟡 france-terre-asile.gestmax.fr officiel, mais titre/pays cible non détectés sur la page — à confirmer"
    ],
    "liens_trouves": [
     "france-terre-asile.gestmax.fr"
@@ -490,29 +1119,21 @@
    "id": "cameroondesks_rss-cdcec30e41",
    "titre": "Créer un profil Entrée express : le guide étape par étape",
    "diagnostic": [
-    "aucun lien exploitable"
+    "🟡 canada.ca officiel, mais titre/pays cible non détectés sur la page — à confirmer",
+    "🟡 ircc.canada.ca officiel, mais titre/pays cible non détectés sur la page — à confirmer"
    ],
-   "liens_trouves": []
-  },
-  {
-   "id": "cameroondesks_rss-6d15724b7d",
-   "titre": "Recrutement Coordinator, Programmes – IFRC (Croix-Rouge) novembre 2027",
-   "diagnostic": [
-    "aucun lien exploitable"
-   ],
-   "liens_trouves": []
+   "liens_trouves": [
+    "canada.ca",
+    "ircc.canada.ca"
+   ]
   },
   {
    "id": "cameroondesks_rss-8f93291a7f",
    "titre": "Recrutement ONG Good Neighbors Cameroon decembre 2026",
    "diagnostic": [
-    "🟡 domaine inconnu : cameroondeskacademy.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : bonus.paripesa.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "aucun lien exploitable"
    ],
-   "liens_trouves": [
-    "cameroondeskacademy.com",
-    "bonus.paripesa.cm"
-   ]
+   "liens_trouves": []
   },
   {
    "id": "veille-c6c0d7a53d",
@@ -526,30 +1147,20 @@
    "id": "cameroondesks_rss-e6089bf93b",
    "titre": "Recrutement CADYST Grain décembre 2026",
    "diagnostic": [
-    "aucun lien exploitable"
+    "🟡 domaine inconnu : jobs.cadyst-app.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
    ],
-   "liens_trouves": []
+   "liens_trouves": [
+    "jobs.cadyst-app.com"
+   ]
   },
   {
    "id": "cameroondesks_rss-71f575fd38",
    "titre": "Concours d’entrée à l’ISSTMAD",
    "diagnostic": [
-    "aucun lien exploitable"
-   ],
-   "liens_trouves": []
-  },
-  {
-   "id": "cameroondesks_rss-dcd89fb211",
-   "titre": "Recrutement ONG GIZ Cameroun decembre 2026",
-   "diagnostic": [
-    "🟡 domaine inconnu : apply.workable.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : cameroondeskacademy.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : bonus.paripesa.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "🟡 minesup.gov.cm officiel, mais titre/pays cible non détectés sur la page — à confirmer"
    ],
    "liens_trouves": [
-    "apply.workable.com",
-    "cameroondeskacademy.com",
-    "bonus.paripesa.cm"
+    "minesup.gov.cm"
    ]
   },
   {
@@ -564,22 +1175,18 @@
    "id": "afriqueemplois-71c3bf7be7",
    "titre": "EXCLUSIF Non Précisé Bel Emploi recrute 04 coiffeuses OFFRE D'EMPLOI(04) Coiffeuses.CONTEXTEBel Emploi BF souhaite recevoir des candidatures",
    "diagnostic": [
-    "🟡 domaine inconnu : yahoo.frsite — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "aucun lien exploitable"
    ],
-   "liens_trouves": [
-    "yahoo.frsite"
-   ]
+   "liens_trouves": []
   },
   {
    "id": "concoursn_rss-5deb2602f2",
    "titre": "Sante SUD recrute 01 Chargé·e du plaidoyer et de la capitalisation",
    "diagnostic": [
-    "🟡 domaine inconnu : recrutement.groupe-sos.org — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : eur03.safelinks.protection.outlook.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "🟡 recrutement.groupe-sos.org officiel, mais titre/pays cible non détectés sur la page — à confirmer"
    ],
    "liens_trouves": [
-    "recrutement.groupe-sos.org",
-    "eur03.safelinks.protection.outlook.com"
+    "recrutement.groupe-sos.org"
    ]
   },
   {
@@ -602,23 +1209,19 @@
    "id": "cameroondesks_rss-c93c3f62ed",
    "titre": "University of Montreal Exemption Scholarship 2027 in Canada",
    "diagnostic": [
-    "🔴 apply.unicaf.org ressemble au domaine officiel jobs.unicef.org — sosie probable, NE PAS diffuser",
-    "🟡 domaine inconnu : cameroondeskacademy.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : admission.umontreal.ca — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : bonus.paripesa.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "🟡 admission.umontreal.ca officiel, mais titre/pays cible non détectés sur la page — à confirmer",
+    "🔴 apply.unicaf.org ressemble au domaine officiel jobs.unicef.org — sosie probable, NE PAS diffuser"
    ],
    "liens_trouves": [
-    "apply.unicaf.org",
-    "cameroondeskacademy.com",
     "admission.umontreal.ca",
-    "bonus.paripesa.cm"
+    "apply.unicaf.org"
    ]
   },
   {
    "id": "concoursn_rss-12fb3b8cfb",
    "titre": "CCFD-Terre Solidaire recrute 01 Attaché·e de direction, Paris, CDD (F/H/X)",
    "diagnostic": [
-    "🟡 domaine inconnu : careers.flatchr.io — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "🟡 careers.flatchr.io officiel, mais titre/pays cible non détectés sur la page — à confirmer"
    ],
    "liens_trouves": [
     "careers.flatchr.io"
@@ -628,31 +1231,19 @@
    "id": "cameroondesks_rss-85fa32c586",
    "titre": "Bourse d'Exemption – Université de Montréal au Canada 2027",
    "diagnostic": [
-    "🔴 apply.unicaf.org ressemble au domaine officiel jobs.unicef.org — sosie probable, NE PAS diffuser",
-    "🟡 domaine inconnu : cameroondeskacademy.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : admission.umontreal.ca — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : bonus.paripesa.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "🟡 admission.umontreal.ca officiel, mais titre/pays cible non détectés sur la page — à confirmer",
+    "🔴 apply.unicaf.org ressemble au domaine officiel jobs.unicef.org — sosie probable, NE PAS diffuser"
    ],
    "liens_trouves": [
-    "apply.unicaf.org",
-    "cameroondeskacademy.com",
     "admission.umontreal.ca",
-    "bonus.paripesa.cm"
+    "apply.unicaf.org"
    ]
-  },
-  {
-   "id": "cameroondesks_rss-21ff3a5882",
-   "titre": "Liste des Emplois Niveau BEPC - Probatoire - Baccalauréat dispoblible en 2026",
-   "diagnostic": [
-    "aucun lien exploitable"
-   ],
-   "liens_trouves": []
   },
   {
    "id": "afriqueemplois-585fc3f71d",
    "titre": "EXCLUSIF Niveau BAC+5 PNUD recrute (01) Consultant(e) national(e), Expert en analyse de données Recrutement d'un(e) Consultant(e) national(e",
    "diagnostic": [
-    "🔴 undp.org ressemble au domaine officiel jobs.undp.org — sosie probable, NE PAS diffuser"
+    "🟡 undp.org est officiel mais la page n'a pas répondu (403 Client Error: Forbidden for url: https://www.undp.org/)"
    ],
    "liens_trouves": [
     "undp.org"
@@ -662,43 +1253,21 @@
    "id": "cameroondesks_rss-0a43bc7e67",
    "titre": "Nottingham Developing Solutions Masters Scholarship 2027-28",
    "diagnostic": [
-    "🔴 apply.unicaf.org ressemble au domaine officiel jobs.unicef.org — sosie probable, NE PAS diffuser",
-    "🟡 domaine inconnu : cameroondeskacademy.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : nottingham.ac.uk — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : bonus.paripesa.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "🟡 nottingham.ac.uk officiel, mais titre/pays cible non détectés sur la page — à confirmer",
+    "🔴 apply.unicaf.org ressemble au domaine officiel jobs.unicef.org — sosie probable, NE PAS diffuser"
    ],
    "liens_trouves": [
-    "apply.unicaf.org",
-    "cameroondeskacademy.com",
     "nottingham.ac.uk",
-    "bonus.paripesa.cm"
+    "apply.unicaf.org"
    ]
   },
   {
    "id": "cameroondesks_rss-573c1ab8a5",
    "titre": "Salaire d’un gardien et d’un gardien-chef des prisons à la sortie de l’ENAP (2026)",
    "diagnostic": [
-    "🟡 domaine inconnu : cameroondeskacademy.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : bonus.paripesa.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "aucun lien exploitable"
    ],
-   "liens_trouves": [
-    "cameroondeskacademy.com",
-    "bonus.paripesa.cm"
-   ]
-  },
-  {
-   "id": "cameroondesks_rss-282de2da74",
-   "titre": "Young Leaders 2027 : comment postuler au programme",
-   "diagnostic": [
-    "🟡 domaine inconnu : french-african.org — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : cameroondeskacademy.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : bonus.paripesa.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
-   ],
-   "liens_trouves": [
-    "french-african.org",
-    "cameroondeskacademy.com",
-    "bonus.paripesa.cm"
-   ]
+   "liens_trouves": []
   },
   {
    "id": "cameroondesks_rss-76024b1d7c",
@@ -709,28 +1278,12 @@
    "liens_trouves": []
   },
   {
-   "id": "cameroondesks_rss-837723a9c9",
-   "titre": "Comment changer de méthode pour réussir au concours de la police après avoir raté 1, 2, 3 fois ?",
-   "diagnostic": [
-    "🟡 domaine inconnu : cameroondeskacademy.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : dgsn.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : bonus.paripesa.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
-   ],
-   "liens_trouves": [
-    "cameroondeskacademy.com",
-    "dgsn.cm",
-    "bonus.paripesa.cm"
-   ]
-  },
-  {
    "id": "afriqueemplois-54aef12762",
    "titre": "EXCLUSIF Autres AVANSEIL recrute 01 Consultant Technique Indépendant / Cabinet Spécialisé RECRUTEMENT D’UN CONSULTANT TECHNIQUE INDEPENDANT ",
    "diagnostic": [
-    "🟡 domaine inconnu : yahoo.frsite — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "aucun lien exploitable"
    ],
-   "liens_trouves": [
-    "yahoo.frsite"
-   ]
+   "liens_trouves": []
   },
   {
    "id": "cameroondesks_rss-9dc66040bb",
@@ -744,26 +1297,18 @@
    "id": "cameroondesks_rss-2e28af4627",
    "titre": "Recrutement ONG Action Contre la Faim Cameroun - ACF decembre 2026",
    "diagnostic": [
-    "🟡 domaine inconnu : cameroondeskacademy.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : bonus.paripesa.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "aucun lien exploitable"
    ],
-   "liens_trouves": [
-    "cameroondeskacademy.com",
-    "bonus.paripesa.cm"
-   ]
+   "liens_trouves": []
   },
   {
    "id": "cameroondesks_rss-c859642b8b",
    "titre": "Stage rémunéré en ligne au Global Survivors Fund 2027",
    "diagnostic": [
-    "🔴 globalsurvivorsfund1.recruitee.com ressemble au domaine officiel medecinssansfrontiereswaca.recruitee.com — sosie probable, NE PAS diffuser",
-    "🟡 domaine inconnu : cameroondeskacademy.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : bonus.paripesa.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "🟡 globalsurvivorsfund1.recruitee.com officiel, mais titre/pays cible non détectés sur la page — à confirmer"
    ],
    "liens_trouves": [
-    "globalsurvivorsfund1.recruitee.com",
-    "cameroondeskacademy.com",
-    "bonus.paripesa.cm"
+    "globalsurvivorsfund1.recruitee.com"
    ]
   },
   {
@@ -850,9 +1395,11 @@
    "id": "cameroondesks_rss-e37aad8ccf",
    "titre": "Résultats Master Recherche 1 & 2, et en Doctorat Université d'Ebolowa 2026",
    "diagnostic": [
-    "aucun lien exploitable"
+    "🟡 domaine inconnu : cutt.ly — à vérifier UNE fois puis ajouter à domaines_confiance.json"
    ],
-   "liens_trouves": []
+   "liens_trouves": [
+    "cutt.ly"
+   ]
   },
   {
    "id": "concoursn_rss-4694df8674",
@@ -874,18 +1421,6 @@
    "id": "cameroondesks_rss-28ebac3cf9",
    "titre": "Stages professionnels rémunérés en journalisme - ESSTIC",
    "diagnostic": [
-    "🟡 domaine inconnu : cameroondeskacademy.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : bonus.paripesa.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
-   ],
-   "liens_trouves": [
-    "cameroondeskacademy.com",
-    "bonus.paripesa.cm"
-   ]
-  },
-  {
-   "id": "cameroondesks_rss-633bc2e0c9",
-   "titre": "Résultats du CRESA de l’UDs",
-   "diagnostic": [
     "aucun lien exploitable"
    ],
    "liens_trouves": []
@@ -902,16 +1437,12 @@
    "id": "cameroondesks_rss-6a594c5f16",
    "titre": "Bourse de Master Developing Solutions à l'universisté de Nottingham 2027/2028",
    "diagnostic": [
-    "🔴 apply.unicaf.org ressemble au domaine officiel jobs.unicef.org — sosie probable, NE PAS diffuser",
-    "🟡 domaine inconnu : cameroondeskacademy.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : nottingham.ac.uk — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : bonus.paripesa.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "🟡 nottingham.ac.uk officiel, mais titre/pays cible non détectés sur la page — à confirmer",
+    "🔴 apply.unicaf.org ressemble au domaine officiel jobs.unicef.org — sosie probable, NE PAS diffuser"
    ],
    "liens_trouves": [
-    "apply.unicaf.org",
-    "cameroondeskacademy.com",
     "nottingham.ac.uk",
-    "bonus.paripesa.cm"
+    "apply.unicaf.org"
    ]
   },
   {
@@ -926,11 +1457,9 @@
    "id": "concoursn_rss-5e60f18afc",
    "titre": "Apprentis d’Auteuil recrute 01 Responsable d’Exploitation – Restaurants-écoles H/F",
    "diagnostic": [
-    "🟡 domaine inconnu : aplitrak.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "aucun lien exploitable"
    ],
-   "liens_trouves": [
-    "aplitrak.com"
-   ]
+   "liens_trouves": []
   },
   {
    "id": "concoursn_rss-f2b2fd21aa",
@@ -992,13 +1521,9 @@
    "id": "cameroondesks_rss-651573f49c",
    "titre": "Vision Confort recrute des Comptables dans plusieurs villes",
    "diagnostic": [
-    "🟡 domaine inconnu : cameroondeskacademy.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : bonus.paripesa.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "aucun lien exploitable"
    ],
-   "liens_trouves": [
-    "cameroondeskacademy.com",
-    "bonus.paripesa.cm"
-   ]
+   "liens_trouves": []
   },
   {
    "id": "concoursn_rss-a93ad4d4d5",
@@ -1012,7 +1537,7 @@
    "id": "concoursn_rss-988033eb04",
    "titre": "ICOMOS recrute 01 Chargé·e de communication bilingue français/anglais (F/H) — ONG internationale du patrimoine culturel",
    "diagnostic": [
-    "🟡 domaine inconnu : coordinationsud.org — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "🟡 coordinationsud.org officiel, mais titre/pays cible non détectés sur la page — à confirmer"
    ],
    "liens_trouves": [
     "coordinationsud.org"
@@ -1027,38 +1552,20 @@
    "liens_trouves": []
   },
   {
-   "id": "cameroondesks_rss-05c90e4078",
-   "titre": "Advans Cameroun recrute : deux postes en CDI en Marketing & Communication",
-   "diagnostic": [
-    "🟡 domaine inconnu : advanscameroun.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : cameroondeskacademy.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : bonus.paripesa.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
-   ],
-   "liens_trouves": [
-    "advanscameroun.com",
-    "cameroondeskacademy.com",
-    "bonus.paripesa.cm"
-   ]
-  },
-  {
    "id": "concoursn_rss-cf3a71329d",
    "titre": "La Plurielle recrute 01 Coordinateur Service Logement",
    "diagnostic": [
-    "🟡 domaine inconnu : aplitrak.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "aucun lien exploitable"
    ],
-   "liens_trouves": [
-    "aplitrak.com"
-   ]
+   "liens_trouves": []
   },
   {
    "id": "concoursn_rss-cf3e9a5558",
    "titre": "La CRF recrute 01 Directeur d’établissement de formation (F/H/X)",
    "diagnostic": [
-    "🟡 domaine inconnu : aplitrak.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "aucun lien exploitable"
    ],
-   "liens_trouves": [
-    "aplitrak.com"
-   ]
+   "liens_trouves": []
   },
   {
    "id": "veille-f1c0de98fa",
@@ -1067,16 +1574,6 @@
     "aucun lien exploitable"
    ],
    "liens_trouves": []
-  },
-  {
-   "id": "concoursn_rss-395e472209",
-   "titre": "ALIMA recrute 02 Responsables de Programmes Desk (H/F)",
-   "diagnostic": [
-    "🟡 domaine inconnu : alliance.alima.ngo — à vérifier UNE fois puis ajouter à domaines_confiance.json"
-   ],
-   "liens_trouves": [
-    "alliance.alima.ngo"
-   ]
   },
   {
    "id": "afriqueemplois-5831d24a16",
@@ -1090,7 +1587,7 @@
    "id": "concoursn_rss-d516b1c22a",
    "titre": "Enko Education recrute 01 Responsable du développement professionnel",
    "diagnostic": [
-    "🟡 domaine inconnu : enkoeducation.applytojob.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "🟡 enkoeducation.applytojob.com officiel, mais titre/pays cible non détectés sur la page — à confirmer"
    ],
    "liens_trouves": [
     "enkoeducation.applytojob.com"
@@ -1108,11 +1605,9 @@
    "id": "concoursn_rss-3483c6c992",
    "titre": "GIZ recrute 01 Conseiller.ère – Responsable Pays",
    "diagnostic": [
-    "🟡 domaine inconnu : emploidakar.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : giz-jobs.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "🟡 giz-jobs.com officiel, mais titre/pays cible non détectés sur la page — à confirmer"
    ],
    "liens_trouves": [
-    "emploidakar.com",
     "giz-jobs.com"
    ]
   },
@@ -1144,7 +1639,7 @@
    "id": "concoursn_rss-a203cfacfe",
    "titre": "Valiantys recrute 01 Comptable",
    "diagnostic": [
-    "🟡 domaine inconnu : jobs.lever.co — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "🟡 jobs.lever.co est officiel mais la page n'a pas répondu (404 Client Error: Not Found for url: https://jobs.lever.co/valiantys/ed96cc44-976a-433e-8db8-98748bc90677)"
    ],
    "liens_trouves": [
     "jobs.lever.co"
@@ -1170,38 +1665,26 @@
    "id": "cameroondesks_rss-c6f1f53c20",
    "titre": "Inscriptions TCF Canada, DELF et DALF à l'Alliance Française de Bamenda (Sessions Janvier – Février 2027)",
    "diagnostic": [
-    "🟡 domaine inconnu : cameroondeskacademy.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : bonus.paripesa.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "aucun lien exploitable"
    ],
-   "liens_trouves": [
-    "cameroondeskacademy.com",
-    "bonus.paripesa.cm"
-   ]
+   "liens_trouves": []
   },
   {
    "id": "cameroondesks_rss-d630bd2ff0",
    "titre": "Stage Professionnel GULFCAM SAS – Graisseurs dans plusieurs villes",
    "diagnostic": [
-    "🟡 domaine inconnu : cameroondeskacademy.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : bonus.paripesa.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "aucun lien exploitable"
    ],
-   "liens_trouves": [
-    "cameroondeskacademy.com",
-    "bonus.paripesa.cm"
-   ]
+   "liens_trouves": []
   },
   {
    "id": "cameroondesks_rss-f3c594859d",
    "titre": "Modifier son profil Entrée express sans fausse déclaration",
    "diagnostic": [
-    "🟡 domaine inconnu : cameroondeskacademy.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : canada.ca — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : bonus.paripesa.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "🟡 canada.ca officiel, mais titre/pays cible non détectés sur la page — à confirmer"
    ],
    "liens_trouves": [
-    "cameroondeskacademy.com",
-    "canada.ca",
-    "bonus.paripesa.cm"
+    "canada.ca"
    ]
   },
   {
@@ -1232,16 +1715,10 @@
    "id": "cameroondesks_rss-91808a0505",
    "titre": "Bourses de Master et Doctorat en Chine pour étudiants internationaux : la bourse CAS-ANSO",
    "diagnostic": [
-    "🔴 apply.unicaf.org ressemble au domaine officiel jobs.unicef.org — sosie probable, NE PAS diffuser",
-    "🟡 domaine inconnu : commentpostuler.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : cameroondeskacademy.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : bonus.paripesa.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "🔴 apply.unicaf.org ressemble au domaine officiel jobs.unicef.org — sosie probable, NE PAS diffuser"
    ],
    "liens_trouves": [
-    "apply.unicaf.org",
-    "commentpostuler.com",
-    "cameroondeskacademy.com",
-    "bonus.paripesa.cm"
+    "apply.unicaf.org"
    ]
   },
   {
@@ -1256,7 +1733,7 @@
    "id": "concoursn_rss-ce80edc8ed",
    "titre": "MSF recrute 01 Chargé.e des Libéralités F/H",
    "diagnostic": [
-    "🟡 domaine inconnu : msf.fr — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "🟡 msf.fr officiel, mais titre/pays cible non détectés sur la page — à confirmer"
    ],
    "liens_trouves": [
     "msf.fr"
@@ -1274,14 +1751,10 @@
    "id": "cameroondesks_rss-c7df5bfa03",
    "titre": "Programme de stages rémunérés de l'UNICEF entièrement financé 2026",
    "diagnostic": [
-    "🔴 unicef.org ressemble au domaine officiel jobs.unicef.org — sosie probable, NE PAS diffuser",
-    "🟡 domaine inconnu : cameroondeskacademy.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : bonus.paripesa.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "🟡 unicef.org officiel, mais titre/pays cible non détectés sur la page — à confirmer"
    ],
    "liens_trouves": [
-    "unicef.org",
-    "cameroondeskacademy.com",
-    "bonus.paripesa.cm"
+    "unicef.org"
    ]
   },
   {
@@ -1296,7 +1769,7 @@
    "id": "concoursn_rss-07655187df",
    "titre": "PSE recrute 01 Chargé(e) de Marketing Digital (CDD de remplacement)",
    "diagnostic": [
-    "🟡 domaine inconnu : pse.ong — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "🟡 pse.ong officiel, mais titre/pays cible non détectés sur la page — à confirmer"
    ],
    "liens_trouves": [
     "pse.ong"
@@ -1306,43 +1779,21 @@
    "id": "cameroondesks_rss-53a5618355",
    "titre": "Bourses d'études de l'Université de l'Alberta au Canada pour étudiants internationaux",
    "diagnostic": [
-    "🔴 apply.unicaf.org ressemble au domaine officiel jobs.unicef.org — sosie probable, NE PAS diffuser",
-    "🟡 domaine inconnu : ualberta.ca — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : cameroondeskacademy.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : bonus.paripesa.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "🟡 ualberta.ca est officiel mais la page n'a pas répondu (403 Client Error: Forbidden for url: https://www.ualberta.ca/en/admissions/tuition-and-scholarships/international-entrance-scholarships/index.html)",
+    "🔴 apply.unicaf.org ressemble au domaine officiel jobs.unicef.org — sosie probable, NE PAS diffuser"
    ],
    "liens_trouves": [
-    "apply.unicaf.org",
     "ualberta.ca",
-    "cameroondeskacademy.com",
-    "bonus.paripesa.cm"
-   ]
-  },
-  {
-   "id": "cameroondesks_rss-5a0c88aeb8",
-   "titre": "Concours police 2025 : calendrier des oraux, visites médicales et sport",
-   "diagnostic": [
-    "🟡 domaine inconnu : cameroondeskacademy.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : dgsn.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : bonus.paripesa.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
-   ],
-   "liens_trouves": [
-    "cameroondeskacademy.com",
-    "dgsn.cm",
-    "bonus.paripesa.cm"
+    "apply.unicaf.org"
    ]
   },
   {
    "id": "cameroondesks_rss-f3296722ee",
    "titre": "Master en Télécommunications à distance à l'ENSPY : appel à candidatures 2027",
    "diagnostic": [
-    "🟡 domaine inconnu : cameroondeskacademy.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : bonus.paripesa.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "aucun lien exploitable"
    ],
-   "liens_trouves": [
-    "cameroondeskacademy.com",
-    "bonus.paripesa.cm"
-   ]
+   "liens_trouves": []
   },
   {
    "id": "cameroondesks_rss-1da9e7f6b2",
@@ -1372,7 +1823,7 @@
    "id": "concoursn_rss-30eadcc9a7",
    "titre": "LP4Y recruits 01 Partnership and Fundraising Project Leaders – Engage",
    "diagnostic": [
-    "🟡 domaine inconnu : en.lp4y.org — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "🟡 en.lp4y.org est officiel mais la page n'a pas répondu (404 Client Error: Not Found for url: https://www.lp4y.org/en/devenir-catalyste)"
    ],
    "liens_trouves": [
     "en.lp4y.org"
@@ -1382,49 +1833,29 @@
    "id": "cameroondesks_rss-e92bc46689",
    "titre": "Recrutement ONG International Rescue Committee novembre 2026",
    "diagnostic": [
-    "aucun lien exploitable"
+    "🟡 theirc.wd1.myworkdayjobs.com est officiel mais la page n'a pas répondu (429 Client Error: Too Many Requests for url: https://theirc.wd1.myworkdayjobs.com/en-US/External_Careers/job/Kousseri-Cameroon/Education-Project-Manager-Makary_JR00006217?source=LinkedIn)"
    ],
-   "liens_trouves": []
+   "liens_trouves": [
+    "theirc.wd1.myworkdayjobs.com"
+   ]
   },
   {
    "id": "cameroondesks_rss-42b22c955a",
    "titre": "Ambassade du Japon : jusqu'à 80 millions FCFA pour les projets au Cameroun",
    "diagnostic": [
-    "🟡 cmr.emb-japan.go.jp est officiel mais la page n'a pas répondu (403 Client Error: Forbidden for url: https://www.cmr.emb-japan.go.jp/itpr_fr/economic_cooperation-fr.html)",
-    "🟡 domaine inconnu : cameroondeskacademy.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : bonus.paripesa.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "🟡 cmr.emb-japan.go.jp est officiel mais la page n'a pas répondu (403 Client Error: Forbidden for url: https://www.cmr.emb-japan.go.jp/itpr_fr/economic_cooperation-fr.html)"
    ],
    "liens_trouves": [
-    "cmr.emb-japan.go.jp",
-    "cameroondeskacademy.com",
-    "bonus.paripesa.cm"
-   ]
-  },
-  {
-   "id": "cameroondesks_rss-d6b4cabbc2",
-   "titre": "Agriculture au Cameroun : 14 milliards FCFA pour accompagner et financer PME et coopératives",
-   "diagnostic": [
-    "🟡 domaine inconnu : cafi.org — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : cameroondeskacademy.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : bonus.paripesa.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
-   ],
-   "liens_trouves": [
-    "cafi.org",
-    "cameroondeskacademy.com",
-    "bonus.paripesa.cm"
+    "cmr.emb-japan.go.jp"
    ]
   },
   {
    "id": "cameroondesks_rss-4412cc6f07",
    "titre": "Stages rémunérés et professionnels au Cameroun novembre 2026 : toutes les offres disponibles",
    "diagnostic": [
-    "🟡 domaine inconnu : cameroondeskacademy.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : bonus.paripesa.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "aucun lien exploitable"
    ],
-   "liens_trouves": [
-    "cameroondeskacademy.com",
-    "bonus.paripesa.cm"
-   ]
+   "liens_trouves": []
   },
   {
    "id": "cameroondesks_rss-ab88e48550",
@@ -1462,79 +1893,35 @@
    "id": "cameroondesks_rss-cee9d81d99",
    "titre": "Entrée express Canada : 6 000 francophones invités le 25 novembre 2026, score minimum 401",
    "diagnostic": [
-    "🟡 domaine inconnu : commentpostuler.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : cameroondeskacademy.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : canada.ca — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : bonus.paripesa.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "🟡 canada.ca officiel, mais titre/pays cible non détectés sur la page — à confirmer"
    ],
    "liens_trouves": [
-    "commentpostuler.com",
-    "cameroondeskacademy.com",
-    "canada.ca",
-    "bonus.paripesa.cm"
-   ]
-  },
-  {
-   "id": "cameroondesks_rss-f315fdf4f8",
-   "titre": "L'OIM Cameroun recrute un(e) Stagiaire Protection",
-   "diagnostic": [
-    "🟡 domaine inconnu : fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : cameroondeskacademy.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : bonus.paripesa.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
-   ],
-   "liens_trouves": [
-    "fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com",
-    "cameroondeskacademy.com",
-    "bonus.paripesa.cm"
+    "canada.ca"
    ]
   },
   {
    "id": "cameroondesks_rss-e8e8a29ade",
    "titre": "Recrutement SGS Cameroun novembre 2026 : plusieurs profils",
    "diagnostic": [
-    "🟡 domaine inconnu : cameroondeskacademy.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : bonus.paripesa.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "aucun lien exploitable"
    ],
-   "liens_trouves": [
-    "cameroondeskacademy.com",
-    "bonus.paripesa.cm"
-   ]
-  },
-  {
-   "id": "cameroondesks_rss-77eaa65bf5",
-   "titre": "Liste additive concours police 2026 : y en aura-t-il cette année ?",
-   "diagnostic": [
-    "🟡 domaine inconnu : cameroondeskacademy.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : dgsn.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : bonus.paripesa.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
-   ],
-   "liens_trouves": [
-    "cameroondeskacademy.com",
-    "dgsn.cm",
-    "bonus.paripesa.cm"
-   ]
+   "liens_trouves": []
   },
   {
    "id": "cameroondesks_rss-485f6e59e2",
    "titre": "Liste des banques qui recrutent actuellement au Cameroun : novembre 2026",
    "diagnostic": [
-    "🟡 domaine inconnu : cameroondeskacademy.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : bonus.paripesa.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "aucun lien exploitable"
    ],
-   "liens_trouves": [
-    "cameroondeskacademy.com",
-    "bonus.paripesa.cm"
-   ]
+   "liens_trouves": []
   },
   {
    "id": "concoursn_rss-2b0f634d45",
    "titre": "Apprentis d’Auteuil recrute 01 Animateur en soutien à la parentalité – H/F",
    "diagnostic": [
-    "🟡 domaine inconnu : aplitrak.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "aucun lien exploitable"
    ],
-   "liens_trouves": [
-    "aplitrak.com"
-   ]
+   "liens_trouves": []
   },
   {
    "id": "concoursn_rss-0b30e72ab9",
@@ -1548,23 +1935,19 @@
    "id": "concoursn_rss-d8edbc0832",
    "titre": "SI recrute 01 Co-Facilitateur Groupe Sectoriel EHA (H/F) – IRIBA",
    "diagnostic": [
-    "🟡 solidarites.org officiel, mais titre/pays cible non détectés sur la page — à confirmer",
-    "🟡 domaine inconnu : aplitrak.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "🟡 solidarites.org officiel, mais titre/pays cible non détectés sur la page — à confirmer"
    ],
    "liens_trouves": [
-    "solidarites.org",
-    "aplitrak.com"
+    "solidarites.org"
    ]
   },
   {
    "id": "concoursn_rss-1998fcdc6e",
    "titre": "La CRF recrute 01 Coordinateur RAF- H/F/X",
    "diagnostic": [
-    "🟡 domaine inconnu : aplitrak.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
     "🟡 domaine inconnu : rent.es — à vérifier UNE fois puis ajouter à domaines_confiance.json"
    ],
    "liens_trouves": [
-    "aplitrak.com",
     "rent.es"
    ]
   },
@@ -1572,21 +1955,17 @@
    "id": "concoursn_rss-6e4b835a24",
    "titre": "La CRF recrute 01 Médiateur culturel (H/F)-MECS-MNA",
    "diagnostic": [
-    "🟡 domaine inconnu : aplitrak.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "aucun lien exploitable"
    ],
-   "liens_trouves": [
-    "aplitrak.com"
-   ]
+   "liens_trouves": []
   },
   {
    "id": "concoursn_rss-0366737bd7",
    "titre": "La MECS recrute 01 Moniteur Educateur (H/F)-MECS-MNA",
    "diagnostic": [
-    "🟡 domaine inconnu : aplitrak.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "aucun lien exploitable"
    ],
-   "liens_trouves": [
-    "aplitrak.com"
-   ]
+   "liens_trouves": []
   },
   {
    "id": "concoursn_rss-f8f572fb11",
@@ -1616,9 +1995,13 @@
    "id": "cameroondesks_rss-eacb90245c",
    "titre": "Oral police 2026 : statut spécial et organigramme de la DGSN à télécharger",
    "diagnostic": [
-    "aucun lien exploitable"
+    "🟡 dgsn.cm officiel, mais titre/pays cible non détectés sur la page — à confirmer",
+    "🟡 domaine inconnu : prc.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
    ],
-   "liens_trouves": []
+   "liens_trouves": [
+    "dgsn.cm",
+    "prc.cm"
+   ]
   },
   {
    "id": "concoursn_rss-0a346590bc",
@@ -1629,70 +2012,34 @@
    "liens_trouves": []
   },
   {
-   "id": "concoursn_rss-95ab5aa36d",
-   "titre": "Mastercard Foundation recrute 01 Partenaire, Services aux employés",
-   "diagnostic": [
-    "🟡 domaine inconnu : mastercardfoundation.wd10.myworkdayjobs.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
-   ],
-   "liens_trouves": [
-    "mastercardfoundation.wd10.myworkdayjobs.com"
-   ]
-  },
-  {
-   "id": "cameroondesks_rss-622ef96f67",
-   "titre": "L'ONG CED recrute 10 activistes en Afrique centrale : Bourses et coaching offerts !",
-   "diagnostic": [
-    "🟡 domaine inconnu : cameroondeskacademy.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : cedcameroun.org — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : bonus.paripesa.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
-   ],
-   "liens_trouves": [
-    "cameroondeskacademy.com",
-    "cedcameroun.org",
-    "bonus.paripesa.cm"
-   ]
-  },
-  {
    "id": "cameroondesks_rss-09e31cfd05",
    "titre": "Recrutement Matrix Télécoms SA : Technico-commercial (H/F)",
    "diagnostic": [
-    "🟡 domaine inconnu : cameroondeskacademy.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : bonus.paripesa.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "aucun lien exploitable"
    ],
-   "liens_trouves": [
-    "cameroondeskacademy.com",
-    "bonus.paripesa.cm"
-   ]
+   "liens_trouves": []
   },
   {
    "id": "cameroondesks_rss-edbf59085d",
    "titre": "Fulbright Teaching Excellence and Achievement Program 2027",
    "diagnostic": [
-    "🔴 apply.unicaf.org ressemble au domaine officiel jobs.unicef.org — sosie probable, NE PAS diffuser",
-    "🟡 domaine inconnu : cameroondeskacademy.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : fulbrightteacherexchanges.org — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : fulbright.irex.org — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : bonus.paripesa.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "🟡 fulbrightteacherexchanges.org officiel, mais titre/pays cible non détectés sur la page — à confirmer",
+    "🟡 fulbright.irex.org officiel, mais titre/pays cible non détectés sur la page — à confirmer",
+    "🔴 apply.unicaf.org ressemble au domaine officiel jobs.unicef.org — sosie probable, NE PAS diffuser"
    ],
    "liens_trouves": [
-    "apply.unicaf.org",
-    "cameroondeskacademy.com",
     "fulbrightteacherexchanges.org",
     "fulbright.irex.org",
-    "bonus.paripesa.cm"
+    "apply.unicaf.org"
    ]
   },
   {
    "id": "cameroondesks_rss-9bb024280d",
    "titre": "St. Michael's University Institute Buea Is Hiring a Marketing and Business Development Manager",
    "diagnostic": [
-    "🟡 domaine inconnu : cameroondeskacademy.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : bonus.paripesa.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "aucun lien exploitable"
    ],
-   "liens_trouves": [
-    "cameroondeskacademy.com",
-    "bonus.paripesa.cm"
-   ]
+   "liens_trouves": []
   },
   {
    "id": "afriqueemplois-12771b31fc",
@@ -1714,31 +2061,23 @@
    "id": "cameroondesks_rss-20f211c90d",
    "titre": "Fulbright TEA 2027 : 6 semaines aux USA pour enseignants",
    "diagnostic": [
-    "🟡 domaine inconnu : fulbright.irex.org — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🔴 apply.unicaf.org ressemble au domaine officiel jobs.unicef.org — sosie probable, NE PAS diffuser",
-    "🟡 domaine inconnu : cameroondeskacademy.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : fulbrightteacherexchanges.org — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : bonus.paripesa.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "🟡 fulbright.irex.org officiel, mais titre/pays cible non détectés sur la page — à confirmer",
+    "🟡 fulbrightteacherexchanges.org officiel, mais titre/pays cible non détectés sur la page — à confirmer",
+    "🔴 apply.unicaf.org ressemble au domaine officiel jobs.unicef.org — sosie probable, NE PAS diffuser"
    ],
    "liens_trouves": [
     "fulbright.irex.org",
-    "apply.unicaf.org",
-    "cameroondeskacademy.com",
     "fulbrightteacherexchanges.org",
-    "bonus.paripesa.cm"
+    "apply.unicaf.org"
    ]
   },
   {
    "id": "cameroondesks_rss-cb710d038c",
    "titre": "Recrutement Kribi Conteneurs Terminal (KCT) au CAMEBE 2026 : Déposez votre CV",
    "diagnostic": [
-    "🟡 domaine inconnu : cameroondeskacademy.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : bonus.paripesa.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "aucun lien exploitable"
    ],
-   "liens_trouves": [
-    "cameroondeskacademy.com",
-    "bonus.paripesa.cm"
-   ]
+   "liens_trouves": []
   },
   {
    "id": "concoursn_rss-043bddf7b4",
@@ -1752,13 +2091,9 @@
    "id": "cameroondesks_rss-dc465cb7ac",
    "titre": "Recrutement FINASDDEE Credit Line Cameroon S.A. novembre 2026 : plusieurs profils",
    "diagnostic": [
-    "🟡 domaine inconnu : cameroondeskacademy.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : bonus.paripesa.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "aucun lien exploitable"
    ],
-   "liens_trouves": [
-    "cameroondeskacademy.com",
-    "bonus.paripesa.cm"
-   ]
+   "liens_trouves": []
   },
   {
    "id": "concoursn_rss-24de86cafa",
@@ -1772,16 +2107,10 @@
    "id": "cameroondesks_rss-6fb5a2d0bd",
    "titre": "Bourses de Master et Doctorat à l'Université Laval au Canada",
    "diagnostic": [
-    "🔴 apply.unicaf.org ressemble au domaine officiel jobs.unicef.org — sosie probable, NE PAS diffuser",
-    "🟡 domaine inconnu : commentpostuler.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : cameroondeskacademy.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : bonus.paripesa.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "🔴 apply.unicaf.org ressemble au domaine officiel jobs.unicef.org — sosie probable, NE PAS diffuser"
    ],
    "liens_trouves": [
-    "apply.unicaf.org",
-    "commentpostuler.com",
-    "cameroondeskacademy.com",
-    "bonus.paripesa.cm"
+    "apply.unicaf.org"
    ]
   },
   {
@@ -1804,20 +2133,16 @@
    "id": "cameroondesks_rss-278f4028aa",
    "titre": "500+ CAS-ANSO Scholarships China 2027: Fully Funded MSc, PhD",
    "diagnostic": [
-    "🔴 apply.unicaf.org ressemble au domaine officiel jobs.unicef.org — sosie probable, NE PAS diffuser",
-    "🟡 domaine inconnu : cameroondeskacademy.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : anso.org.cn — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : is.ucas.ac.cn — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : isa.ustc.edu.cn — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : bonus.paripesa.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "🟡 anso.org.cn officiel, mais titre/pays cible non détectés sur la page — à confirmer",
+    "🟡 is.ucas.ac.cn officiel, mais titre/pays cible non détectés sur la page — à confirmer",
+    "🟡 isa.ustc.edu.cn officiel, mais titre/pays cible non détectés sur la page — à confirmer",
+    "🔴 apply.unicaf.org ressemble au domaine officiel jobs.unicef.org — sosie probable, NE PAS diffuser"
    ],
    "liens_trouves": [
-    "apply.unicaf.org",
-    "cameroondeskacademy.com",
     "anso.org.cn",
     "is.ucas.ac.cn",
     "isa.ustc.edu.cn",
-    "bonus.paripesa.cm"
+    "apply.unicaf.org"
    ]
   },
   {
@@ -1832,21 +2157,19 @@
    "id": "cameroondesks_rss-09d3793d3a",
    "titre": "Call for applications: 23 Teaching positions at The University of Bamenda november 2026",
    "diagnostic": [
-    "🟡 domaine inconnu : cameroondeskacademy.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : bonus.paripesa.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "aucun lien exploitable"
    ],
-   "liens_trouves": [
-    "cameroondeskacademy.com",
-    "bonus.paripesa.cm"
-   ]
+   "liens_trouves": []
   },
   {
    "id": "cameroondesks_rss-0c070003a3",
    "titre": "Recrutement Axe Media Cameroun : Journalistes dans plusieurs villes",
    "diagnostic": [
-    "aucun lien exploitable"
+    "🟡 domaine inconnu : axemedia.net — à vérifier UNE fois puis ajouter à domaines_confiance.json"
    ],
-   "liens_trouves": []
+   "liens_trouves": [
+    "axemedia.net"
+   ]
   },
   {
    "id": "concoursn_rss-d58ed6c0b2",
@@ -1865,20 +2188,6 @@
    "liens_trouves": []
   },
   {
-   "id": "cameroondesks_rss-694f340246",
-   "titre": "Recrutement MTN Cameroon novembre 2026 : plusieurs profils",
-   "diagnostic": [
-    "🟡 domaine inconnu : ehle.fa.em2.oraclecloud.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : cameroondeskacademy.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : bonus.paripesa.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
-   ],
-   "liens_trouves": [
-    "ehle.fa.em2.oraclecloud.com",
-    "cameroondeskacademy.com",
-    "bonus.paripesa.cm"
-   ]
-  },
-  {
    "id": "afriqueemplois-d6f9c6e209",
    "titre": "EXCLUSIF Niveau BAC+3 SOPAMIB Bouboulou SA recrute un(e) Chargé de la Logistique SOPAMIB Bouboulou SANOUS RECRUTONSUN (01) CHARGE DE LA LOGI",
    "diagnostic": [
@@ -1890,7 +2199,7 @@
    "id": "concoursn_rss-d597b280e7",
    "titre": "Concern recruits 01 Logistics Support Officer",
    "diagnostic": [
-    "🟡 domaine inconnu : jobs.concern.net — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "🟡 jobs.concern.net est officiel mais la page n'a pas répondu (404 Client Error: Not Found for url: https://jobs.concern.net/jobs/1306?lang=en-gb&amp;previousLocale=en-GB)"
    ],
    "liens_trouves": [
     "jobs.concern.net"
@@ -1908,35 +2217,27 @@
    "id": "cameroondesks_rss-af872badb2",
    "titre": "Financement PFS-AIE : pas d'internet ? Voici où s'inscrire dans les 8 villes",
    "diagnostic": [
-    "🟡 domaine inconnu : cameroondeskacademy.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : pfs-aie.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : bonus.paripesa.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "🟡 domaine inconnu : pfs-aie.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
    ],
    "liens_trouves": [
-    "cameroondeskacademy.com",
-    "pfs-aie.cm",
-    "bonus.paripesa.cm"
+    "pfs-aie.cm"
    ]
   },
   {
    "id": "concoursn_rss-c17a0e553d",
    "titre": "SI PALESTINE recrute 01 Meal manager (M/F) – GAZA",
    "diagnostic": [
-    "🟡 domaine inconnu : aplitrak.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "aucun lien exploitable"
    ],
-   "liens_trouves": [
-    "aplitrak.com"
-   ]
+   "liens_trouves": []
   },
   {
    "id": "concoursn_rss-e2a56ee78c",
    "titre": "SI recrute 01 Responsable DPT Protection – YAOUNDE",
    "diagnostic": [
-    "🟡 domaine inconnu : aplitrak.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "aucun lien exploitable"
    ],
-   "liens_trouves": [
-    "aplitrak.com"
-   ]
+   "liens_trouves": []
   },
   {
    "id": "concoursn_rss-c9220d64f4",
@@ -1958,29 +2259,25 @@
    "id": "cameroondesks_rss-cf87d6ddfc",
    "titre": "Université Laval Citizens of the World Scholarships 2027",
    "diagnostic": [
-    "🔴 apply.unicaf.org ressemble au domaine officiel jobs.unicef.org — sosie probable, NE PAS diffuser",
-    "🟡 domaine inconnu : cameroondeskacademy.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : ulaval.ca — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : bonus.paripesa.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "aucun lien exploitable"
    ],
-   "liens_trouves": [
-    "apply.unicaf.org",
-    "cameroondeskacademy.com",
-    "ulaval.ca",
-    "bonus.paripesa.cm"
-   ]
+   "liens_trouves": []
+  },
+  {
+   "id": "cameroondesks_rss-d5dd21dafe",
+   "titre": "Concours « Dessine-moi la Carte de Vœux 2027 de l'UE » au Cameroun : Un ordinateur dernière génération à gagner !",
+   "diagnostic": [
+    "aucun lien exploitable"
+   ],
+   "liens_trouves": []
   },
   {
    "id": "cameroondesks_rss-0dbf07beef",
    "titre": "PFS-AIE 2027 : la phase 3 financera 30 000 jeunes sans remboursement, préparez-vous",
    "diagnostic": [
-    "🟡 domaine inconnu : cameroondeskacademy.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : bonus.paripesa.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "aucun lien exploitable"
    ],
-   "liens_trouves": [
-    "cameroondeskacademy.com",
-    "bonus.paripesa.cm"
-   ]
+   "liens_trouves": []
   },
   {
    "id": "afriqueemplois-a150042e15",
@@ -1994,13 +2291,9 @@
    "id": "cameroondesks_rss-e24757df32",
    "titre": "Résultats définitifs Concours Aide Conducteur (IMEFAC x CAMRAIL)",
    "diagnostic": [
-    "🟡 domaine inconnu : cameroondeskacademy.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : bonus.paripesa.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "aucun lien exploitable"
    ],
-   "liens_trouves": [
-    "cameroondeskacademy.com",
-    "bonus.paripesa.cm"
-   ]
+   "liens_trouves": []
   },
   {
    "id": "afriqueemplois-561337e524",
@@ -2014,23 +2307,17 @@
    "id": "concoursn_rss-33b5f14352",
    "titre": "Croix-Rouge française recrute 01 Intervenant Educatif Petite Enfance (F/H/X)",
    "diagnostic": [
-    "🟡 domaine inconnu : aplitrak.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "aucun lien exploitable"
    ],
-   "liens_trouves": [
-    "aplitrak.com"
-   ]
+   "liens_trouves": []
   },
   {
    "id": "cameroondesks_rss-15c5721beb",
    "titre": "Recrutement Digital B TV Cameroun : Journalistes Reporters d'Images (JRI) dans 9 villes",
    "diagnostic": [
-    "🟡 domaine inconnu : cameroondeskacademy.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : bonus.paripesa.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "aucun lien exploitable"
    ],
-   "liens_trouves": [
-    "cameroondeskacademy.com",
-    "bonus.paripesa.cm"
-   ]
+   "liens_trouves": []
   },
   {
    "id": "afriqueemplois-5b87d54db0",
@@ -2044,11 +2331,9 @@
    "id": "concoursn_rss-57198653ed",
    "titre": "CRF recrute 01 infirmier de liaison (F/H/X)",
    "diagnostic": [
-    "🟡 domaine inconnu : aplitrak.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "aucun lien exploitable"
    ],
-   "liens_trouves": [
-    "aplitrak.com"
-   ]
+   "liens_trouves": []
   },
   {
    "id": "concoursn_rss-0775c77c97",
@@ -2070,80 +2355,38 @@
    "id": "concoursn_rss-58c91eb6f0",
    "titre": "Welthungerhilfe recruits 01 Donor & Grants Coordinator",
    "diagnostic": [
-    "🟡 domaine inconnu : career5.successfactors.eu — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : welthungerhilfe.org — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "🟡 welthungerhilfe.org officiel, mais titre/pays cible non détectés sur la page — à confirmer",
+    "🟡 career5.successfactors.eu officiel, mais titre/pays cible non détectés sur la page — à confirmer"
    ],
    "liens_trouves": [
-    "career5.successfactors.eu",
-    "welthungerhilfe.org"
-   ]
-  },
-  {
-   "id": "cameroondesks_rss-445af5eaeb",
-   "titre": "Infirmiers, aides-soignants, pharmaciens : la catégorie santé de l'Entrée express",
-   "diagnostic": [
-    "🟡 domaine inconnu : canada.ca — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : cameroondeskacademy.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : bonus.paripesa.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
-   ],
-   "liens_trouves": [
-    "canada.ca",
-    "cameroondeskacademy.com",
-    "bonus.paripesa.cm"
+    "welthungerhilfe.org",
+    "career5.successfactors.eu"
    ]
   },
   {
    "id": "cameroondesks_rss-4f57390808",
    "titre": "Recrutement Stagiaires ONG INTERSOS Cameroun novembre : plusieurs profils dans plusieurs villes",
    "diagnostic": [
-    "🟡 domaine inconnu : forms.gle — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : cameroondeskacademy.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : bonus.paripesa.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "aucun lien exploitable"
    ],
-   "liens_trouves": [
-    "forms.gle",
-    "cameroondeskacademy.com",
-    "bonus.paripesa.cm"
-   ]
-  },
-  {
-   "id": "cameroondesks_rss-ee1ed2e02c",
-   "titre": "Terminal pétrolier de Kribi : près de 500 emplois attendus, les métiers à préparer",
-   "diagnostic": [
-    "🟡 domaine inconnu : cameroondeskacademy.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : scdp.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : bonus.paripesa.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
-   ],
-   "liens_trouves": [
-    "cameroondeskacademy.com",
-    "scdp.cm",
-    "bonus.paripesa.cm"
-   ]
+   "liens_trouves": []
   },
   {
    "id": "cameroondesks_rss-dd6c891a0c",
    "titre": "Recrutement au Port Autonome de Douala : dossier, tests et pièges à éviter",
    "diagnostic": [
-    "🟡 domaine inconnu : cameroondeskacademy.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : bonus.paripesa.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "aucun lien exploitable"
    ],
-   "liens_trouves": [
-    "cameroondeskacademy.com",
-    "bonus.paripesa.cm"
-   ]
+   "liens_trouves": []
   },
   {
    "id": "cameroondesks_rss-9bf05cde19",
    "titre": "Logiciels demandés dans les offres d'emploi BTP au Cameroun : ce que révèlent 5 000 annonces",
    "diagnostic": [
-    "🟡 domaine inconnu : cameroondeskacademy.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : f2cadacademy.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : bonus.paripesa.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "🟡 domaine inconnu : f2cadacademy.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
    ],
    "liens_trouves": [
-    "cameroondeskacademy.com",
-    "f2cadacademy.com",
-    "bonus.paripesa.cm"
+    "f2cadacademy.com"
    ]
   },
   {
@@ -2163,14 +2406,6 @@
    "liens_trouves": []
   },
   {
-   "id": "cameroondesks_rss-264a5d238f",
-   "titre": "Recrutement Ambassade des États-Unis Cameroun novembre 2026 : Enquêteurs",
-   "diagnostic": [
-    "aucun lien exploitable"
-   ],
-   "liens_trouves": []
-  },
-  {
    "id": "afriqueemplois-59e5591a16",
    "titre": "EXCLUSIF Non Précisé PNUD recrute un consultant national en éducation et changement climatique Le Programme des Nations unies pour le dévelo",
    "diagnostic": [
@@ -2182,13 +2417,9 @@
    "id": "cameroondesks_rss-3f653205fb",
    "titre": "Recrutement Harvest Asset Management novembre 2026 : Analyste Qualité (H/F)",
    "diagnostic": [
-    "🟡 domaine inconnu : cameroondeskacademy.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : bonus.paripesa.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "aucun lien exploitable"
    ],
-   "liens_trouves": [
-    "cameroondeskacademy.com",
-    "bonus.paripesa.cm"
-   ]
+   "liens_trouves": []
   },
   {
    "id": "afriqueemplois-7eb5485536",
@@ -2207,30 +2438,12 @@
    "liens_trouves": []
   },
   {
-   "id": "concoursn_rss-727151aa03",
-   "titre": "Burn Manufacturing recrute 01 Chef(fe) d’équipe du centre de contact",
-   "diagnostic": [
-    "🟡 domaine inconnu : emploidakar.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : burnmanufacturing.applytojob.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
-   ],
-   "liens_trouves": [
-    "emploidakar.com",
-    "burnmanufacturing.applytojob.com"
-   ]
-  },
-  {
    "id": "cameroondesks_rss-8a3c62cae9",
    "titre": "Recrutement Orange Cameroun novembre 2026 : postes ouverts",
    "diagnostic": [
-    "🟡 domaine inconnu : orangecameroun.taleo.net — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : cameroondeskacademy.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : bonus.paripesa.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "aucun lien exploitable"
    ],
-   "liens_trouves": [
-    "orangecameroun.taleo.net",
-    "cameroondeskacademy.com",
-    "bonus.paripesa.cm"
-   ]
+   "liens_trouves": []
   },
   {
    "id": "concoursn_rss-5584ab2680",
@@ -2244,7 +2457,7 @@
    "id": "concoursn_rss-3c682a76b7",
    "titre": "WCS recrute 01 Park Director, Sena Oura – Tchad",
    "diagnostic": [
-    "🟡 domaine inconnu : jobs.brassring.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "🟡 jobs.brassring.com est officiel mais la page n'a pas répondu (500 Server Error: Internal Server Error for url: https://jobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?PageType=JobDetails&amp;partnerid=25965&amp;siteid=5168&amp;Areq=5524BR)"
    ],
    "liens_trouves": [
     "jobs.brassring.com"
@@ -2254,7 +2467,7 @@
    "id": "concoursn_rss-13aa606d0a",
    "titre": "MSF recrute 01 Responsables des activités de travail social",
    "diagnostic": [
-    "🟡 domaine inconnu : msf.es — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "🟡 msf.es est officiel mais la page n'a pas répondu (403 Client Error: Forbidden for url: https://www.msf.es/fr/personas-msf/responsables-lengagement-communautaire-la-promotion-la-sante-et-des-activites-travail?_gl=1*134gxqe*_up*MQ..*_ga*MTMzODgwNDM2OS4xNzk1MTc5MDYw*_ga_XSR2Z4X9BF*czE3OTUxNzkwNTkkbzEkZzEkdDE3OTUxNzkxMzkkajYwJGwwJGgyMDM0MDkwNDI4JGRmUncyaXVJZEF4NGYxT0o5OXhDZm9kalBHdDFSU08ta3ZB)"
    ],
    "liens_trouves": [
     "msf.es"
@@ -2272,23 +2485,19 @@
    "id": "concoursn_rss-2adf04a67d",
    "titre": "SI recrute 01 Assistant SPDO DESK (SPDO) (M/F) – CLICHY",
    "diagnostic": [
-    "🟡 solidarites.org officiel, mais titre/pays cible non détectés sur la page — à confirmer",
-    "🟡 domaine inconnu : aplitrak.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "🟡 solidarites.org officiel, mais titre/pays cible non détectés sur la page — à confirmer"
    ],
    "liens_trouves": [
-    "solidarites.org",
-    "aplitrak.com"
+    "solidarites.org"
    ]
   },
   {
    "id": "concoursn_rss-1c82bde727",
    "titre": "La MECS La Belle Étoile recrute 01 Éducateur spécialisé (H/F) – MECS MNA 11-15 ans",
    "diagnostic": [
-    "🟡 domaine inconnu : aplitrak.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "aucun lien exploitable"
    ],
-   "liens_trouves": [
-    "aplitrak.com"
-   ]
+   "liens_trouves": []
   },
   {
    "id": "afriqueemplois-ad7f0a9c83",
@@ -2318,7 +2527,7 @@
    "id": "concoursn_rss-5e739bc740",
    "titre": "TGH recrute 01 Responsable de projet EHA",
    "diagnostic": [
-    "🟡 domaine inconnu : trianglegh.org — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "🟡 trianglegh.org est officiel mais la page n'a pas répondu (404 Client Error: Not Found for url: https://www.trianglegh.org/recrutements/responsable-de-projet-eha/?IdOffre=426)"
    ],
    "liens_trouves": [
     "trianglegh.org"
@@ -2344,7 +2553,7 @@
    "id": "concoursn_rss-2c4ce646e0",
    "titre": "France terre d’asile recrute 01 Intervenant social généraliste F/H – PERIGUEUX – CDD",
    "diagnostic": [
-    "🟡 domaine inconnu : france-terre-asile.gestmax.fr — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "🟡 france-terre-asile.gestmax.fr officiel, mais titre/pays cible non détectés sur la page — à confirmer"
    ],
    "liens_trouves": [
     "france-terre-asile.gestmax.fr"
@@ -2364,11 +2573,9 @@
    "id": "concoursn_rss-fa6157ba03",
    "titre": "MSF recruits 01 Logistics Workforce Referent (f/x/m) – Brussels – MSF Belgium",
    "diagnostic": [
-    "🟡 domaine inconnu : msfintl.sharepoint.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : msf-azg.be — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "🟡 msf-azg.be officiel, mais titre/pays cible non détectés sur la page — à confirmer"
    ],
    "liens_trouves": [
-    "msfintl.sharepoint.com",
     "msf-azg.be"
    ]
   },
@@ -2381,24 +2588,12 @@
    "liens_trouves": []
   },
   {
-   "id": "concoursn_rss-bcc2c38994",
-   "titre": "DRC recrute 01 Project Manager (Open to Nationals and Expatriates)",
-   "diagnostic": [
-    "🟡 domaine inconnu : candidate.hr-manager.net — à vérifier UNE fois puis ajouter à domaines_confiance.json"
-   ],
-   "liens_trouves": [
-    "candidate.hr-manager.net"
-   ]
-  },
-  {
    "id": "concoursn_rss-a0daf59e35",
    "titre": "Croix-Rouge recrute 01 Auxiliaire de puériculture",
    "diagnostic": [
-    "🟡 domaine inconnu : aplitrak.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "aucun lien exploitable"
    ],
-   "liens_trouves": [
-    "aplitrak.com"
-   ]
+   "liens_trouves": []
   },
   {
    "id": "concoursn_rss-df0d5fd25f",
@@ -2415,18 +2610,6 @@
     "aucun lien exploitable"
    ],
    "liens_trouves": []
-  },
-  {
-   "id": "lesopportunites_rss-fa45faac13",
-   "titre": "Avis de recrutement des Enquêteurs.trices terrain, dans le cadre du projet « Coopérations sécuritaires et droits humains en Afrique » Bénin,",
-   "diagnostic": [
-    "🟡 domaine inconnu : coordinationsud.org — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : addtoany.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
-   ],
-   "liens_trouves": [
-    "coordinationsud.org",
-    "addtoany.com"
-   ]
   },
   {
    "id": "concoursn_rss-64bedf5155",
@@ -2477,18 +2660,6 @@
    "liens_trouves": []
   },
   {
-   "id": "veille-d41ab50c79",
-   "titre": "Avis de recrutement des Enquêteurs.trices terrain, dans le cadre du projet « Coopérations sécuritaires et droits humains en Afrique » Bénin,",
-   "diagnostic": [
-    "🟡 domaine inconnu : coordinationsud.org — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : addtoany.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
-   ],
-   "liens_trouves": [
-    "coordinationsud.org",
-    "addtoany.com"
-   ]
-  },
-  {
    "id": "concoursn_rss-740eed1c47",
    "titre": "Recrutement SOMETA SA : Chauffeurs Poids Lourds (Dakar – Session 2026)",
    "diagnostic": [
@@ -2516,14 +2687,10 @@
    "id": "cameroondesks_rss-e308e2bc03",
    "titre": "Stage UNESCO 2026 : Priorité Afrique et Relations Extérieures",
    "diagnostic": [
-    "🟡 careers.unesco.org officiel, mais titre/pays cible non détectés sur la page — à confirmer",
-    "🟡 domaine inconnu : cameroondeskacademy.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : bonus.paripesa.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "🟡 careers.unesco.org officiel, mais titre/pays cible non détectés sur la page — à confirmer"
    ],
    "liens_trouves": [
-    "careers.unesco.org",
-    "cameroondeskacademy.com",
-    "bonus.paripesa.cm"
+    "careers.unesco.org"
    ]
   },
   {
@@ -2578,16 +2745,10 @@
    "id": "cameroondesks_rss-47fbe896c7",
    "titre": "Bootcamp Microsoft Datacenter Academy 2026 : gratuit, sans diplôme",
    "diagnostic": [
-    "🔴 apply.unicaf.org ressemble au domaine officiel jobs.unicef.org — sosie probable, NE PAS diffuser",
-    "🟡 domaine inconnu : cameroondeskacademy.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : forms.cloud.microsoft — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : bonus.paripesa.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "🔴 apply.unicaf.org ressemble au domaine officiel jobs.unicef.org — sosie probable, NE PAS diffuser"
    ],
    "liens_trouves": [
-    "apply.unicaf.org",
-    "cameroondeskacademy.com",
-    "forms.cloud.microsoft",
-    "bonus.paripesa.cm"
+    "apply.unicaf.org"
    ]
   },
   {
@@ -2602,30 +2763,20 @@
    "id": "cameroondesks_rss-ea297fbc31",
    "titre": "Programme de volontariat régulier de la FAO pour l'Afrique (RAF) 2026",
    "diagnostic": [
-    "🟡 jobs.fao.org officiel, mais titre/pays cible non détectés sur la page — à confirmer",
-    "🟡 domaine inconnu : cameroondeskacademy.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : bonus.paripesa.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "🟡 jobs.fao.org officiel, mais titre/pays cible non détectés sur la page — à confirmer"
    ],
    "liens_trouves": [
-    "jobs.fao.org",
-    "cameroondeskacademy.com",
-    "bonus.paripesa.cm"
+    "jobs.fao.org"
    ]
   },
   {
    "id": "cameroondesks_rss-0e46f65657",
    "titre": "Microsoft Datacenter Academy Skilling Bootcamp 2026 : free, no degree",
    "diagnostic": [
-    "🔴 apply.unicaf.org ressemble au domaine officiel jobs.unicef.org — sosie probable, NE PAS diffuser",
-    "🟡 domaine inconnu : cameroondeskacademy.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : forms.cloud.microsoft — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : bonus.paripesa.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "🔴 apply.unicaf.org ressemble au domaine officiel jobs.unicef.org — sosie probable, NE PAS diffuser"
    ],
    "liens_trouves": [
-    "apply.unicaf.org",
-    "cameroondeskacademy.com",
-    "forms.cloud.microsoft",
-    "bonus.paripesa.cm"
+    "apply.unicaf.org"
    ]
   },
   {
@@ -2664,7 +2815,7 @@
    "id": "concoursn_rss-5c876062c0",
    "titre": "MDM recrute 01 Chargé de gestion financière (F/H) – Saint-Denis",
    "diagnostic": [
-    "🟡 domaine inconnu : apply.workable.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "🟡 apply.workable.com officiel, mais titre/pays cible non détectés sur la page — à confirmer"
    ],
    "liens_trouves": [
     "apply.workable.com"
@@ -2674,17 +2825,15 @@
    "id": "concoursn_rss-18edec690c",
    "titre": "CRF recrute 01 Formateur (H/F/X)",
    "diagnostic": [
-    "🟡 domaine inconnu : aplitrak.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "aucun lien exploitable"
    ],
-   "liens_trouves": [
-    "aplitrak.com"
-   ]
+   "liens_trouves": []
   },
   {
    "id": "concoursn_rss-5bd7198c00",
    "titre": "Alima recrute 01 Coordinateur.trice Projet – Sud Est – Haïti – H/F",
    "diagnostic": [
-    "🟡 domaine inconnu : alliance.alima.ngo — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "🟡 alliance.alima.ngo officiel, mais titre/pays cible non détectés sur la page — à confirmer"
    ],
    "liens_trouves": [
     "alliance.alima.ngo"
@@ -2694,7 +2843,7 @@
    "id": "concoursn_rss-0864cc59cd",
    "titre": "INSO recrute 01 Regional Analyst – West & Central Africa region",
    "diagnostic": [
-    "🟡 domaine inconnu : api.occupop.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "🟡 api.occupop.com officiel, mais titre/pays cible non détectés sur la page — à confirmer"
    ],
    "liens_trouves": [
     "api.occupop.com"
@@ -2720,50 +2869,15 @@
    "id": "concoursn_rss-bff0f83482",
    "titre": "CRF recrute 01 Sage-femme (F/H/X)",
    "diagnostic": [
-    "🟡 domaine inconnu : aplitrak.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "aucun lien exploitable"
    ],
-   "liens_trouves": [
-    "aplitrak.com"
-   ]
-  },
-  {
-   "id": "concoursn_rss-7fd26be232",
-   "titre": "DRC recrute 01 Chargé(e) Gestion de l’Information",
-   "diagnostic": [
-    "🟡 domaine inconnu : candidate.hr-manager.net — à vérifier UNE fois puis ajouter à domaines_confiance.json"
-   ],
-   "liens_trouves": [
-    "candidate.hr-manager.net"
-   ]
+   "liens_trouves": []
   },
   {
    "id": "concoursn_rss-b8e5ee88c2",
    "titre": "DRC recrute 01 Spécialiste Protection et Cohésion Sociale",
    "diagnostic": [
-    "🟡 domaine inconnu : candidate.hr-manager.net — à vérifier UNE fois puis ajouter à domaines_confiance.json"
-   ],
-   "liens_trouves": [
-    "candidate.hr-manager.net"
-   ]
-  },
-  {
-   "id": "concoursn_rss-e9e378ce87",
-   "titre": "DRC recrute 01 Spécialiste Partenariats, Subventions et Reporting (Recrutement Interne et Externe)",
-   "diagnostic": [
-    "🟡 domaine inconnu : candidate.hr-manager.net — à vérifier UNE fois puis ajouter à domaines_confiance.json"
-   ],
-   "liens_trouves": [
-    "candidate.hr-manager.net"
-   ]
-  },
-  {
-   "id": "concoursn_rss-111555aea1",
-   "titre": "DRC recrute 01 Chargé(e) Protection et Cohésion Sociale- Garoua-BoulaÏ",
-   "diagnostic": [
-    "🟡 domaine inconnu : candidate.hr-manager.net — à vérifier UNE fois puis ajouter à domaines_confiance.json"
-   ],
-   "liens_trouves": [
-    "candidate.hr-manager.net"
+    "page officielle trouvée mais pays non confirmé"
    ]
   },
   {
@@ -2794,17 +2908,15 @@
    "id": "concoursn_rss-3f8afcbc3a",
    "titre": "Alten Sénégal recrute 01 Chef de projet VOIP",
    "diagnostic": [
-    "🟡 domaine inconnu : smrtr.io — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "aucun lien exploitable"
    ],
-   "liens_trouves": [
-    "smrtr.io"
-   ]
+   "liens_trouves": []
   },
   {
    "id": "concoursn_rss-5ba59d1bb6",
    "titre": "Sama Mbey (myAgro) recrute 02 Prestataires en Contrôle des Données et Relation Client",
    "diagnostic": [
-    "🟡 domaine inconnu : myagro.org — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "🟡 myagro.org officiel, mais titre/pays cible non détectés sur la page — à confirmer"
    ],
    "liens_trouves": [
     "myagro.org"
@@ -2822,7 +2934,7 @@
    "id": "concoursn_rss-073906e89e",
    "titre": "La mission France recrute 01 Superviseur·euse d’activité Approvisionnement – Littoral Nord",
    "diagnostic": [
-    "🟡 domaine inconnu : msf.fr — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "🟡 msf.fr officiel, mais titre/pays cible non détectés sur la page — à confirmer"
    ],
    "liens_trouves": [
     "msf.fr"
@@ -2840,60 +2952,46 @@
    "id": "cameroondesks_rss-e8a14f15fe",
    "titre": "Recrutement MINEFOP 2026 : 2000 jeunes à former aux métiers du numérique",
    "diagnostic": [
-    "🟡 domaine inconnu : ee.kobotoolbox.org — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : cameroondeskacademy.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : bonus.paripesa.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "aucun lien exploitable"
    ],
-   "liens_trouves": [
-    "ee.kobotoolbox.org",
-    "cameroondeskacademy.com",
-    "bonus.paripesa.cm"
-   ]
+   "liens_trouves": []
   },
   {
    "id": "cameroondesks_rss-dd568bcd62",
    "titre": "Egypt-Japan University Scholarship 2027: E-JUST TICAD9",
    "diagnostic": [
-    "🔴 apply.unicaf.org ressemble au domaine officiel jobs.unicef.org — sosie probable, NE PAS diffuser",
-    "🟡 domaine inconnu : cameroondeskacademy.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : ejust.edu.eg — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : bonus.paripesa.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "🟡 ejust.edu.eg officiel, mais titre/pays cible non détectés sur la page — à confirmer",
+    "🔴 apply.unicaf.org ressemble au domaine officiel jobs.unicef.org — sosie probable, NE PAS diffuser"
    ],
    "liens_trouves": [
-    "apply.unicaf.org",
-    "cameroondeskacademy.com",
     "ejust.edu.eg",
-    "bonus.paripesa.cm"
+    "apply.unicaf.org"
    ]
   },
   {
    "id": "concoursn_rss-d1c50de6cf",
    "titre": "SI YEMEN recruits 01 Wash advisor (F/M)",
    "diagnostic": [
-    "🟡 solidarites.org officiel, mais titre/pays cible non détectés sur la page — à confirmer",
-    "🟡 domaine inconnu : aplitrak.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "🟡 solidarites.org officiel, mais titre/pays cible non détectés sur la page — à confirmer"
    ],
    "liens_trouves": [
-    "solidarites.org",
-    "aplitrak.com"
+    "solidarites.org"
    ]
   },
   {
    "id": "concoursn_rss-f03a41ad3f",
    "titre": "Croix Rouge française recrute 01 Masseur-Kinésithérapeute (F/H/X)",
    "diagnostic": [
-    "🟡 domaine inconnu : aplitrak.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "aucun lien exploitable"
    ],
-   "liens_trouves": [
-    "aplitrak.com"
-   ]
+   "liens_trouves": []
   },
   {
    "id": "concoursn_rss-4bf3496a7b",
    "titre": "Humanity & Inclusion recrute 01 MHPSS Global Technical Specialist",
    "diagnostic": [
     "🟡 hi.org officiel, mais titre/pays cible non détectés sur la page — à confirmer",
-    "🟡 domaine inconnu : apply.workable.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "🟡 apply.workable.com officiel, mais titre/pays cible non détectés sur la page — à confirmer"
    ],
    "liens_trouves": [
     "hi.org",
@@ -2912,7 +3010,7 @@
    "id": "concoursn_rss-3d9d95723d",
    "titre": "INSO recrute 01 Safety Advisor – Afghanistan",
    "diagnostic": [
-    "🟡 domaine inconnu : api.occupop.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "🟡 api.occupop.com officiel, mais titre/pays cible non détectés sur la page — à confirmer"
    ],
    "liens_trouves": [
     "api.occupop.com"
@@ -2922,8 +3020,8 @@
    "id": "concoursn_rss-e2504fee55",
    "titre": "Hulo recrute 01 Technicien.ne data / BI",
    "diagnostic": [
-    "🟡 domaine inconnu : hulo.coop — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : jobs.world.luccasoftware.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "🟡 hulo.coop officiel, mais titre/pays cible non détectés sur la page — à confirmer",
+    "🟡 jobs.world.luccasoftware.com officiel, mais titre/pays cible non détectés sur la page — à confirmer"
    ],
    "liens_trouves": [
     "hulo.coop",
@@ -2939,37 +3037,25 @@
    "liens_trouves": []
   },
   {
-   "id": "concoursn_rss-43be6ccfdd",
-   "titre": "ALIMA recrute 01 Chargé(e) de communication Opérations et Campagnes Siège Dakar – H/F",
-   "diagnostic": [
-    "🟡 domaine inconnu : alliance.alima.ngo — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : alima.ngo — à vérifier UNE fois puis ajouter à domaines_confiance.json"
-   ],
-   "liens_trouves": [
-    "alliance.alima.ngo",
-    "alima.ngo"
-   ]
-  },
-  {
    "id": "cameroondesks_rss-2f7707f790",
    "titre": "Bourses doctorat Canada : liste pour Africains",
    "diagnostic": [
-    "🟡 domaine inconnu : cgps.usask.ca — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : cifar.ca — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : commentpostuler.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : canada.ca — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🔴 apply.unicaf.org ressemble au domaine officiel jobs.unicef.org — sosie probable, NE PAS diffuser",
-    "🟡 domaine inconnu : cameroondeskacademy.com — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : etsmtl.ca — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-    "🟡 domaine inconnu : admission.umontreal.ca — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "🟡 cgps.usask.ca officiel, mais titre/pays cible non détectés sur la page — à confirmer",
+    "🟡 cifar.ca officiel, mais titre/pays cible non détectés sur la page — à confirmer",
+    "🟡 canada.ca officiel, mais titre/pays cible non détectés sur la page — à confirmer",
+    "🟡 etsmtl.ca officiel, mais titre/pays cible non détectés sur la page — à confirmer",
+    "🟡 admission.umontreal.ca officiel, mais titre/pays cible non détectés sur la page — à confirmer",
+    "🟡 ulaval.ca officiel, mais titre/pays cible non détectés sur la page — à confirmer",
+    "🟡 nserc-crsng.canada.ca officiel, mais titre/pays cible non détectés sur la page — à confirmer",
+    "🟡 nserc.canada.ca officiel, mais titre/pays cible non détectés sur la page — à confirmer"
    ],
    "liens_trouves": [
     "cgps.usask.ca",
     "cifar.ca",
-    "commentpostuler.com",
     "canada.ca",
-    "apply.unicaf.org",
-    "cameroondeskacademy.com"
+    "etsmtl.ca",
+    "admission.umontreal.ca",
+    "ulaval.ca"
    ]
   }
  ],
@@ -3110,159 +3196,15 @@
  ],
  "domaines_inconnus": [
   [
-   "cameroondeskacademy.com",
-   63
-  ],
-  [
-   "bonus.paripesa.cm",
-   62
-  ],
-  [
-   "aplitrak.com",
-   21
-  ],
-  [
-   "candidate.hr-manager.net",
-   5
-  ],
-  [
-   "alliance.alima.ngo",
-   4
-  ],
-  [
-   "addtoany.com",
-   4
-  ],
-  [
-   "yahoo.frsite",
-   4
-  ],
-  [
-   "canada.ca",
-   4
-  ],
-  [
-   "commentpostuler.com",
-   4
-  ],
-  [
-   "apply.workable.com",
-   3
-  ],
-  [
-   "admission.umontreal.ca",
-   3
-  ],
-  [
-   "dgsn.cm",
-   3
-  ],
-  [
-   "coordinationsud.org",
-   3
-  ],
-  [
-   "app.beetween.com",
-   2
-  ],
-  [
-   "zind-naaba.com",
-   2
-  ],
-  [
-   "france-terre-asile.gestmax.fr",
-   2
-  ],
-  [
-   "nottingham.ac.uk",
-   2
-  ],
-  [
-   "emploidakar.com",
-   2
-  ],
-  [
-   "msf.fr",
-   2
-  ],
-  [
-   "fulbrightteacherexchanges.org",
-   2
-  ],
-  [
-   "fulbright.irex.org",
-   2
-  ],
-  [
-   "forms.cloud.microsoft",
-   2
-  ],
-  [
-   "api.occupop.com",
-   2
-  ],
-  [
-   "efet.fa.us2.oraclecloud.com",
+   "ghsscm.org",
    1
   ],
   [
-   "recrutement.secours-islamique.org",
+   "jobs.cadyst-app.com",
    1
   ],
   [
-   "emploisburkina.bf",
-   1
-  ],
-  [
-   "recrutement.groupe-sos.org",
-   1
-  ],
-  [
-   "eur03.safelinks.protection.outlook.com",
-   1
-  ],
-  [
-   "careers.flatchr.io",
-   1
-  ],
-  [
-   "french-african.org",
-   1
-  ],
-  [
-   "advanscameroun.com",
-   1
-  ],
-  [
-   "enkoeducation.applytojob.com",
-   1
-  ],
-  [
-   "giz-jobs.com",
-   1
-  ],
-  [
-   "jobs.lever.co",
-   1
-  ],
-  [
-   "pse.ong",
-   1
-  ],
-  [
-   "ualberta.ca",
-   1
-  ],
-  [
-   "en.lp4y.org",
-   1
-  ],
-  [
-   "cafi.org",
-   1
-  ],
-  [
-   "fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com",
+   "cutt.ly",
    1
   ],
   [
@@ -3270,31 +3212,11 @@
    1
   ],
   [
-   "mastercardfoundation.wd10.myworkdayjobs.com",
+   "prc.cm",
    1
   ],
   [
-   "cedcameroun.org",
-   1
-  ],
-  [
-   "anso.org.cn",
-   1
-  ],
-  [
-   "is.ucas.ac.cn",
-   1
-  ],
-  [
-   "isa.ustc.edu.cn",
-   1
-  ],
-  [
-   "ehle.fa.em2.oraclecloud.com",
-   1
-  ],
-  [
-   "jobs.concern.net",
+   "axemedia.net",
    1
   ],
   [
@@ -3302,95 +3224,7 @@
    1
   ],
   [
-   "ulaval.ca",
-   1
-  ],
-  [
-   "career5.successfactors.eu",
-   1
-  ],
-  [
-   "welthungerhilfe.org",
-   1
-  ],
-  [
-   "forms.gle",
-   1
-  ],
-  [
-   "scdp.cm",
-   1
-  ],
-  [
    "f2cadacademy.com",
-   1
-  ],
-  [
-   "burnmanufacturing.applytojob.com",
-   1
-  ],
-  [
-   "orangecameroun.taleo.net",
-   1
-  ],
-  [
-   "jobs.brassring.com",
-   1
-  ],
-  [
-   "msf.es",
-   1
-  ],
-  [
-   "trianglegh.org",
-   1
-  ],
-  [
-   "msfintl.sharepoint.com",
-   1
-  ],
-  [
-   "msf-azg.be",
-   1
-  ],
-  [
-   "smrtr.io",
-   1
-  ],
-  [
-   "myagro.org",
-   1
-  ],
-  [
-   "ee.kobotoolbox.org",
-   1
-  ],
-  [
-   "ejust.edu.eg",
-   1
-  ],
-  [
-   "hulo.coop",
-   1
-  ],
-  [
-   "jobs.world.luccasoftware.com",
-   1
-  ],
-  [
-   "alima.ngo",
-   1
-  ],
-  [
-   "cgps.usask.ca",
-   1
-  ],
-  [
-   "cifar.ca",
-   1
-  ],
-  [
-   "etsmtl.ca",
    1
   ]
  ]
