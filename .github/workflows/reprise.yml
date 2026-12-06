@@ -1,0 +1,42 @@
+name: Reprise relais (règles fixes)
+
+on:
+  workflow_dispatch:
+    inputs:
+      limite:
+        description: "Nombre max d'offres à traiter (0 = toutes)"
+        default: "0"
+
+concurrency:
+  group: moteur
+  cancel-in-progress: false
+
+jobs:
+  reprise:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Installer les dépendances
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-fra >/dev/null
+          pip install -r swimpe_moteur/requirements.txt
+      - name: Reprise des offres relais
+        env:
+          REPRISE_LIMITE: ${{ github.event.inputs.limite }}
+        run: python3 swimpe_moteur/reprise_relais.py
+      - name: Publier les résultats (documents archivés + SQL à coller)
+        run: |
+          git config user.name "swimpe-moteur"
+          git config user.email "moteur@swimpe.local"
+          git add swimpe_moteur/reprise documents 2>/dev/null || true
+          if git diff --cached --quiet; then echo "Aucun changement."; else
+            git commit -m "reprise relais: résultats ($(date -u +%Y-%m-%d))"
+            git pull --rebase origin main || true
+            git push || (git pull --rebase origin main && git push)
+          fi

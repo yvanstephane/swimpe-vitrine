@@ -122,6 +122,13 @@ def trouver_lien_officiel(article_url, relais_domaine, confiance):
 #      comme « Offre officielle », ni avec le badge « Vérifié ».
 # Un garde-fou final (appliquer_regle_relais) retire des offres publiables tout
 # ce qui pointerait encore vers un relais, quelle que soit la source.
+# Pages qui ne sont pas des offres (revues de presse, commentaires, récapitulatifs
+# multi-offres, articles d'info) : jamais publiées — règle « non-offre ».
+RE_PAS_OFFRE = re.compile(
+    r"^(revue de presse|commentaires? sur|informations? |annales? |my applications$)"
+    r"|grand r[ée]capitulatif|r[ée]capitulatif (du|des)|s[ée]lection des offres|à l[’']honneur",
+    re.I)
+
 DOMAINES_RELAIS = {
     "cameroondesks.com",
     "afriqueemplois.com",
@@ -2584,10 +2591,7 @@ def main():
     a_valider = res.pop("_a_valider", [])
     # Pages qui ne sont pas des offres d'emploi (revues de presse, commentaires,
     # récapitulatifs multi-offres, articles d'info) : jamais publiées.
-    re_pas_offre = re.compile(
-        r"^(revue de presse|commentaires? sur|informations? |annales? |my applications$)"
-        r"|grand r[ée]capitulatif|r[ée]capitulatif (du|des)|s[ée]lection des offres|à l[’']honneur",
-        re.I)
+    re_pas_offre = RE_PAS_OFFRE
     avant_po = len(res["offres"])
     res["offres"] = [o for o in res["offres"] if not re_pas_offre.search((o.get("titre") or "").strip())]
     if avant_po != len(res["offres"]):
