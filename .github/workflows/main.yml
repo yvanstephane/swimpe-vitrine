@@ -21,7 +21,9 @@ jobs:
           python-version: "3.12"
 
       - name: Installer les dépendances
-        run: pip install -r swimpe_moteur/requirements.txt
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-fra >/dev/null
+          pip install -r swimpe_moteur/requirements.txt
 
       - name: Lancer le moteur
         env:
@@ -35,10 +37,11 @@ jobs:
 
       - name: Commit si offres.json a changé
         run: |
-          if [ -n "$(git status --porcelain offres.json a_valider.json 2>/dev/null)" ]; then
+          if [ -n "$(git status --porcelain offres.json a_valider.json documents 2>/dev/null)" ]; then
             git config user.name "swimpe-moteur"
             git config user.email "moteur@swimpe.local"
             git add offres.json
+            [ -d documents ] && git add documents
             [ -f a_valider.json ] && git add a_valider.json
             git commit -m "moteur: mise a jour des offres ($(date -u +%Y-%m-%d))"
             # si quelqu'un a poussé pendant le passage, on se met à jour avant de pousser

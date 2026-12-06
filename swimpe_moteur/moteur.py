@@ -220,6 +220,205 @@ def liens_sortants_article(article_url, relais_domaine, confiance=None):
     return out, emails
 
 
+# ===========================================================================
+# RÈGLE FIXE — DOCUMENT OFFICIEL (Yvan, 06/12/2026)
+# ===========================================================================
+# « Si le site est officiel, les conditions de l'offre doivent être extraites et
+#   publiées sur Swimpe, et le lien "page officielle" doit renvoyer au DOCUMENT
+#   ORIGINAL si l'offre n'est pas sur le site. »
+#
+# Cas typique : une université ou un ministère publie un communiqué PAPIER (scanné,
+# posté sur Facebook) que les relais recopient. Le moteur :
+#   1. repère dans l'article du relais les images qui sont des SCANS de communiqué
+#      (OCR : en-tête « République du Cameroun », « Communiqué », référence N/Réf…) ;
+#   2. lit sur l'en-tête le site officiel imprimé (ex. univ-bertoua.cm) et vérifie
+#      qu'il est dans domaines_confiance -> c'est l'organisme, pas le relais ;
+#   3. ARCHIVE le scan dans le dépôt (documents/<slug>/page-N.jpg + index.html),
+#      servi sur https://swimpe.com/documents/<slug>/ : c'est le « document original » ;
+#   4. publie l'offre avec : description = texte OCR (les conditions), source_url =
+#      la page du document, source_domaine = le site officiel de l'organisme,
+#      canal « dépôt » si le communiqué dit où déposer. Le relais n'apparaît jamais.
+# Si l'OCR est indisponible ou l'en-tête n'est pas reconnu, l'offre reste à valider.
+MOTS_ENTETE_OFFICIEL = ("republique du cameroun", "republic of cameroon", "paix-travail-patrie",
+                        "peace-work-fatherland", "communique", "n/ref", "le recteur", "le ministre",
+                        "le directeur general", "appel a candidature", "avis de recrutement",
+                        "république du sénégal", "république de côte d'ivoire")
+DOSSIER_DOCUMENTS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "documents")
+URL_DOCUMENTS = "https://swimpe.com/documents/"
+
+
+def _sans_accents(s):
+    import unicodedata
+    return "".join(c for c in unicodedata.normalize("NFD", s or "") if unicodedata.category(c) != "Mn").lower()
+
+
+def ocr_image(contenu):
+    """Texte d'une image (bytes) via tesseract (fra+eng). '' si tesseract absent.
+    Deux passes : niveaux de gris (mise en page), puis CANAL ROUGE (un cachet ou une
+    signature rouges deviennent blancs : la ligne « date limite » sous le cachet réapparaît)."""
+    try:
+        import io
+        import pytesseract
+        from PIL import Image, ImageOps
+        im = Image.open(io.BytesIO(contenu)).convert("RGB")
+        if im.width < 1200:  # les scans de téléphone sont petits : on agrandit pour l'OCR
+            im = im.resize((im.width * 2, im.height * 2))
+        gris = pytesseract.image_to_string(im.convert("L"), lang="fra+eng", config="--psm 4") or ""
+        rouge = pytesseract.image_to_string(ImageOps.autocontrast(im.split()[0]), lang="fra+eng", config="--psm 6") or ""
+        return gris + "\n" + rouge
+    except Exception:
+        return ""
+
+
+def domaine_officiel_sur_entete(texte, confiance):
+    """Site imprimé sur l'en-tête -> domaine de confiance. Tolère UNE lettre d'OCR
+    fausse (ex. « univ-bertoua.em » lu pour univ-bertoua.cm), jamais un relais."""
+    for d in re.findall(r"(?:https?://)?(?:www\.)?([a-z0-9][a-z0-9.-]+\.[a-z]{2,})", _sans_accents(texte)):
+        if est_relais(d):
+            continue
+        if d in (confiance or {}) or any(d.endswith("." + c) for c in (confiance or {})):
+            return d
+        for c in (confiance or {}):
+            if len(c) >= 8 and _lev(d, c) <= 1 and not est_relais(c):
+                return c
+    return ""
+
+
+def images_article(article_url, relais_domaine):
+    """Images « grandes » d'un article de relais (candidates à être des scans)."""
+    import urllib.parse as _up
+    out = []
+    try:
+        r = requests.get(article_url, timeout=20, headers=UA)
+        if not getattr(r, "ok", False):
+            return out
+        for m in re.finditer(r'<img\b[^>]*src=["\']([^"\']+)["\']', r.text or "", re.I):
+            u = m.group(1).strip()
+            if not u.startswith("http") or re.search(r"(logo|icon|avatar|banner|pub|ads?|emoji|button|share)", u, re.I):
+                continue
+            # Blogger : s16000 / s320 -> on demande la taille d'origine
+            u = re.sub(r"/s\d+(-rw)?/", "/s1600/", u)
+            if u not in out:
+                out.append(u)
+    except Exception:
+        pass
+    return out[:6]
+
+
+def document_officiel_depuis_relais(article_url, relais_domaine, confiance):
+    """Cherche des scans de communiqué officiel dans l'article d'un relais.
+    Retourne {"pages":[bytes], "texte":str, "domaine":str, "reference":str, "date":str} ou None."""
+    pages, textes = [], []
+    for u in images_article(article_url, relais_domaine):
+        try:
+            r = requests.get(u, timeout=20, headers=UA)
+            if not getattr(r, "ok", False) or len(r.content) < 40_000:
+                continue   # trop petit pour être un scan lisible
+            t = ocr_image(r.content)
+            if not t.strip():
+                continue
+            tn = _sans_accents(t)
+            if sum(1 for k in MOTS_ENTETE_OFFICIEL if _sans_accents(k) in tn) >= 2 or (pages and len(t) > 400):
+                pages.append(r.content)
+                textes.append(t)
+        except Exception:
+            continue
+    if not pages:
+        return None
+    texte = re.sub(r"[ \t]+", " ", "\n".join(textes)).strip()
+    # site officiel imprimé sur l'en-tête -> doit être un domaine de confiance
+    domaine = domaine_officiel_sur_entete(texte, confiance)
+    if not domaine:
+        return None   # en-tête sans site officiel connu -> reste à valider
+    ref = (re.search(r"n[°o/]\s*r[eé]f\.?\s*:?\s*([A-Z0-9/ .\-]{4,40})", texte, re.I) or [None, ""])[1] if re.search(r"n[°o/]\s*r[eé]f", texte, re.I) else ""
+    m = re.search(r"le\s+(\d{1,2})\s*([A-Za-zéû]{3,9})\.?\s*(\d{4})", texte)
+    date_doc = " ".join(m.groups()) if m else ""
+    return {"pages": pages, "texte": texte, "domaine": domaine, "reference": ref.strip(" ._"), "date": date_doc}
+
+
+def archiver_document(slug, doc, titre, organisation, site_officiel):
+    """Écrit documents/<slug>/page-N.jpg + index.html dans le dépôt (publié par Cloudflare).
+    Retourne l'URL publique du document."""
+    dossier = os.path.join(DOSSIER_DOCUMENTS, slug)
+    os.makedirs(dossier, exist_ok=True)
+    noms = []
+    for i, b in enumerate(doc["pages"], 1):
+        nom = "page-%d.jpg" % i
+        with open(os.path.join(dossier, nom), "wb") as fh:
+            fh.write(b)
+        noms.append(nom)
+    imgs = "\n".join('<div class="page"><img src="%s" alt="%s — page %d" loading="%s"></div>'
+                     % (n, htmllib.escape(titre), i, "eager" if i == 1 else "lazy") for i, n in enumerate(noms, 1))
+    meta = []
+    if doc.get("reference"):
+        meta.append("<div><b>Référence</b><br><span>%s</span></div>" % htmllib.escape(doc["reference"]))
+    if doc.get("date"):
+        meta.append("<div><b>Date du document</b><br><span>%s</span></div>" % htmllib.escape(doc["date"]))
+    meta.append('<div><b>Site officiel</b><br><span><a href="https://%s" rel="noopener">%s</a></span></div>' % (site_officiel, site_officiel))
+    page = """<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><title>%(t)s — document officiel — Swimpe</title>
+<style>:root{--encre:#EAF1FB;--encre-2:#C3D0E2;--papier:#0B2545;--blanc:#12304F;--sceau:#F28C28;--ambre:#F6C98A;--ambre-fond:#3A2A12;--vert:#4FD08A;--vert-fond:#123A28;--muet:#90A2BB;--filet:#23466B;--sans:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;--mono:ui-monospace,Menlo,Consolas,monospace}
+*{margin:0;padding:0;box-sizing:border-box}body{font-family:var(--sans);font-size:16.5px;line-height:1.6;color:var(--encre);background:var(--papier)}a{color:var(--sceau)}
+.wrap{max-width:860px;margin:0 auto;padding:20px clamp(16px,4vw,32px) 56px}.retour{display:inline-block;margin:6px 0 18px;padding:9px 14px;border:1px solid var(--filet);border-radius:10px;color:var(--encre);text-decoration:none;background:var(--blanc);font-weight:600}
+.etiquette{display:inline-flex;gap:8px;font:600 12.5px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--vert);background:var(--vert-fond);border:1px solid rgba(79,208,138,.35);padding:7px 11px;border-radius:999px;margin-bottom:12px}
+h1{font-size:clamp(22px,4.6vw,30px);line-height:1.2;margin-bottom:8px}.sous{color:var(--encre-2);margin-bottom:18px}
+.meta{display:grid;gap:6px 14px;background:var(--blanc);border:1px solid var(--filet);border-radius:14px;padding:14px 16px;margin-bottom:18px;font-size:15px}.meta span{color:var(--encre-2)}@media(min-width:620px){.meta{grid-template-columns:1fr 1fr}}
+.avis{background:var(--ambre-fond);border:1px solid rgba(246,201,138,.4);border-radius:14px;padding:14px 16px;margin:0 0 20px;color:var(--ambre);font-size:15px}.avis b{color:#fff}
+.page{background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.35);margin:0 0 16px}.page img{display:block;width:100%%;height:auto}
+.source{border-top:1px solid var(--filet);padding-top:14px;color:var(--muet);font-size:13.5px;margin-top:10px}</style></head>
+<body><div class="wrap"><a class="retour" href="javascript:history.length>1?history.back():location.assign('/offres.html')">← Retour</a>
+<div class="etiquette">● Document original · communiqué officiel</div><h1>%(t)s</h1>
+<p class="sous">Communiqué de %(o)s, reproduit tel quel. C'est ce document qui fait foi.</p>
+<div class="meta">%(m)s</div>
+<div class="avis"><b>Rappel.</b> Le dépôt d'un dossier est <b>gratuit</b> : personne ne doit te demander d'argent. Vérifie la date limite sur le document.</div>
+%(i)s
+<p class="source">Document publié par %(o)s sur ses canaux officiels, archivé par Swimpe le %(d)s pour que le lien ne disparaisse pas. Site officiel vérifié : <a href="https://%(s)s" rel="noopener">%(s)s</a>. Swimpe n'est pas l'organisme recruteur et ne reçoit aucun dossier.</p>
+</div></body></html>""" % {"t": htmllib.escape(titre), "o": htmllib.escape(organisation or site_officiel), "m": "\n".join(meta),
+                           "i": imgs, "d": today(), "s": site_officiel}
+    with open(os.path.join(dossier, "index.html"), "w", encoding="utf-8") as fh:
+        fh.write(page)
+    return URL_DOCUMENTS + slug + "/"
+
+
+def publier_depuis_document(c, confiance, pays_cibles):
+    """Pour un candidat venu d'un relais : si l'article contient un communiqué officiel
+    scanné, l'archive et renvoie une offre publiable depuis ce document. Sinon None."""
+    doc = document_officiel_depuis_relais(c.get("lien_relais", ""), (c.get("expediteur") or "").replace("relais ", ""), confiance)
+    if not doc:
+        return None
+    titre = (c.get("sujet") or "")[:140]
+    texte = doc["texte"]
+    pays = detecter_pays(" ".join([titre, texte[:4000], c.get("texte_relais", "")[:2000]]), pays_cibles)
+    if not pays or pays_hors_cible(titre + " " + texte[:3000]) and not pays:
+        return None
+    expire = date_limite_texte(texte) or c.get("expire") or date_limite_texte(c.get("texte_relais", "")) or ""
+    if expire and not non_expiree(expire):
+        return None
+    organisation = (confiance.get(doc["domaine"], "") or "").split("—")[0].strip()[:90] or c.get("organisation", "")
+    slug = re.sub(r"[^a-z0-9]+", "-", _sans_accents(organisation + " " + titre))[:70].strip("-") + "-" + hashlib.md5(c.get("lien_relais", "").encode()).hexdigest()[:6]
+    url_doc = archiver_document(slug, doc, titre, organisation, doc["domaine"])
+    corps = texte
+    m0 = re.search(r"communiqu[eé]|avis de recrutement|appel [aà] candidature", _sans_accents(texte))
+    if m0 and m0.start() < 1500:
+        corps = texte[m0.start():]
+    corps = re.sub(r"\n{3,}", "\n\n", corps).strip()
+    desc = (corps[:3500] + "…") if len(corps) > 3500 else corps
+    o = _offre({"domaine": doc["domaine"]}, c.get("id_origine") or id_stable("document", c.get("lien_relais", "")),
+               detecter_type(titre, c.get("type") or "emploi"), titre, organisation, pays, "", "",
+               desc, url_doc, c.get("recu_le", today()), expire or (datetime.date.today() + datetime.timedelta(days=21)).isoformat())
+    # canal : e-mail officiel s'il est sur le document, sinon dépôt (adresse dans le texte)
+    mode, valeur = "lien", url_doc
+    for em in re.findall(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}", texte):
+        if verifier_domaine(em.split("@")[1].lower(), confiance)[0] == "ok":
+            mode, valeur = "email", em
+            break
+    o["comment_postuler"] = {"mode": mode, "valeur": valeur}
+    o["document_officiel"] = url_doc
+    o["lien_relais"] = c.get("lien_relais", "")
+    o["ajoute_par"] = "document-officiel"
+    return o
+
+
 def offre_vers_candidat(o, relais_domaine, confiance=None):
     """Transforme une offre lue sur un RELAIS en candidat « a valider » : l'offre ne sera
     publiee QUE depuis sa page officielle (trier_candidats), jamais depuis le relais."""
@@ -237,6 +436,7 @@ def offre_vers_candidat(o, relais_domaine, confiance=None):
         "type": o.get("type", ""),
         "organisation": o.get("organisation", ""),
         "lien_relais": article,
+        "id_origine": o.get("id", ""),   # la version officielle REMPLACE l'offre relais (même id)
         "texte_relais": (o.get("description") or "")[:4000],
         "statut": "a_valider",
         "_rappel": "Offre lue sur un RELAIS. Règle : on publie uniquement depuis la page "
@@ -444,7 +644,7 @@ def date_limite_texte(texte):
     """Cherche une date limite ('Closing date: 9 Nov 2026', 'Date limite : 30/11/2026'...)."""
     t = (texte or "").lower()
     # motif « 9 nov 2026 » / « 9 novembre 2026 »
-    m = re.search(r"(?:closing date|date limite|deadline|cl[ôo]ture|avant le)\s*[:\-]?\s*"
+    m = re.search(r"(?:closing date|date limite|deadline|cl[ôo]ture|avant le|au plus tard le|jusqu'au|jusqu.au)\s*[:\-]?\s*"
                   r"(\d{1,2})(?:er)?\s+([a-zéûôA-Z\.]+)\s+(\d{4})", t)
     if m:
         mois = _mois_num(m.group(2))
@@ -1964,6 +2164,17 @@ def trier_candidats(candidats, confiance, pays_cibles, mock_pages=None):
             offres_auto.append(o)
             publie = True
             break  # un lien officiel publié suffit pour ce candidat
+        if not publie and c.get("lien_relais") and mock_pages is None:
+            # RÈGLE DOCUMENT OFFICIEL : pas de page officielle, mais peut-être un
+            # communiqué scanné dans l'article du relais -> on l'archive et on publie
+            try:
+                od = publier_depuis_document(c, confiance, pays_cibles)
+            except Exception as e:
+                od, verdicts = None, verdicts + ["🟡 document officiel : erreur (%s)" % e]
+            if od:
+                offres_auto.append(od)
+                publie = True
+                print("  · document officiel archivé : %s -> %s" % (od["titre"][:50], od["document_officiel"]), file=sys.stderr)
         if not publie:
             c2 = dict(c)
             c2["diagnostic"] = verdicts or ["aucun lien exploitable"]
