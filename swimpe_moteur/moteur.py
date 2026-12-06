@@ -205,6 +205,22 @@ def lire_article_relais(url):
     return _CACHE_ARTICLE[url]
 
 
+def deballer_redirection(u):
+    """google.com/url?q=…, safelinks ?url=…, ?u=… -> l'adresse réelle."""
+    import urllib.parse as _up
+    try:
+        p = _up.urlparse(u)
+        host = (p.hostname or "").lower()
+        if any(k in host for k in ("google.", "safelinks", "aplitrak", "redirect", "l.facebook", "lm.facebook")):
+            q = _up.parse_qs(p.query)
+            for k in ("q", "url", "u", "target", "dest", "redirect"):
+                if q.get(k) and str(q[k][0]).startswith("http"):
+                    return _up.unquote(q[k][0])
+    except Exception:
+        pass
+    return u
+
+
 def est_relais(domaine, sources=None):
     """Vrai si ce domaine est un site relais (liste fixe + sources marquees relais)."""
     d = (domaine or "").replace("www.", "").lower()
@@ -233,8 +249,10 @@ def liens_sortants_article(article_url, relais_domaine, confiance=None):
         _st, html_src = lire_article_relais(article_url)
         if not html_src:
             return out, emails
-        _ETIQUETTES_VUES[article_url] = [nettoyer_html(x).strip() for x in re.findall(
-            r'rel=["\']category tag["\'][^>]*>(.*?)</a>', html_src, re.I | re.S)][:8]
+        etq = [nettoyer_html(x).strip() for x in re.findall(r'rel=["\']category tag["\'][^>]*>(.*?)</a>', html_src, re.I | re.S)]
+        etq += [nettoyer_html(x).strip() for x in re.findall(r'class=["\']meta-category["\'][^>]*>\s*<a[^>]*>(.*?)</a>', html_src, re.I | re.S)]
+        etq += [x.replace("-", " ") for x in re.findall(r'/category/(?:[a-z0-9-]+/)*([a-z0-9-]+)/', html_src, re.I)[:6]]
+        _ETIQUETTES_VUES[article_url] = etq[:12]
         relais = (relais_domaine or "").replace("www.", "").lower()
         confiance = confiance or {}
 
@@ -250,7 +268,7 @@ def liens_sortants_article(article_url, relais_domaine, confiance=None):
         # 1) liens href avec leur texte d'ancre (pour reperer « postuler », « avis », PDF)
         cands = []
         for m in re.finditer(r'<a\b[^>]*href=["\']([^"\']+)["\'][^>]*>(.*?)</a>', html_src, re.I | re.S):
-            h, ancre = m.group(1).strip(), nettoyer_html(m.group(2)).lower()
+            h, ancre = deballer_redirection(htmllib.unescape(m.group(1).strip())), nettoyer_html(m.group(2)).lower()
             if not h.startswith("http"):
                 continue
             dom = (_up.urlparse(h).hostname or "").replace("www.", "").lower()
@@ -264,6 +282,13 @@ def liens_sortants_article(article_url, relais_domaine, confiance=None):
             if re.search(r"postul|candidat|apply|career|carri[eè]re|recrut|avis|communiqu|offre", ancre + " " + h.lower()):
                 score += 20
             cands.append((score, h.split("?utm")[0].split("&utm")[0], dom))
+        # 1 bis) sites cités en texte brut (« portail officiel : www.deloitte.com »)
+        texte_art = nettoyer_html(html_src)[:30000]
+        for m in re.finditer(r"(?:site|portail|plateforme)[^.\n]{0,40}?(?:www\.)?([a-z0-9][a-z0-9-]+(?:\.[a-z0-9-]+)*\.[a-z]{2,})", texte_art, re.I):
+            dom = m.group(1).lower()
+            if _ok_dom(dom) and dom not in {c[2] for c in cands}:
+                score = 100 if (dom in confiance or any(dom.endswith("." + c) for c in confiance)) else 10
+                cands.append((score, "https://" + dom, dom))
         # 2) e-mails de candidature : le domaine de l'e-mail = site de l'organisme
         for em in re.findall(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}", nettoyer_html(html_src)[:20000]):
             dm = em.split("@")[1].lower()
