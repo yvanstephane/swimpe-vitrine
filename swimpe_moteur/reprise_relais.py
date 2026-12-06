@@ -50,6 +50,9 @@ def main():
     confiance = M.charger_domaines_confiance(os.path.join(ICI, "domaines_confiance.json"))
     sources = config.get("sources", [])
     limite = int(os.environ.get("REPRISE_LIMITE", "0") or 0)
+    filtre = os.environ.get("REPRISE_FILTRE", "").strip()   # regex sur le titre (diagnostic)
+    if filtre:
+        rows = [r for r in rows if re.search(filtre, r.get("titre") or "", re.I)]
 
     publiees, restantes, ecartees = [], [], []
     inconnus = Counter()

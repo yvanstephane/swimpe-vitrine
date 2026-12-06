@@ -6,6 +6,9 @@ on:
       limite:
         description: "Nombre max d'offres à traiter (0 = toutes)"
         default: "0"
+      filtre:
+        description: "Regex sur le titre (diagnostic), vide = toutes"
+        default: ""
 
 concurrency:
   group: moteur
@@ -30,6 +33,7 @@ jobs:
         env:
           REPRISE_LIMITE: ${{ github.event.inputs.limite }}
           MOTEUR_VERBEUX: "1"
+          REPRISE_FILTRE: ${{ github.event.inputs.filtre }}
         run: python3 swimpe_moteur/reprise_relais.py
       - name: Publier les résultats (documents archivés + SQL à coller)
         run: |

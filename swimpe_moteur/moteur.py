@@ -370,6 +370,10 @@ def document_officiel_depuis_relais(article_url, relais_domaine, confiance):
     texte = re.sub(r"[ \t]+", " ", "\n".join(textes)).strip()
     # site officiel imprimé sur l'en-tête -> doit être un domaine de confiance
     domaine = domaine_officiel_sur_entete(texte, confiance)
+    if verbeux:
+        vus = re.findall(r"(?:https?://)?(?:www\.)?([a-z0-9][a-z0-9.-]+\.[a-z]{2,})", _sans_accents(texte))
+        print("    · document : %d page(s), domaines lus sur le scan %s -> officiel : %s"
+              % (len(pages), sorted(set(vus))[:6], domaine or "AUCUN"), file=sys.stderr)
     if not domaine:
         return None   # en-tête sans site officiel connu -> reste à valider
     ref = (re.search(r"n[°o/]\s*r[eé]f\.?\s*:?\s*([A-Z0-9/ .\-]{4,40})", texte, re.I) or [None, ""])[1] if re.search(r"n[°o/]\s*r[eé]f", texte, re.I) else ""
@@ -428,13 +432,18 @@ def publier_depuis_document(c, confiance, pays_cibles):
     doc = document_officiel_depuis_relais(c.get("lien_relais", ""), (c.get("expediteur") or "").replace("relais ", ""), confiance)
     if not doc:
         return None
+    verbeux = os.environ.get("MOTEUR_VERBEUX")
     titre = (c.get("sujet") or "")[:140]
     texte = doc["texte"]
     pays = detecter_pays(" ".join([titre, texte[:4000], c.get("texte_relais", "")[:2000]]), pays_cibles)
-    if not pays or pays_hors_cible(titre + " " + texte[:3000]) and not pays:
+    if not pays:
+        if verbeux:
+            print("    · document : pays cible non détecté -> non publié", file=sys.stderr)
         return None
     expire = date_limite_texte(texte) or c.get("expire") or date_limite_texte(c.get("texte_relais", "")) or ""
     if expire and not non_expiree(expire):
+        if verbeux:
+            print("    · document : date limite %s déjà passée -> non publié" % expire, file=sys.stderr)
         return None
     organisation = (confiance.get(doc["domaine"], "") or "").split("—")[0].strip()[:90] or c.get("organisation", "")
     slug = re.sub(r"[^a-z0-9]+", "-", _sans_accents(organisation + " " + titre))[:70].strip("-") + "-" + hashlib.md5(c.get("lien_relais", "").encode()).hexdigest()[:6]
