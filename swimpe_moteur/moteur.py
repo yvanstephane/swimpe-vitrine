@@ -299,10 +299,21 @@ def domaine_officiel_sur_entete(texte, confiance):
 def images_article(article_url, relais_domaine):
     """Images « grandes » d'un article de relais (candidates à être des scans)."""
     import urllib.parse as _up
+    import time as _time
     out = []
     try:
-        r = requests.get(article_url, timeout=20, headers=UA)
-        if not getattr(r, "ok", False):
+        r = None
+        for essai in range(3):   # relais capricieux (limite de requêtes, page d'attente) : on insiste
+            try:
+                r = requests.get(article_url, timeout=25, headers=UA)
+                if getattr(r, "ok", False) and len(r.text or "") > 5000:
+                    break
+            except Exception:
+                r = None
+            _time.sleep(3 + 4 * essai)
+        if os.environ.get("MOTEUR_VERBEUX"):
+            print("    · article relais : statut %s, %d car." % (getattr(r, "status_code", "?"), len(getattr(r, "text", "") or "")), file=sys.stderr)
+        if r is None or not getattr(r, "ok", False):
             return out
         html_src = r.text or ""
         bruts = []
