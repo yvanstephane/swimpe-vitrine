@@ -2227,7 +2227,11 @@ def trier_candidats(candidats, confiance, pays_cibles, mock_pages=None):
             if not titre:
                 titre = re.sub(r"^(alerte google|google alerte?)\s*[:\-]\s*", "",
                                c.get("sujet", ""), flags=re.I).strip()
-            texte = nettoyer_html(page or "")
+            # scripts/styles retirés : un portail (Oracle, Workday…) est une application JS,
+            # son HTML brut n'est pas l'offre
+            texte = nettoyer_html(re.sub(r"<(script|style|noscript|svg)\b.*?</\1\s*>", " ", page or "", flags=re.S | re.I))
+            if re.search(r"(function\s*\(|=>|window\.|document\.|const |var |\{\s*\}|;\s*\})", texte[:3000]):
+                texte = ""   # il reste du code : la page ne se lit pas sans navigateur
             texte_relais = c.get("texte_relais") or ""   # texte de l'article du relais (contexte)
             pays = detecter_pays(" ".join([c.get("sujet", ""), titre, texte[:4000], texte_relais[:3000]]), pays_cibles)
             if pays_hors_cible(" ".join([c.get("sujet", ""), titre, texte_relais[:3000]])) and not pays:
