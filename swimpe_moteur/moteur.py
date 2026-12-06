@@ -24,7 +24,12 @@ Principes anti-arnaque :
   n'est JAMAIS la « page officielle » ni « Vérifié ». On va toujours scraper à la source :
   l'offre est publiee depuis la page de l'organisme, sinon elle reste « à valider ».
 - RÈGLE PAYS (06/12/2026) : le pays se lit dans le texte de l'offre, jamais impose par la
-  source ; hors Cameroun / Sénégal / Côte d'Ivoire, l'offre est jetee.
+  source ; hors Cameroun / Sénégal / Côte d'Ivoire, l'offre est jetee. Le code pays que le
+  relais pose lui-meme sur la page (AfriqueEmplois : meta onesignal-country-code, titre
+  « | Emplois Burkina Faso ») fait foi : hors cible = jetee avant toute recherche de source.
+- LECTURE DES RELAIS (06/12/2026) : on lit l'article avec un navigateur « normal » (UA_NAVIGATEUR) ;
+  si le site renvoie vers son accueil, on n'a PAS lu l'article : on reessaie, jamais on ne
+  prend les liens de l'accueil pour ceux de l'offre.
 
 Usage :
   python3 moteur.py                 # extraction reelle -> ecrit offres.json
@@ -165,6 +170,29 @@ ETIQUETTES_HORS_CIBLE = {"france", "mali", "niger", "togo", "bénin", "benin", "
                          "algérie", "algerie", "ghana", "nigeria", "rwanda", "kenya", "burkina", "burkina faso",
                          "belgique", "suisse", "canada", "europe", "international"}
 ETIQUETTES_CIBLE = {"cameroun", "cameroon", "sénégal", "senegal", "côte d'ivoire", "cote d'ivoire", "côte d’ivoire"}
+# Code pays ISO posé par certains relais (AfriqueEmplois : <meta name="onesignal-country-code" content="BF">)
+CODES_PAYS = {"bf": "burkina faso", "ml": "mali", "ne": "niger", "tg": "togo", "bj": "bénin", "gn": "guinée",
+              "ga": "gabon", "cg": "congo", "cd": "rdc", "td": "tchad", "cf": "rca", "ma": "maroc", "tn": "tunisie",
+              "dz": "algérie", "gh": "ghana", "ng": "nigeria", "rw": "rwanda", "ke": "kenya", "fr": "france",
+              "cm": "cameroun", "ci": "côte d'ivoire", "sn": "sénégal"}
+# Navigateur « normal » pour lire les articles des relais : certains (AfriqueEmplois) renvoient
+# les robots vers leur page d'accueil, et le moteur lisait alors la mauvaise page.
+UA_NAVIGATEUR = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
+                               "(KHTML, like Gecko) Chrome/120.0 Safari/537.36",
+                 "Accept-Language": "fr-FR,fr;q=0.9,en;q=0.5"}
+
+
+def etiquettes_pays_page(html_src):
+    """Étiquettes « pays » lisibles dans l'en-tête d'une page relais : code ISO (meta
+    onesignal-country-code), suffixe du <title> « | Emplois Burkina Faso », mots-clés."""
+    out = []
+    m = re.search(r'name=["\']onesignal-country-code["\']\s+content=["\']([a-z]{2})["\']', html_src or "", re.I)
+    if m and m.group(1).lower() in CODES_PAYS:
+        out.append(CODES_PAYS[m.group(1).lower()])
+    m = re.search(r"<title>[^<]*\|\s*(?:emplois?|jobs?|offres?)\s+(?:au\s+|en\s+|aux\s+)?([^<|]{3,30})</title>", html_src or "", re.I | re.S)
+    if m:
+        out.append(nettoyer_html(m.group(1)).strip().lower())
+    return out
 
 
 def etiquette_hors_cible(etiquettes):
@@ -193,9 +221,13 @@ def lire_article_relais(url):
             _time.sleep(attente)
         try:
             _DERNIER_ACCES[host] = _time.time()
-            r = requests.get(url, timeout=25, headers=UA)
+            r = requests.get(url, timeout=25, headers=UA_NAVIGATEUR)
             statut, html_src = getattr(r, "status_code", "?"), (r.text or "")
-            if getattr(r, "ok", False) and len(html_src) > 5000:
+            # Renvoyé vers l'accueil (ou une autre page) = on n'a PAS lu l'article : on réessaie.
+            final = str(getattr(r, "url", "") or url)
+            if final.rstrip("/") != url.rstrip("/") and _up.urlparse(final).path.strip("/") == "":
+                statut, html_src = "redirigé vers l'accueil", ""
+            elif getattr(r, "ok", False) and len(html_src) > 5000:
                 break
         except Exception:
             statut, html_src = "?", ""
@@ -253,6 +285,7 @@ def liens_sortants_article(article_url, relais_domaine, confiance=None):
         etq = [nettoyer_html(x).strip() for x in re.findall(r'rel=["\']category tag["\'][^>]*>(.*?)</a>', html_src, re.I | re.S)]
         etq += [nettoyer_html(x).strip() for x in re.findall(r'class=["\']meta-category["\'][^>]*>\s*<a[^>]*>(.*?)</a>', html_src, re.I | re.S)]
         etq += [x.replace("-", " ") for x in re.findall(r'/category/(?:[a-z0-9-]+/)*([a-z0-9-]+)/', html_src, re.I)[:6]]
+        etq += etiquettes_pays_page(html_src)
         _ETIQUETTES_VUES[article_url] = etq[:12]
         relais = (relais_domaine or "").replace("www.", "").lower()
         confiance = confiance or {}
