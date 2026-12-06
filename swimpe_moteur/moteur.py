@@ -2270,6 +2270,47 @@ def trier_candidats(candidats, confiance, pays_cibles, mock_pages=None):
             offres_auto.append(o)
             publie = True
             break  # un lien officiel publié suffit pour ce candidat
+        if not publie and c.get("emails"):
+            # RÈGLE E-MAIL OFFICIEL (Yvan, 06/12/2026) : pas de page officielle, mais une adresse
+            # de candidature sur le domaine VÉRIFIÉ de l'organisme (jamais Gmail/Yahoo, jamais un
+            # sosie) -> source valable : canal e-mail, site officiel = celui de l'organisme.
+            texte_relais = c.get("texte_relais") or ""
+            for em in c.get("emails", []):
+                dm = em.split("@")[1].lower()
+                statut, officiel = verifier_domaine(dm, confiance)
+                if statut == "sosie":
+                    verdicts.append("🔴 e-mail %s : %s ressemble au domaine officiel %s — sosie probable, NE PAS diffuser" % (em, dm, officiel))
+                    continue
+                if dm in _EMAILS_GENERIQUES:
+                    verdicts.append("🟡 e-mail %s : adresse gratuite (Gmail, Yahoo…), un organisme officiel écrit depuis son propre domaine" % em)
+                    continue
+                if statut != "ok" or any(dm == a or dm.endswith("." + a) for a in ATS_CONFIANCE):
+                    verdicts.append("🟡 e-mail sur domaine inconnu : %s — à vérifier UNE fois puis ajouter à domaines_confiance.json" % dm)
+                    continue
+                titre = (c.get("sujet") or "")[:140]
+                pays = detecter_pays(" ".join([titre, texte_relais[:4000]]), pays_cibles)
+                if not pays or (pays_hors_cible(titre + " " + texte_relais[:3000]) and not pays):
+                    verdicts.append("🟡 e-mail officiel %s, mais pays cible non détecté — à confirmer" % dm)
+                    continue
+                expire = c.get("expire") or date_limite_texte(titre + " " + texte_relais) or fen
+                if not non_expiree(expire):
+                    verdicts.append("🟡 e-mail officiel %s : la date limite est déjà passée" % dm)
+                    continue
+                organisation = (confiance.get(officiel, "") or "").split("—")[0].strip()[:90] \
+                    or (c.get("organisation") or "")[:90]
+                site = "https://" + dm
+                desc = "Candidature par e-mail officiel : %s. " % em + texte_relais
+                desc = (desc[:3500] + "…") if len(desc) > 3500 else desc
+                o = _offre({"domaine": dm}, c.get("id_origine") or id_stable("email", em + titre),
+                           detecter_type(titre, c.get("type") or "emploi"), titre, organisation,
+                           pays, "", "", desc, site, c.get("recu_le", today()), expire)
+                o["comment_postuler"] = {"mode": "email", "valeur": em}
+                o["ajoute_par"] = "email-officiel"
+                if c.get("lien_relais"):
+                    o["lien_relais"] = c["lien_relais"]
+                offres_auto.append(o)
+                publie = True
+                break
         if not publie and c.get("lien_relais") and mock_pages is None:
             # RÈGLE DOCUMENT OFFICIEL : pas de page officielle, mais peut-être un
             # communiqué scanné dans l'article du relais -> on l'archive et on publie
