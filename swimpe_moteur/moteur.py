@@ -130,11 +130,13 @@ RE_PAS_OFFRE = re.compile(
     re.I)
 
 DOMAINES_RELAIS = {
-    "cameroondesks.com",
+    "cameroondesks.com", "cameroondeskacademy.com",
     "afriqueemplois.com",
     "concoursn.com",
     "lesopportunites.com",
     "kamerpower.com",
+    "commentpostuler.com", "zind-naaba.com", "emploidakar.com", "emploisburkina.bf",
+    "minajobs.net", "emploi.cm", "jobinfocamer.com", "camerjobs.com",
 }
 _EXCLUS_SORTANTS = (
     "facebook.com", "fb.com", "instagram.com", "twitter.com", "x.com",
@@ -144,6 +146,9 @@ _EXCLUS_SORTANTS = (
     "blogger.com", "blogspot.com", "googleusercontent.com", "googleapis.com",
     "doubleclick.net", "googlesyndication.com", "pinterest.com", "apple.com",
     "play.google.com", "addthis.com", "sharethis.com", "feedburner.com",
+    "paripesa.cm", "1xbet.com", "betwinner.com", "aplitrak.com", "smrtr.io", "safelinks.protection.outlook.com",
+    "addtoany.com", "forms.gle", "forms.cloud.microsoft", "docs.google.com", "kobotoolbox.org",
+    "sharepoint.com", "yahoo.frsite", "wa.link", "chat.whatsapp.com",
 )
 _EMAILS_GENERIQUES = ("gmail.com", "yahoo.com", "yahoo.fr", "hotmail.com",
                       "outlook.com", "live.com", "icloud.com", "aol.com", "mail.com")
@@ -301,7 +306,11 @@ def images_article(article_url, relais_domaine):
             return out
         for m in re.finditer(r'<img\b[^>]*src=["\']([^"\']+)["\']', r.text or "", re.I):
             u = m.group(1).strip()
-            if not u.startswith("http") or re.search(r"(logo|icon|avatar|banner|pub|ads?|emoji|button|share)", u, re.I):
+            if not u.startswith("http"):
+                continue
+            nom = u.rsplit("/", 1)[-1].split("?")[0].lower()
+            if re.search(r"(^|[^a-z])(logo|icon|avatar|banner|emoji|button|share|sprite|pixel)([^a-z]|$)", nom) \
+                    or nom.endswith((".svg", ".gif", ".webp")) and "scan" not in nom:
                 continue
             # Blogger : s16000 / s320 -> on demande la taille d'origine
             u = re.sub(r"/s\d+(-rw)?/", "/s1600/", u)
@@ -2072,14 +2081,36 @@ def _lev(a, b):
     return prec[-1]
 
 
+# Portails de candidature (ATS) utilisés par les employeurs : c'est LÀ qu'on postule
+# vraiment (Hilton -> Oracle, Orange Cameroun -> Taleo, Mastercard Foundation -> Workday).
+# Un lien vers l'un d'eux est une source officielle de candidature, pas un relais.
+ATS_CONFIANCE = (
+    "oraclecloud.com", "taleo.net", "myworkdayjobs.com", "successfactors.eu", "successfactors.com",
+    "apply.workable.com", "candidate.hr-manager.net", "app.beetween.com", "jobs.lever.co",
+    "boards.greenhouse.io", "jobs.brassring.com", "applytojob.com", "careers.flatchr.io",
+    "api.occupop.com", "recruitee.com", "luccasoftware.com", "jobs.smartrecruiters.com",
+    "bamboohr.com", "teamtailor.com", "gestmax.fr", "jobvite.com", "icims.com", "ashbyhq.com",
+)
+
+
 def verifier_domaine(dom, confiance):
     """-> ("ok", domaine_officiel) | ("sosie", officiel_imite) | ("inconnu", "")."""
     dom = (dom or "").lower().strip(". ")
     if not dom:
         return ("inconnu", "")
+    if est_relais(dom):
+        return ("inconnu", "")                      # un relais n'est jamais « officiel »
     for t in confiance:
         if dom == t or dom.endswith("." + t):
             return ("ok", t)
+    # domaine PARENT d'un domaine de confiance : unicef.org pour jobs.unicef.org -> officiel
+    for t in confiance:
+        if t.endswith("." + dom) and dom.count(".") >= 1:
+            return ("ok", t)
+    # portail de candidature connu (ATS)
+    for a in ATS_CONFIANCE:
+        if dom == a or dom.endswith("." + a):
+            return ("ok", dom)
     parts = dom.split(".")
     sld = parts[-2] if len(parts) >= 2 else parts[0]
     if sld in ("www", "mail", "web"):
