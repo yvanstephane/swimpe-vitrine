@@ -125,6 +125,9 @@ def trouver_lien_officiel(article_url, relais_domaine, confiance):
 DOMAINES_RELAIS = {
     "cameroondesks.com",
     "afriqueemplois.com",
+    "concoursn.com",
+    "lesopportunites.com",
+    "kamerpower.com",
 }
 _EXCLUS_SORTANTS = (
     "facebook.com", "fb.com", "instagram.com", "twitter.com", "x.com",
