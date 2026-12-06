@@ -9,6 +9,9 @@ on:
       filtre:
         description: "Regex sur le titre (diagnostic), vide = toutes"
         default: ""
+      ids:
+        description: "Ids précis séparés par des virgules (vide = toutes)"
+        default: ""
 
 concurrency:
   group: moteur
@@ -34,6 +37,7 @@ jobs:
           REPRISE_LIMITE: ${{ github.event.inputs.limite }}
           MOTEUR_VERBEUX: "1"
           REPRISE_FILTRE: ${{ github.event.inputs.filtre }}
+          REPRISE_IDS: ${{ github.event.inputs.ids }}
         run: python3 swimpe_moteur/reprise_relais.py
       - name: Publier les résultats (documents archivés + SQL à coller)
         run: |
