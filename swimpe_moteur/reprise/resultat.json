@@ -1,31 +1,6 @@
 {
  "publiees": [
   {
-   "id": "cameroondesks_rss-02fad0c8f6",
-   "domaine_swimpe": "local",
-   "type": "emploi",
-   "titre": "Hilton",
-   "organisation": "",
-   "pays": "Cameroun",
-   "ville": "",
-   "domaine": "",
-   "description": "Hilton const HASHBANG_REGEX = /\\/?#\\/(job|requisitions|jobs)\\//; if (window.location.href.match(HASHBANG_REGEX)) { window.location.replace(window.location.href.replace(HASHBANG_REGEX, '/$1/')); } /* Styles ported over from original instance */ .apply-flow-block__form-list .input-row input[name=\"middleNames\"] { display: none; } .apply-flow-block__form-list .input-row label[for^=\"middleNames-\"] { display: none; } .apply-flow-block__form-list .input-row input[name=\"addressLine3\"] { display: none; } .apply-flow-block__form-list .input-row label[for^=\"addressLine3-\"] { display: none; } .apply-flow-block__form-list .input-row input[name=\"addlAddressAttribute4\"] { display: none; } .apply-flow-block__form-list .input-row label[for^=\"addlAddressAttribute4-\"] { display: none; } /* Roots / Variables */ :root { --hc-color--black: #000; --hc-color--white: #fff; --hc-color--offwhite-100: #fbf9f9; --hc-color--offwhite-200: #f0e9e6; --hc-color--offwhite-300: #e8ddd9; --hc-color--darkblue: #002f61; --hc-color--turquoise: #007293; --hc-color--teal: #06937E; --hc-color--green: #6BB030; --hc-color--bright-blue: #009cde; --hc-color--darker-blue: #002144; --hc-color--bright-green: #00ab9a; --hc-color--dark-green: #00567d; --hc-color--bright-purple: #c028b9; --hc-color--dark-purple: #601e7c; --hc-color--neutral-100: #f1f2f4; --hc-color--neutral-200: #e0e3e6; --hc-color--neutral-300: #bec4cb; --hc-color--neutral-400: #99a3ad; --hc-color--neutral-500: #727d88; --hc-color--neutral-600: #4d5660; --hc-color--neutral-700: #303840; --hc-color--neutral-800: #1b2127; --hc-color--neutral-900: #0c1217; --hc-color--headline: var(--hc-color--darkblue); --hc-color--text: var(--hc-color--neutral-600); --hc-color--label: var(--hc-color--black); --oj-html-font-family: var(--hc-font--body) !important; --hc-font--headline: \"Hilton Serif\", serif; --hc-font--body: \"Hilton Sans\", sans-serif; } @font-face { font-family: \"Hilton Sans\"; font-weight: 100 900; src: url(\"https://jobs-editor.hilton.com/wp-content/themes/hiltoncareers/assets/static/font/HiltonSansVF_W_Wght.woff2\") format(\"woff2-variations\"); src: url(\"https://jobs-editor.hilton.com/wp-content/themes/hiltoncareers/assets/static/font/HiltonSansVF_W_Wght.woff2\") format(\"woff2\") tech(\"variations\"); } /* Fonts */ @font-face { font-family: \"Hilton Serif\"; font-weight: 300; font-style: normal; src: url(\"https://jobs-editor.hilton.com/wp-content/themes/hiltoncareers/assets/static/font/HiltonSerif-Light.woff2\") format(\"woff2\"), url(\"https://jobs-edit…",
-   "comment_postuler": {
-    "mode": "lien",
-    "valeur": "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/231819"
-   },
-   "publie_le": "2026-12-04",
-   "expire_le": "2026-12-19",
-   "verifie": true,
-   "source_url": "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/231819",
-   "source_domaine": "efet.fa.us2.oraclecloud.com",
-   "methode_verif": "auto",
-   "verifie_le": "2026-12-06",
-   "ajoute_par": "veille-auto",
-   "profil_international": false,
-   "lien_relais": "https://www.cameroondesks.com/2026/11/recrutement-lhotel-hilton-yaounde-novembre-job.html"
-  },
-  {
    "id": "cameroondesks_rss-be3a7f85e9",
    "domaine_swimpe": "local",
    "type": "concours",
@@ -49,6 +24,31 @@
    "ajoute_par": "veille-auto",
    "profil_international": false,
    "lien_relais": "https://www.cameroondesks.com/2024/06/oncours-ish-2024.html"
+  },
+  {
+   "id": "concoursn_rss-468f0d57a5",
+   "domaine_swimpe": "local",
+   "type": "emploi",
+   "titre": "Nursing Activity Manager - YOBE - M/F | My Website",
+   "organisation": "ALIMA (ONG médicale)",
+   "pays": "Cameroun",
+   "ville": "",
+   "domaine": "",
+   "description": "Nursing Activity Manager - YOBE - M/F | My Website Se rendre au contenu Postes Contact Français English (US) Français Se connecter Contactez-nous Postes Contact Français English (US) Français Se connecter Contactez-nous Toutes les offres d'emploi Nursing Activity Manager - YOBE - M/F -- ALIMA France -- Postuler maintenant ! ALIMA ETHOS: ALIMA’s purpose is to save lives and provide care for the most vulnerable populations, without any discrimination based on identity, religion or politics, through actions based on proximity, innovation, and the alliance of organizations and individuals. We act with humanity and impartiality in accordance with universal medical ethics. To gain access to patients, we undertake to act in a neutral and independent manner. Our CHARTER defines the VALUES and PRINCIPLES of our action: The patient First Revolutionising humanitarian medicine Responsibility and freedom Improve the quality of our actions To trust Collective intelligence Environmental responsibility ALIMA promotes and defends the principles of fundamental human rights. ALIMA has a zero-tolerance approach towards people guilty of acts of gender-based and sexual violence as well as towards inaction in the face of alleged or proven acts of violence. The protection of those benefiting from and impacted by our intervention is our top priority in everything we do. Anyone collaborating with ALIMA agrees to: Respect the charter, the code of conduct, the institutional policies including the policy of protection against abuse of power and sexist and sexual violence, the policy of prevention of corruption and fraud; Report any violation of the policies, framework documents and procedures to a superior, a superior, a referent, a referent or to the address provided for this purpose CARING - INNOVATING - TOGETHER: Founded in 2009, the Alliance for International Medical Action (ALIMA) is an international medical NGO providing high-quality healthcare to vulnerable populations affected by conflicts, epidemics, malnutrition and other humanitarian crises. Since its creation, ALIMA has reached more than 43 million people across 16 countries, mainly in Africa. In 2025, ALIMA reached approximately 8.9 million beneficiaries in 14 countries, implementing 54 medical projects and 11 research projects. Its activities were delivered through 733 health structures and service points, including hospitals, health and community centres and temporary facilities, as well as 55 mobile clinics. ALIMA plac…",
+   "comment_postuler": {
+    "mode": "lien",
+    "valeur": "https://alliance.alima.ngo/jobs/nursing-activity-manager-yobe-m-f-576"
+   },
+   "publie_le": "2026-12-04",
+   "expire_le": "2026-12-26",
+   "verifie": true,
+   "source_url": "https://alliance.alima.ngo/jobs/nursing-activity-manager-yobe-m-f-576",
+   "source_domaine": "alliance.alima.ngo",
+   "methode_verif": "auto",
+   "verifie_le": "2026-12-06",
+   "ajoute_par": "veille-auto",
+   "profil_international": false,
+   "lien_relais": "https://concoursn.com/alima-recruis-01-nursing-activity-manager-yobe-m-f/"
   },
   {
    "id": "cameroondesks_rss-2d6e88bf06",
@@ -110,7 +110,7 @@
    "pays": "Cameroun",
    "ville": "",
    "domaine": "",
-   "description": "National Security Risk Management Advisor - GIZ-Kamerun :root { --color-default: #BE0700; } window.careers = {\"features\":{\"acpi18n\":true,\"llm_link_header_enabled\":true,\"prerender\":true,\"recaptcha\":false,\"site_editor_copilot_enabled\":false,\"smartSEODescription\":true,\"talentPoolToggleOnACPSave\":true,\"surveys\":false,\"featured-postings\":true,\"wjb_acp_turnstile_captcha_enabled\":true,\"wjb_google_drive_upload_enabled\":false},\"dimensions\":{\"i18n\":false,\"advanced\":true,\"hasCustomDomain\":false,\"cookieConsentDisabled\":false},\"config\":{\"turnstileWidgetSiteKey\":\"0x4AAAAAAAVY8hH3nz6RxaK0\"}}; .loader { display: -ms-flexbox; display: flex; margin: 0 auto; height: 100%; width: 100%; min-height: 360px; -ms-flex-align: center; align-items: center; -ms-flex-pack: center; justify-content: center; } .inner { display: block; width: 100px; height: 100px; position: relative; -webkit-transform: rotateZ(45deg); transform: rotateZ(45deg); will-change: auto; } .cube { float: left; width: 50%; height: 50%; position: relative; -webkit-transform: scale(1.1); transform: scale(1.1); } .cube:before { content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 100%; background-color: #00665b; background-color: var(--color-default, #00665b); -webkit-animation: unfold 2.4s infinite linear both; animation: unfold 2.4s infinite linear both; -webkit-transform-origin: 100% 100%; transform-origin: 100% 100%; } .second { -webkit-transform: scale(1.1) rotateZ(90deg); transform: scale(1.1) rotateZ(90deg); } .second:before { -webkit-animation-delay: 0.3s; animation-delay: 0.3s; } .third { -webkit-transform: scale(1.1) rotateZ(270deg); transform: scale(1.1) rotateZ(270deg); } .third:before { -webkit-animation-delay: 0.9s; animation-delay: 0.9s; } .fourth { -webkit-transform: scale(1.1) rotateZ(180deg); transform: scale(1.1) rotateZ(180deg); } .fourth:before { -webkit-animation-delay: 0.6s; animation-delay: 0.6s; } @-webkit-keyframes unfold { 0%, 10% { -webkit-transform: perspective(200px) rotateX(-180deg); transform: perspective(200px) rotateX(-180deg); opacity: 0; } 25%, 75% { -webkit-transform: perspective(200px) rotateX(0deg); transform: perspective(200px) rotateX(0deg); opacity: 1; } 90%, 100% { -webkit-transform: perspective(200px) rotateY(180deg); transform: perspective(200px) rotateY(180deg); opacity: 0; } } @keyframes unfold { 0%, 10% { -webkit-transform: perspective(200px) rotateX(-180deg); transform: perspective(200px) rotateX(-180deg); opacity: 0; } 25%, 75% { -webkit-transform: pe…",
+   "description": "Conseiller en gestion des risques de sécurité nationale Description APPEL À CANDIDATURES INTERNES/EXTERNES POUR LE RECRUTEMENT D'UN CONSEILLER NATIONAL EN GESTION DES RISQUES DE SÉCURITÉ POUR LE PROJET DE RENFORCEMENT DES OSC ET D'INCLUSIVITÉ DE GENRE (PROSCIG) DE LA DEUTSCHE GESELLSCHAFT FÜR INTERNATIONALE ZUSAMMENARBEIT (GIZ/PROSCIG) GmbH BASÉ À BAMENDA. A. CONTEXTE GÉNÉRAL Afin de renforcer la participation sociale et économique des femmes, l’objectif du projet (PROSCIG) est que « les organisations de la société civile engagées en faveur de l’égalité des sexes aient apporté une contribution plus efficace à l’égalité de participation sociale et économique de la population du Cameroun, en particulier dans les régions du Nord-Ouest et du Sud-Ouest ». Les zones d’intervention du projet couvrent l’ensemble du Cameroun (composante I, résultat 1), et plus particulièrement le Nord-Ouest et le Sud-Ouest (composante II, résultats 2 à 4). Le projet est déployé selon une approche visant à atteindre quatre (4) résultats : Résultat 1 : Les capacités individuelles et organisationnelles de la société civile camerounaise organisée et engagée en faveur de l’égalité des sexes ont été renforcées en vue d’une plus grande participation au dialogue politique. Résultat 2 : Les formats soutenus par les acteurs de la société civile pour modifier les rôles de genre, résoudre les conflits ou promouvoir la cohésion sociale dans le Nord-Ouest et le Sud-Ouest ont été renforcés. Résultat 3 : La résilienc",
    "comment_postuler": {
     "mode": "lien",
     "valeur": "https://apply.workable.com/giz-kamerun/j/FF0444574E/"
@@ -152,6 +152,31 @@
    "lien_relais": "https://www.cameroondesks.com/2026/12/peace-corps-cameroun-recrute-plusieurs-plusieurs-profils-salire-19millionsfcfa-an-job.html?m=1"
   },
   {
+   "id": "concoursn_rss-12fb3b8cfb",
+   "domaine_swimpe": "local",
+   "type": "emploi",
+   "titre": "Attaché.e de direction (F/H/X) - CCFD-Terre Solidaire | Nos offres d'emploi",
+   "organisation": "",
+   "pays": "Cameroun",
+   "ville": "",
+   "domaine": "",
+   "description": "Attaché.e de direction (F/H/X) - CCFD-Terre Solidaire | Nos offres d'emploi FR Retour aux offres Partager sur : Attaché.e de direction (F/H/X) Paris , 75001 CDD 01/02/2027 - 28/05/2027 International Afghanistan Åland Islands Albania Algeria American Samoa Andorra Angola Anguilla Antigua and Barbuda Argentina Armenia Aruba Ascension Island Australia Austria Azerbaijan Bahamas Bahrain Bangladesh Barbados Belarus Belgium Belize Benin Bermuda Bhutan Bolivia Bonaire, Sint Eustatius and Saba Bosnia and Herzegovina Botswana Brazil British Indian Ocean Territory Brunei Darussalam Bulgaria Burkina Faso Burundi Cambodia Cameroon Canada Cape Verde Cayman Islands Central African Republic Chad Chile China Christmas Island Cocos (Keeling) Islands Colombia Comoros Congo Congo, Democratic Republic of the Cook Islands Costa Rica Cote d'Ivoire Croatia Cuba Curaçao Cyprus Czech Republic Denmark Djibouti Dominica Dominican Republic Ecuador Egypt El Salvador Equatorial Guinea Eritrea Estonia Ethiopia Falkland Islands Faroe Islands Federated States of Micronesia Fiji Finland France French Guiana French Polynesia Gabon Gambia Georgia Germany Ghana Gibraltar Greece Greenland Grenada Guadeloupe Guam Guatemala Guernsey Guinea Guinea-Bissau Guyana Haiti Holy See (Vatican City State) Honduras Hong Kong Hungary Iceland India Indonesia Iran Iraq Ireland Isle of Man Israel Italy Jamaica Japan Jersey Jordan Kazakhstan Kenya Kiribati Kosovo Kuwait Kyrgyzstan Laos Latvia Lebanon Lesotho Liberia Libya Liechtenstein Lithuania Luxembourg Macao Madagascar Malawi Malaysia Maldives Mali Malta Marshall Islands Martinique Mauritania Mauritius Mayotte Mexico Moldova Monaco Mongolia Montenegro Montserrat Morocco Mozambique Myanmar Namibia Nauru Nepal Netherlands New Caledonia New Zealand Nicaragua Niger Nigeria Niue Norfolk Island North Korea North Macedonia Northern Mariana Islands Norway Oman Pakistan Palau Palestine Panama Papua New Guinea Paraguay Peru Philippines Poland Portugal Puerto Rico Qatar Reunion Romania Russia Rwanda Saint Barthélemy Saint Helena Saint Kitts and Nevis Saint Lucia Saint Martin (French Part) Saint Pierre and Miquelon Saint Vincent and the Grenadines Samoa San Marino Sao Tome and Principe Saudi Arabia Senegal Serbia Seychelles Sierra Leone Singapore Sint Maarten Slovakia Slovenia Solomon Islands Somalia South Africa South Korea South Sudan Spain Sri Lanka Sudan Suriname Svalbard and Jan Mayen Swaziland Sweden Switzerland Syria Taiwan Tajikistan Tanzania Thailand Timor-Les…",
+   "comment_postuler": {
+    "mode": "lien",
+    "valeur": "https://careers.flatchr.io/fr/company/ccfd/vacancy/exy5jpxwkvb9z7lv-attache-e-de-direction-f-h-x/apply?source=1324"
+   },
+   "publie_le": "2026-12-02",
+   "expire_le": "2026-12-24",
+   "verifie": true,
+   "source_url": "https://careers.flatchr.io/fr/company/ccfd/vacancy/exy5jpxwkvb9z7lv-attache-e-de-direction-f-h-x/apply?source=1324",
+   "source_domaine": "careers.flatchr.io",
+   "methode_verif": "auto",
+   "verifie_le": "2026-12-06",
+   "ajoute_par": "veille-auto",
+   "profil_international": false,
+   "lien_relais": "https://concoursn.com/ccfd-terre-solidaire-recrute-01-attache%c2%b7e-de-direction-paris-cdd-f-h-x/"
+  },
+  {
    "id": "cameroondesks_rss-21ff3a5882",
    "domaine_swimpe": "local",
    "type": "emploi",
@@ -160,7 +185,7 @@
    "pays": "Cameroun",
    "ville": "",
    "domaine": "",
-   "description": "Fonds National de l'Emploi | Fonds National de l'Emploi {\"@context\":\"https://schema.org\",\"@type\":\"GovernmentOrganization\",\"name\":\"Fonds National de l'Emploi\",\"alternateName\":\"FNE Cameroun\",\"url\":\"https://fnecm.org/\",\"logo\":\"https://fnecm.org/assets/images/logo-fne.png\",\"email\":\"emploi@fnecm.org\",\"telephone\":\"(+237) 222 22 51 81\",\"address\":{\"@type\":\"PostalAddress\",\"addressLocality\":\"Yaoundé\",\"addressCountry\":\"CM\"},\"sameAs\":[\"https://web.facebook.com/fonds.emploi.9\"]} .navbar-nav .dropdown-toggle::after { display: none; } (+237) 222 22 51 81 emploi@fnecm.org 🇫🇷 FR | 🇬🇧 EN Fonds National de l'Emploi Un instrument de l'emploi au service de tous Accueil Le FNE Présentation du FNE Missions & Objectifs Nos Agences Tous les programmes PED-CI Programme Emploi Diplômé Citoyen USEP Programme Spécial d'Emplois Urbains PADER Programme d'Appui au Développement des Emplois Ruraux BUREAU Bureau Cadres MICROPAR Programme de parrainage des Micro entreprises CIIEJ Centre Intégré d'Information pour l'Entrepreneuriat des Jeunes PAIRPPEV Programme d'Appui à l'Insertion et la Réinsertion socio Professionnelle des Personnes Vulnérables PED Programme Emploi Diplômé PEJ Pacte pour l'Emploi des Jeunes PREJ Programme Retraite Emploi Jeune IMPULSION Impulsion PARIC Programme d'Appui au Retour des Immigrés Camerounais Employeurs Employeurs CVthèque Mesures d'appui aux entreprises Chercheurs d'emploi Chercheurs d'emploi Offres d'emploi Mesures d'appui Démarche de recherche d'emploi Bureau Cadres Actualités Contact Connexion S'inscrire Je suis Candidat Je suis employeur Service Public de l'Emploi Le FNE, un instrument de l'emploi au service de tous Le Fonds National de l'Emploi du Cameroun met gratuitement ses services à la disposition des chercheurs d'emploi et des employeurs pour une meilleure insertion professionnelle. Je cherche un emploi Je suis employeur Tous nos services sont 100% GRATUITS Offres d'emploi CVthèque Programmes Actualités Nos espaces Trouvez l'espace qui correspond à votre profil Employeurs Vous êtes notre partenaire privilégié. Nous vous offrons une panoplie de services sur mesure. Publier vos offres Consulter les CV Mesures d'appui Accéder à l'espace Le FNE Découvrez le Fonds National de l'Emploi, ses missions, son organisation et ses programmes. Présentation Nos programmes Nos agences En savoir plus Chercheurs d'emploi Nous mettons gratuitement nos services à votre disposition pour vous aider à trouver un emploi. Créer votre profil Consulter les offres Bénéficier …",
+   "description": "Fonds National de l'Emploi | Fonds National de l'Emploi (+237) 222 22 51 81 emploi@fnecm.org 🇫🇷 FR | 🇬🇧 EN Fonds National de l'Emploi Un instrument de l'emploi au service de tous Accueil Le FNE Présentation du FNE Missions & Objectifs Nos Agences Tous les programmes PED-CI Programme Emploi Diplômé Citoyen USEP Programme Spécial d'Emplois Urbains PADER Programme d'Appui au Développement des Emplois Ruraux BUREAU Bureau Cadres MICROPAR Programme de parrainage des Micro entreprises CIIEJ Centre Intégré d'Information pour l'Entrepreneuriat des Jeunes PAIRPPEV Programme d'Appui à l'Insertion et la Réinsertion socio Professionnelle des Personnes Vulnérables PED Programme Emploi Diplômé PEJ Pacte pour l'Emploi des Jeunes PREJ Programme Retraite Emploi Jeune IMPULSION Impulsion PARIC Programme d'Appui au Retour des Immigrés Camerounais Employeurs Employeurs CVthèque Mesures d'appui aux entreprises Chercheurs d'emploi Chercheurs d'emploi Offres d'emploi Mesures d'appui Démarche de recherche d'emploi Bureau Cadres Actualités Contact Connexion S'inscrire Je suis Candidat Je suis employeur Service Public de l'Emploi Le FNE, un instrument de l'emploi au service de tous Le Fonds National de l'Emploi du Cameroun met gratuitement ses services à la disposition des chercheurs d'emploi et des employeurs pour une meilleure insertion professionnelle. Je cherche un emploi Je suis employeur Tous nos services sont 100% GRATUITS Offres d'emploi CVthèque Programmes Actualités Nos espaces Trouvez l'espace qui correspond à votre profil Employeurs Vous êtes notre partenaire privilégié. Nous vous offrons une panoplie de services sur mesure. Publier vos offres Consulter les CV Mesures d'appui Accéder à l'espace Le FNE Découvrez le Fonds National de l'Emploi, ses missions, son organisation et ses programmes. Présentation Nos programmes Nos agences En savoir plus Chercheurs d'emploi Nous mettons gratuitement nos services à votre disposition pour vous aider à trouver un emploi. Créer votre profil Consulter les offres Bénéficier d'un accompagnement Accéder à l'espace Offres d'emploi Trouvez votre emploi 42 offres en cours de validité publiées par le FNE Rechercher une offre Mot-clé / Poste Ville / Lieu Métier Tous les métiers Acupuncteur Agent Administratif Agent Commercial Agent de transit Aide Comptable Assistant(e) de Direction Cadre Commercial Cadre gestionnaire des ressources humaines Cadre Logistique Chef de Département Coiffeur Dames Commercial Comptable Couturier Haute Couture Cuisi…",
    "comment_postuler": {
     "mode": "email",
     "valeur": "emploi@fnecm.org"
@@ -210,7 +235,7 @@
    "pays": "Cameroun",
    "ville": "",
    "domaine": "",
-   "description": "Young Leaders - French African Foundation {\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https://french-african.org/young-leaders/\",\"url\":\"https://french-african.org/young-leaders/\",\"name\":\"Young Leaders - French African Foundation\",\"isPartOf\":{\"@id\":\"https://french-african.org/#website\"},\"primaryImageOfPage\":{\"@id\":\"https://french-african.org/young-leaders/#primaryimage\"},\"image\":{\"@id\":\"https://french-african.org/young-leaders/#primaryimage\"},\"thumbnailUrl\":\"https://french-african.org/wp-content/uploads/2024/12/logo-faf.svg\",\"datePublished\":\"2024-12-31T10:02:47+00:00\",\"dateModified\":\"2026-12-04T14:00:36+00:00\",\"description\":\"Le programme Young Leaders connecte des talents africains et français à des décideurs influents pour un impact durable et global.\",\"breadcrumb\":{\"@id\":\"https://french-african.org/young-leaders/#breadcrumb\"},\"inLanguage\":\"en-US\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https://french-african.org/young-leaders/\"]}]},{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https://french-african.org/young-leaders/#primaryimage\",\"url\":\"https://french-african.org/wp-content/uploads/2024/12/logo-faf.svg\",\"contentUrl\":\"https://french-african.org/wp-content/uploads/2024/12/logo-faf.svg\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://french-african.org/young-leaders/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Accueil\",\"item\":\"https://french-african.org/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Young Leaders\"}]},{\"@type\":\"WebSite\",\"@id\":\"https://french-african.org/#website\",\"url\":\"https://french-african.org/\",\"name\":\"French African Foundation\",\"description\":\"\",\"publisher\":{\"@id\":\"https://french-african.org/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://french-african.org/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Organization\",\"@id\":\"https://french-african.org/#organization\",\"name\":\"French African Foundation\",\"url\":\"https://french-african.org/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https://french-african.org/#/schema/logo/image/\",\"url\":\"https://french-african.org/wp-content/uploads/2024/12/logo_fond.svg\",\"contentUrl\":\"https://french-african.org/wp-content/uploads/2024/12/logo_fond.svg\",\"width\":380,\"height\":155,\"caption\":\"French African Foundation\"},\"image\":{\"@id\":\"https://french-africa…",
+   "description": "Young Leaders - French African Foundation 2027 edition of the Young Leaders program Apply before December 16, 2026 at 3:00 PM GMT Vision How to apply The editions FR / EN A flagship program that connects visionary leaders with influential decision-makers to build lasting bridges between Africa and France. Vision A program to connect Africa, France and the world The Young Leaders Program, a flagship initiative of the French-African Foundation, offers an exceptional platform for networking, training and mentoring for young African and French talent. By showcasing this talent, the Foundation offers them exclusive networking opportunities through prestigious events and international collaborations, connecting them with influential leaders and renowned experts Identify Identify outstanding talent with strong leadership and impact potential. Foster Foster strategic interactions between young leaders and decision-makers from the public and private sectors. Strengthen Strengthen French-African partnerships through concrete, impactful collaborations BECOME A YOUNG LEADER How to join the program ? Application criteria Every year, the program attracts thousands of applications. In 2025, a record was set with more than 8,000 applications in one month from more than 40 African countries and France. Applications are submitted on the Foundation’s website. To apply, candidates must meet the following criteria: Age Be between 28 and 40 years old. Language Be fluent in English Professional experience Have at least 5 years of professional experience with demonstrable leadership skills and impact. Vision Have a clear commitment to building bridges between African countries and France. Nationality Hold the nationality of a country of the African continent or French nationality. Apply before December 16, 2026 at 3:00 PM GMT Every year, the program attracts thousands of applications. In 2023, a record was set with more than 5,000 applications in one month from more than 40 African countries and France. Applications are submitted on the Foundation’s website. Selection Process Candidates are chosen by an independent, high-level jury made up of leading African, French and international figures. This jury, renewed every year, assesses applications on the basis of their excellence, commitment and potential. KEY FIGURES A network of excellence The Young Leaders network brings together the new generation of African and French leaders positively engaged in Africa. ALUMNI +300 with an av…",
    "comment_postuler": {
     "mode": "lien",
     "valeur": "https://french-african.org/en/young-leaders/"
@@ -235,7 +260,7 @@
    "pays": "Cameroun",
    "ville": "",
    "domaine": "",
-   "description": "Police Camerounaise | La Délégation Générale À La Sûreté Nationale {\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":[\"Organization\",\"Person\"],\"@id\":\"https://www.dgsn.cm/#person\",\"name\":\"CMpolice19\",\"url\":\"https://www.dgsn.cm\",\"sameAs\":[\"https://www.facebook.com/dgsn.info/\"],\"logo\":{\"@type\":\"ImageObject\",\"@id\":\"https://www.dgsn.cm/#logo\",\"url\":\"https://www.dgsn.cm/wp-content/uploads/2019/11/cropped-01_logo-police-ok2-160x160-1.png\",\"contentUrl\":\"https://www.dgsn.cm/wp-content/uploads/2019/11/cropped-01_logo-police-ok2-160x160-1.png\",\"caption\":\"CMpolice19\",\"inLanguage\":\"fr-FR\",\"width\":\"160\",\"height\":\"160\"},\"image\":{\"@id\":\"https://www.dgsn.cm/#logo\"}},{\"@type\":\"WebSite\",\"@id\":\"https://www.dgsn.cm/#website\",\"url\":\"https://www.dgsn.cm\",\"name\":\"CMpolice19\",\"publisher\":{\"@id\":\"https://www.dgsn.cm/#person\"},\"inLanguage\":\"fr-FR\",\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":\"https://www.dgsn.cm/?s={search_term_string}\",\"query-input\":\"required name=search_term_string\"}},{\"@type\":\"ImageObject\",\"@id\":\"https://www.dgsn.cm/wp-content/uploads/2025/05/DSC_7451-1-2000x1333.jpg\",\"url\":\"https://www.dgsn.cm/wp-content/uploads/2025/05/DSC_7451-1-2000x1333.jpg\",\"inLanguage\":\"fr-FR\"},{\"@type\":\"WebPage\",\"@id\":\"https://www.dgsn.cm/#webpage\",\"url\":\"https://www.dgsn.cm/\",\"name\":\"Police Camerounaise | La D\\u00e9l\\u00e9gation G\\u00e9n\\u00e9rale \\u00c0 La S\\u00fbret\\u00e9 Nationale\",\"datePublished\":\"2016-11-09T22:50:43+01:00\",\"dateModified\":\"2026-12-01T17:47:10+01:00\",\"about\":{\"@id\":\"https://www.dgsn.cm/#person\"},\"isPartOf\":{\"@id\":\"https://www.dgsn.cm/#website\"},\"primaryImageOfPage\":{\"@id\":\"https://www.dgsn.cm/wp-content/uploads/2025/05/DSC_7451-1-2000x1333.jpg\"},\"inLanguage\":\"fr-FR\"},{\"@type\":\"Person\",\"@id\":\"https://www.dgsn.cm/auteur/cmpolice19/\",\"name\":\"CMpolice19\",\"url\":\"https://www.dgsn.cm/auteur/cmpolice19/\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https://secure.gravatar.com/avatar/f37552ef18f405ad4e230a4025b56fded671e9f3c0a5d9605d57f58b02e485e2?s=96&d=mm&r=g\",\"url\":\"https://secure.gravatar.com/avatar/f37552ef18f405ad4e230a4025b56fded671e9f3c0a5d9605d57f58b02e485e2?s=96&d=mm&r=g\",\"caption\":\"CMpolice19\",\"inLanguage\":\"fr-FR\"}},{\"@type\":\"\",\"headline\":\"Police Camerounaise | La D\\u00e9l\\u00e9gation G\\u00e9n\\u00e9rale \\u00c0 La S\\u00fbret\\u00e9 Nationale\",\"keywords\":\"D\\u00e9l\\u00e9gation G\\u00e9n\\u00e9rale \\u00c0 La S\\u00fbret\\u00e9 Nationale,Police Camerounaise,DGSN\",\"datePublished\":\"2016-11-09T22:50:43+01:00\",\"dateModified\":\"2026-12-01T17:47:10+01:00\",\"author\":{\"@id\":\"https://w…",
+   "description": "Police Camerounaise | La Délégation Générale À La Sûreté Nationale Aller au contenu Accueil Actualités Actu Police Événements Communiqués Présentation Générale Genèse Missions de la DGSN Le DGSN et ses actions Cadres de la Sûreté Nationale Gardiens de la Paix Inspecteurs de Police Officiers de Police Commissaires de Police Nos Uniformes Nos Métiers Documentation Organisation Le Cabinet du DGSN L’Administration Centrale Les Services Déconcentrés Nos Services Cartes Nationales d’Identité Produites demandes de CNI suspendues Offres de services Titres identitaires Passeports Visas Médias Publications Galerie Photos Émissions Radio Au Service de tous et de chacun Canal Police Vidéos Live Stream Concours Epreuves orales Oral exams Admissibilités 2026 / 2026 Eligibilities Téléchargements Formulaires Certificats Passeports Contacts Menu Fermer Police Camerounaise Délégation Générale à la Sûreté Nationale (DGSN) Appelez lE 1550 pour JOINDRE LE CENTRE DE PRODUCTION DES TITRES IDENTITAIRES Vérifier la position de votre Carte Nationale d’Identité Comprendre pourquoi votre Carte n’est pas produite Toutes autres questions concernant la production de votre carte Avoir les informations fiables Concours 2026 / 2026 Competition Concours 2026 / 2026 Competition ADMISSIBILITES / ELIGIBILITIES EPREUVES ORALES – ETAPES D’INCORPORATION ORAL EXAMS – INCORPORATION STAGES CELEBRATION DU 53 ème ANNIVERSAIRE DE L’ETAT UNITAIRE : Le Chef de l’Etat, Son Excellence Paul BIYA, Chef Suprême des Forces Armées et de Police, félicite le passage des troupes de la Sûreté Nationale lors du défilé militaire. Lire la suite Demander un Titre Identitaire Demander un passeport Actualités Concours 2026 Site de paiement sécurisé : www.concours-dgsn.cm Lire la suite Suivez-nous sur notre chaine Youtube Voir notre Galerie Vidéo Documentation La Délégation Générale à la Sûreté Nationale met à votre disposition sa Documentation Accédez à la Documentation Nos offres de services Titres identitaires Passeports Visas Titres Identitaires Disponibles Demandes CNI Suspendues Formulaires Téléchargez et imprimez Formulaires Administratifs Appelez lE 1500 pour : Dénoncer les tracasseries policières Renseigner utile Solliciter une aide Donner les informations capitales Présentation Générale Genèse Missions de la DGSN Le DGSN et ses actions Nos Uniformes Nos Métiers Documentation Organisation Le Cabinet du DGSN L’Administration Centrale Les Services Déconcentrés Nos services Offres de services Titres identitaires Pas…",
    "comment_postuler": {
     "mode": "lien",
     "valeur": "https://www.dgsn.cm"
@@ -277,6 +302,31 @@
    "lien_relais": "https://www.cameroondesks.com/2024/07/resultats-concours-master-pro-cresa-2026-res.html"
   },
   {
+   "id": "cameroondesks_rss-05c90e4078",
+   "domaine_swimpe": "local",
+   "type": "emploi",
+   "titre": "CMR_CHARGE(E) DE STRATEGIE MARKETING & IMPACT - Advans Cameroun",
+   "organisation": "Advans Cameroun (microfinance)",
+   "pays": "Cameroun",
+   "ville": "",
+   "domaine": "",
+   "description": "CMR_CHARGE(E) DE STRATEGIE MARKETING & IMPACT - Advans Cameroun CMR_CHARGE(E) DE STRATEGIE MARKETING & IMPACT Cameroun \"> Cameroun Côte d'Ivoire \"> Côte d'Ivoire Ghana \"> Ghana Groupe \"> Groupe Nigeria \"> Nigeria RDC \"> RDC Tunisie \"> Tunisie Contact 002378097 Accueil Accueil A propos A propos Nos offres Nos offres Nos offres Crédits Crédits Comptes courants Comptes courants Epargne Epargne Assurances Assurances Carrières Carrières Carrières Notre vision RH Notre vision RH Nous rejoindre Nous rejoindre FAQ FAQ Actualités Actualités Nos agences Nos agences Contactez-nous Current vacancies CMR_CHARGE(E) DE STRATEGIE MARKETING & IMPACT Apply Share Cameroun, Douala CDI - Contrat à durée indéterminée Microfinance / Assurances / Services financiers / Finances Education level : Bac +2 novembre 27, 2026 - Ref : 01MD518021 Job description Activités principales du poste : SEGMENTATION ET STRATEGIE CLIENT Responsable de la segmentation de la clientèle (agriculteurs, commerçants, PME, femmes entrepreneures, déposants …); Analyse et compréhension des besoins de chaque segment. PILOTAGE DE LA STRATEGIE DE CROISSANCE Responsable de l’offre produits (crédit, dépôts, transactions, banque au quotidien et assurance). Mise en place d’une offre en phase avec les besoins de chaque segment. En charge du mix produits : Caractéristiques du produit, Prix, distribution et communication. Acquisition : prioriser les segments et les canaux d’acquisition. Définir les actions prioritaires (nouveaux produits, campagnes, partenariats). Identifier de nouveaux relais de croissance (zones périurbaines et rurales, partenariats avec fintechs, opérateurs de mobile money, coopératives, …) ; Fidélisation : définir les actions pour réduire l’attrition, développer les usages et le cross selling. Expérience clients : prioriser les actions pour améliorer l’expérience clients. Analyser la concurrence (offre, segments, …) OFFRE ET MISE SUR LE MARCHE (GO-TO-MARKET) Développer des business case et piloter les comités produits : conception ou renouvellement des offres Définir l’approche de mise sur le marché. Superviser les tests pilotes, élaborer le toolkit de lancement MARKETING ET COMMUNICATION OMNICANALE Établir et déployer le plan de communication annuel (médias traditionnels, digital, street marketing) en coordonnant les prestataires externes ; Veiller à la cohérence de la marque et mesurer l’efficacité des campagnes (leads générés, coût d’acquisition client). Définir le budget annuel et son suivi IM…",
+   "comment_postuler": {
+    "mode": "lien",
+    "valeur": "https://www.advanscameroun.com/jobs/cmrchargee-de-strategie-marketing-impact/"
+   },
+   "publie_le": "2026-11-30",
+   "expire_le": "2026-12-08",
+   "verifie": true,
+   "source_url": "https://www.advanscameroun.com/jobs/cmrchargee-de-strategie-marketing-impact/",
+   "source_domaine": "advanscameroun.com",
+   "methode_verif": "auto",
+   "verifie_le": "2026-12-06",
+   "ajoute_par": "veille-auto",
+   "profil_international": false,
+   "lien_relais": "https://www.cameroondesks.com/2026/11/advans-cameroun-recrute-deux-postes-en-marketing-communication-job.html"
+  },
+  {
    "id": "concoursn_rss-395e472209",
    "domaine_swimpe": "local",
    "type": "emploi",
@@ -285,7 +335,7 @@
    "pays": "Sénégal",
    "ville": "",
    "domaine": "",
-   "description": "(2) Responsable de Programmes Desk - Siège Dakar - H/F / (2) Programs Manager, Desk - Dakar Headquarters - M/F | My Website var odoo = { csrf_token: \"990b43944d736af76fe1418ff70083379645f7e3o1828094629\", debug: \"\", }; odoo.__session_info__ = {\"is_admin\": false, \"is_system\": false, \"is_public\": true, \"is_internal_user\": false, \"is_website_user\": true, \"uid\": null, \"is_frontend\": true, \"profile_session\": null, \"profile_collectors\": null, \"profile_params\": null, \"show_effect\": true, \"currencies\": {\"69\": {\"symbol\": \"Fr\", \"position\": \"after\", \"digits\": [69, 2]}, \"125\": {\"symbol\": \"\\u20ac\", \"position\": \"after\", \"digits\": [69, 2]}, \"143\": {\"symbol\": \"\\u00a3\", \"position\": \"before\", \"digits\": [69, 2]}, \"92\": {\"symbol\": \"KSh\", \"position\": \"after\", \"digits\": [69, 2]}, \"140\": {\"symbol\": \"\\u062c.\\u0633.\", \"position\": \"after\", \"digits\": [69, 2]}, \"1\": {\"symbol\": \"$\", \"position\": \"before\", \"digits\": [69, 2]}, \"42\": {\"symbol\": \"FCFA\", \"position\": \"after\", \"digits\": [69, 0]}, \"41\": {\"symbol\": \"CFA\", \"position\": \"after\", \"digits\": [69, 0]}}, \"quick_login\": true, \"bundle_params\": {\"lang\": \"fr_FR\", \"website_id\": 1}, \"test_mode\": false, \"websocket_worker_version\": \"18.0-7\", \"translationURL\": \"/website/translations\", \"cache_hashes\": {\"translations\": \"92e13413013843e52307d277c4ad5fb07e33e0f3\"}, \"geoip_country_code\": \"US\", \"geoip_phone_code\": 1, \"lang_url_code\": \"fr\"}; if (!/(^|;\\s)tz=/.test(document.cookie)) { const userTZ = Intl.DateTimeFormat().resolvedOptions().timeZone; document.cookie = `tz=${userTZ}; path=/`; } Se rendre au contenu Postes Contact Français English (US) Français Se connecter Contactez-nous Postes Contact Français English (US) Français Se connecter Contactez-nous Toutes les offres d'emploi (2) Responsable de Programmes Desk - Siège Dakar - H/F / (2) Programs Manager, Desk - Dakar Headquarters - M/F -- ALIMA France -- Postuler maintenant ! ALIMA recrute deux Responsables de Programmes Desk (H/F) Siège Dakar, Sénégal · CDI de droit sénégalais · Déplacements terrain fréquents (30 %) · Prise de poste : 2027 Vous souhaitez mettre votre expertise opérationnelle au service de projets humanitaires à fort impact et contribuer aux orientations stratégiques d’une organisation médicale internationale ? Rejoignez-nous ! Au sein de la Direction des opérations, ALIMA ouvre deux postes de Responsable de Programmes, chacun à la tête d’un Desk couvrant quatre pays d’intervention. Vous serez le lien entre le siège, les équipes de coordination pays et les équipes opérationnelles…",
+   "description": "(2) Responsable de Programmes Desk - Siège Dakar - H/F / (2) Programs Manager, Desk - Dakar Headquarters - M/F | My Website Se rendre au contenu Postes Contact Français English (US) Français Se connecter Contactez-nous Postes Contact Français English (US) Français Se connecter Contactez-nous Toutes les offres d'emploi (2) Responsable de Programmes Desk - Siège Dakar - H/F / (2) Programs Manager, Desk - Dakar Headquarters - M/F -- ALIMA France -- Postuler maintenant ! ALIMA recrute deux Responsables de Programmes Desk (H/F) Siège Dakar, Sénégal · CDI de droit sénégalais · Déplacements terrain fréquents (30 %) · Prise de poste : 2027 Vous souhaitez mettre votre expertise opérationnelle au service de projets humanitaires à fort impact et contribuer aux orientations stratégiques d’une organisation médicale internationale ? Rejoignez-nous ! Au sein de la Direction des opérations, ALIMA ouvre deux postes de Responsable de Programmes, chacun à la tête d’un Desk couvrant quatre pays d’intervention. Vous serez le lien entre le siège, les équipes de coordination pays et les équipes opérationnelles sur le terrain, avec une mission claire : garantir que chaque mission de votre Desk dispose d’une stratégie opérationnelle pertinente, évolutive et bien mise en œuvre. Une belle opportunité de conjuguer leadership, vision stratégique et engagement humanitaire, au service des populations les plus vulnérables. Deux postes, deux périmètres Desk 2 Desk 3 Pays couverts Mali, République centrafricaine, Burkina Faso, Mauritanie, Haïti Soudan, Éthiopie, Nigeria, Guinée Zone Sahel central et Afrique centrale Corne de l'Afrique, Afrique de l'Ouest anglophone et côtière Enjeux marquants Contextes sécuritaires très volatils, accès humanitaire contraint, crises prolongées et forte exigence de gestion des risques Crises de grande ampleur et déplacements massifs de populations, environnements multilingues, coordination avec de nombreux partenaires et bailleurs Langue de travail Français prédominant, anglais professionnel requis Anglais courant indispensable (à l’oral comme à l’écrit), cette langue étant largement utilisée au quotidien. Excellente maîtrise du français également requise. Les deux postes partagent les mêmes missions et le même niveau de responsabilité. Merci d'indiquer dans votre candidature le Desk visé (Desk 2, Desk 3, ou les deux). Votre rôle Rattaché·e au Directeur des opérations et membre de l'équipe de direction des opérations, vous définissez, pilotez, supervisez et …",
    "comment_postuler": {
     "mode": "lien",
     "valeur": "https://alliance.alima.ngo/jobs/2-responsable-de-programmes-desk-siege-dakar-h-f-2-programs-manager-desk-dakar-headquarters-m-f-567"
@@ -300,56 +350,6 @@
    "ajoute_par": "veille-auto",
    "profil_international": false,
    "lien_relais": "https://concoursn.com/alima-recrute-02-responsables-de-programmes-desk-h-f/"
-  },
-  {
-   "id": "cameroondesks_rss-5a0c88aeb8",
-   "domaine_swimpe": "local",
-   "type": "concours",
-   "titre": "Police Camerounaise | La Délégation Générale À La Sûreté Nationale",
-   "organisation": "DGSN",
-   "pays": "Cameroun",
-   "ville": "",
-   "domaine": "",
-   "description": "Police Camerounaise | La Délégation Générale À La Sûreté Nationale {\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":[\"Organization\",\"Person\"],\"@id\":\"https://www.dgsn.cm/#person\",\"name\":\"CMpolice19\",\"url\":\"https://www.dgsn.cm\",\"sameAs\":[\"https://www.facebook.com/dgsn.info/\"],\"logo\":{\"@type\":\"ImageObject\",\"@id\":\"https://www.dgsn.cm/#logo\",\"url\":\"https://www.dgsn.cm/wp-content/uploads/2019/11/cropped-01_logo-police-ok2-160x160-1.png\",\"contentUrl\":\"https://www.dgsn.cm/wp-content/uploads/2019/11/cropped-01_logo-police-ok2-160x160-1.png\",\"caption\":\"CMpolice19\",\"inLanguage\":\"fr-FR\",\"width\":\"160\",\"height\":\"160\"},\"image\":{\"@id\":\"https://www.dgsn.cm/#logo\"}},{\"@type\":\"WebSite\",\"@id\":\"https://www.dgsn.cm/#website\",\"url\":\"https://www.dgsn.cm\",\"name\":\"CMpolice19\",\"publisher\":{\"@id\":\"https://www.dgsn.cm/#person\"},\"inLanguage\":\"fr-FR\",\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":\"https://www.dgsn.cm/?s={search_term_string}\",\"query-input\":\"required name=search_term_string\"}},{\"@type\":\"ImageObject\",\"@id\":\"https://www.dgsn.cm/wp-content/uploads/2025/05/DSC_7451-1-2000x1333.jpg\",\"url\":\"https://www.dgsn.cm/wp-content/uploads/2025/05/DSC_7451-1-2000x1333.jpg\",\"inLanguage\":\"fr-FR\"},{\"@type\":\"WebPage\",\"@id\":\"https://www.dgsn.cm/#webpage\",\"url\":\"https://www.dgsn.cm/\",\"name\":\"Police Camerounaise | La D\\u00e9l\\u00e9gation G\\u00e9n\\u00e9rale \\u00c0 La S\\u00fbret\\u00e9 Nationale\",\"datePublished\":\"2016-11-09T22:50:43+01:00\",\"dateModified\":\"2026-12-01T17:47:10+01:00\",\"about\":{\"@id\":\"https://www.dgsn.cm/#person\"},\"isPartOf\":{\"@id\":\"https://www.dgsn.cm/#website\"},\"primaryImageOfPage\":{\"@id\":\"https://www.dgsn.cm/wp-content/uploads/2025/05/DSC_7451-1-2000x1333.jpg\"},\"inLanguage\":\"fr-FR\"},{\"@type\":\"Person\",\"@id\":\"https://www.dgsn.cm/auteur/cmpolice19/\",\"name\":\"CMpolice19\",\"url\":\"https://www.dgsn.cm/auteur/cmpolice19/\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https://secure.gravatar.com/avatar/f37552ef18f405ad4e230a4025b56fded671e9f3c0a5d9605d57f58b02e485e2?s=96&d=mm&r=g\",\"url\":\"https://secure.gravatar.com/avatar/f37552ef18f405ad4e230a4025b56fded671e9f3c0a5d9605d57f58b02e485e2?s=96&d=mm&r=g\",\"caption\":\"CMpolice19\",\"inLanguage\":\"fr-FR\"}},{\"@type\":\"\",\"headline\":\"Police Camerounaise | La D\\u00e9l\\u00e9gation G\\u00e9n\\u00e9rale \\u00c0 La S\\u00fbret\\u00e9 Nationale\",\"keywords\":\"D\\u00e9l\\u00e9gation G\\u00e9n\\u00e9rale \\u00c0 La S\\u00fbret\\u00e9 Nationale,Police Camerounaise,DGSN\",\"datePublished\":\"2016-11-09T22:50:43+01:00\",\"dateModified\":\"2026-12-01T17:47:10+01:00\",\"author\":{\"@id\":\"https://w…",
-   "comment_postuler": {
-    "mode": "lien",
-    "valeur": "https://www.dgsn.cm"
-   },
-   "publie_le": "2026-11-27",
-   "expire_le": "2026-12-11",
-   "verifie": true,
-   "source_url": "https://www.dgsn.cm",
-   "source_domaine": "dgsn.cm",
-   "methode_verif": "auto",
-   "verifie_le": "2026-12-06",
-   "ajoute_par": "veille-auto",
-   "profil_international": false,
-   "lien_relais": "https://www.cameroondesks.com/2026/11/calendrier-oraux-incorporation-concours-police-2025-con.html"
-  },
-  {
-   "id": "cameroondesks_rss-e92bc46689",
-   "domaine_swimpe": "local",
-   "type": "emploi",
-   "titre": "Recrutement ONG International Rescue Committee novembre 2026",
-   "organisation": "",
-   "pays": "Cameroun",
-   "ville": "",
-   "domaine": "",
-   "description": "window.workday = window.workday || { tenant: \"theirc\", siteId: \"External_Careers\", locale: \"en-US\", requestLocale: \"en-US\", supportedLocales:[\"de-DE\",\"en-US\",\"es\",\"fr-FR\",\"ar\"], clientOrigin: \"https://www.myworkday.com\", language: null, cdnEndpoint: \"www.myworkdaycdn.com\", useCdn: true, maintenancePageUrl: \"https://www.myworkday.com/wday/drs/outage?t=theirc&s=External_Careers\", token: \"NWNiZTgyM2EtMjBjZS00ZDA4LTgyYjEtODhlZGI4NjExMjY3OjE3OTY1NTkxNjYxMjM6dGhlaXJjOlZQU3xlOWI3ODY4Mi00NGQ1LTRkYWMtOTYyYS0yOTRhNTIwMmQxYTc6VjBSRFF6RXVNSVFBSlFBQUlJM1pHT3F3MnNWazZ1RC9wSU1aTkd4NVpXZHJsNjd5SEhVcDZSWE51anBIQUFDTUFCWUJNUUFRMDkzbXpWcGNhc3BwNEZEL3Y3dWw4UUFBQURWalltVTRNak5oTFRJd1kyVXROR1F3T0MwNE1tSXhMVGc0WldSaU9EWXhNVEkyTnpveE56azJOVFU1TVRZMk1USXpPblJvWldseVl6cFdVRk44WlRsaU56ZzJPREl0TkRSa05TMDBaR0ZqTFRrMk1tRXRNamswWVRVeU1ESmtNV0Uz\", environment: \"PROD\", isExternal: true, appName: \"cxs\", loggingEndpoint: \"https://www.myworkday.com/wday/microscope/prelogin\", postingAvailable: false, allowedFileTypes: [], blockedFileTypes: [\"bas\",\"bat\",\"com\",\"exe\",\"js\",\"lnk\",\"ocx\",\"reg\",\"sct\",\"sys\",\"vb\",\"vbe\",\"vbs\",\"wsc\",\"wsf\",\"wsh\"], toggles: [\"b9739002c86510002015dea9402c0000\",\"36ce9cb779e5100019c1a5050b9a0000\",\"32bccbf501f610002313c4ee6e9c0000\",\"e702eb48468610000d6ad4a553cb0000\",\"812c4a153c711000151c5ca11e310000\",\"0d6ebcfdc39a10001bc8f95b3aac0000\",\"43b4d9d7cb8e10000a703bad20420000\",\"532bfa92863b100019ab08f4c04b0000\",\"dac26076be8510002347bab78d5a0000\",\"badb3f02bef210000e20c92ac0260000\",\"e466d0b066ff10000c3605be74f10000\",\"292c4bafc34210001a28e93bebcf0000\",\"b3999fdcfb7310001ed650a18cc80000\",\"e42e6d1d2524100010042528c43e0000\",\"f45271d06fcd10001b2d8737149f0000\",\"b8ce26d67ff9100014ec4b645b840000\",\"bc9894c7142610001616fde6e0700000\",\"6edcf8e6cd7f10001b1f86c9e3ef0000\",\"a969fb8f4cfd10000ad4ba96cd820000\",\"459bb3f1e4a9100014b8f73a20850000\",\"ab2374beb65d10002c8233ca9b5a0000\",\"13809c87a71610001b62b41c11800000\",\"31177c86226910001079dc24b7110000\",\"4706b65dd8ee100015f0034e1e480000\",\"6c7d10abcf8e100015455f96664e0000\",\"7d2bc1254b7d10000e2b5811864a0000\",\"78b52d8385791000141adb10f19a0000\",\"560b3d5bfd701000208972c8730e0000\",\"158e13f2980210000e5f46c2d5ae0000\",\"b6678cba4dbc10000a476842e3bb0000\",\"2e8eb95af853100024f8c97124d40000\",\"65f18e16aea0100010c0b34df7700000\",\"96cc49ab4185100014c0824814050000\",\"e4f054463fea1000274c8a0d22ad0000\",\"d1584fca3857100011d5595041c00000\",\"5f2ac4f6ebaa1029dd2637abafdb0000\",\"d72ef83634b710001a93a11d485b0000\",\"48edcaace569100023d25fb8d50a0000\",\"466d58ad03691000185ddce1282a0000\",\"75ecc5f3…",
-   "comment_postuler": {
-    "mode": "lien",
-    "valeur": "https://theirc.wd1.myworkdayjobs.com/en-US/External_Careers/job/Kousseri-Cameroon/Education-Project-Manager-Makary_JR00006217?source=LinkedIn"
-   },
-   "publie_le": "2026-11-26",
-   "expire_le": "2026-12-10",
-   "verifie": true,
-   "source_url": "https://theirc.wd1.myworkdayjobs.com/en-US/External_Careers/job/Kousseri-Cameroon/Education-Project-Manager-Makary_JR00006217?source=LinkedIn",
-   "source_domaine": "theirc.wd1.myworkdayjobs.com",
-   "methode_verif": "auto",
-   "verifie_le": "2026-12-06",
-   "ajoute_par": "veille-auto",
-   "profil_international": false,
-   "lien_relais": "https://www.cameroondesks.com/2026/11/recrutement-ong-international-rescue-committe-novembre-job.html"
   },
   {
    "id": "cameroondesks_rss-d6b4cabbc2",
@@ -385,7 +385,7 @@
    "pays": "Cameroun",
    "ville": "",
    "domaine": "",
-   "description": "IOM const HASHBANG_REGEX = /\\/?#\\/(job|requisitions|jobs)\\//; if (window.location.href.match(HASHBANG_REGEX)) { window.location.replace(window.location.href.replace(HASHBANG_REGEX, '/$1/')); } .schedule-info__element { display: none; } .candidate-self-service__delete-profile-button { visibility: hidden; }",
+   "description": "OIM Cameroun CFA/2026/Stagiaire Protection/Yaoundé Type de contratStage (2-6 mois) Postuler avant12/01/2026, 01h00 Description de l'emploi Sous la supervision générale du/de la responsable des programmes et la supervision directe du/de la chef de projet, le/la stagiaire appuiera la mise en œuvre, le suivi et la documentation des activités de protection, notamment celles liées à la lutte contre la traite des personnes et aux programmes de protection. Il/Elle bénéficiera d'un encadrement et d'un mentorat réguliers favorisant son développement professionnel et son apprentissage. Plus précisément, il/elle apportera un soutien important au projet en cours « Renforcement des réponses à la traite des personnes et à la protection des victimes en Guinée équatoriale », mis en œuvre dans ce pays. Ce projet vise à renforcer les capacités des acteurs gouvernementaux et non gouvernementaux impliqués dans la prévention de la traite des personnes, la poursuite des trafiquants, l'identification des victimes et la fourniture de services de protection adaptés aux survivants. Responsabilités Appuyer la mise en œuvre et le suivi des activités de projet liées à la protection contre la traite des personnes, à la protection des victimes et au renforcement des capacités institutionnelles. • Contribuer à l’organisation d’ateliers, de formations, de réunions et de consultations avec les autorités gouvernementales, les organisations de la société civile, les agences des Nations Unies et d’autres parties",
    "comment_postuler": {
     "mode": "lien",
     "valeur": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24155?lastSelectedFacet=LOCATIONS&amp;selectedLocationsFacet=100000023580502%3B300000000471571&amp;fbclid=IwY2xjawV04idleHRuA2FlbQIxMABwZG9mAWJyaWQRMUV6MlJWSUJNOG1YSzNucjFzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfd3Jf8ceG6-xFlrAUj4k6u4oA4rYGibmtZmU49gcSzif5moM8-WH8M12zHpU_aem_-PVMFmACb_IR8FyzvbgswA"
@@ -435,7 +435,7 @@
    "pays": "Cameroun",
    "ville": "",
    "domaine": "",
-   "description": "Police Camerounaise | La Délégation Générale À La Sûreté Nationale {\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":[\"Organization\",\"Person\"],\"@id\":\"https://www.dgsn.cm/#person\",\"name\":\"CMpolice19\",\"url\":\"https://www.dgsn.cm\",\"sameAs\":[\"https://www.facebook.com/dgsn.info/\"],\"logo\":{\"@type\":\"ImageObject\",\"@id\":\"https://www.dgsn.cm/#logo\",\"url\":\"https://www.dgsn.cm/wp-content/uploads/2019/11/cropped-01_logo-police-ok2-160x160-1.png\",\"contentUrl\":\"https://www.dgsn.cm/wp-content/uploads/2019/11/cropped-01_logo-police-ok2-160x160-1.png\",\"caption\":\"CMpolice19\",\"inLanguage\":\"fr-FR\",\"width\":\"160\",\"height\":\"160\"},\"image\":{\"@id\":\"https://www.dgsn.cm/#logo\"}},{\"@type\":\"WebSite\",\"@id\":\"https://www.dgsn.cm/#website\",\"url\":\"https://www.dgsn.cm\",\"name\":\"CMpolice19\",\"publisher\":{\"@id\":\"https://www.dgsn.cm/#person\"},\"inLanguage\":\"fr-FR\",\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":\"https://www.dgsn.cm/?s={search_term_string}\",\"query-input\":\"required name=search_term_string\"}},{\"@type\":\"ImageObject\",\"@id\":\"https://www.dgsn.cm/wp-content/uploads/2025/05/DSC_7451-1-2000x1333.jpg\",\"url\":\"https://www.dgsn.cm/wp-content/uploads/2025/05/DSC_7451-1-2000x1333.jpg\",\"inLanguage\":\"fr-FR\"},{\"@type\":\"WebPage\",\"@id\":\"https://www.dgsn.cm/#webpage\",\"url\":\"https://www.dgsn.cm/\",\"name\":\"Police Camerounaise | La D\\u00e9l\\u00e9gation G\\u00e9n\\u00e9rale \\u00c0 La S\\u00fbret\\u00e9 Nationale\",\"datePublished\":\"2016-11-09T22:50:43+01:00\",\"dateModified\":\"2026-12-01T17:47:10+01:00\",\"about\":{\"@id\":\"https://www.dgsn.cm/#person\"},\"isPartOf\":{\"@id\":\"https://www.dgsn.cm/#website\"},\"primaryImageOfPage\":{\"@id\":\"https://www.dgsn.cm/wp-content/uploads/2025/05/DSC_7451-1-2000x1333.jpg\"},\"inLanguage\":\"fr-FR\"},{\"@type\":\"Person\",\"@id\":\"https://www.dgsn.cm/auteur/cmpolice19/\",\"name\":\"CMpolice19\",\"url\":\"https://www.dgsn.cm/auteur/cmpolice19/\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https://secure.gravatar.com/avatar/f37552ef18f405ad4e230a4025b56fded671e9f3c0a5d9605d57f58b02e485e2?s=96&d=mm&r=g\",\"url\":\"https://secure.gravatar.com/avatar/f37552ef18f405ad4e230a4025b56fded671e9f3c0a5d9605d57f58b02e485e2?s=96&d=mm&r=g\",\"caption\":\"CMpolice19\",\"inLanguage\":\"fr-FR\"}},{\"@type\":\"\",\"headline\":\"Police Camerounaise | La D\\u00e9l\\u00e9gation G\\u00e9n\\u00e9rale \\u00c0 La S\\u00fbret\\u00e9 Nationale\",\"keywords\":\"D\\u00e9l\\u00e9gation G\\u00e9n\\u00e9rale \\u00c0 La S\\u00fbret\\u00e9 Nationale,Police Camerounaise,DGSN\",\"datePublished\":\"2016-11-09T22:50:43+01:00\",\"dateModified\":\"2026-12-01T17:47:10+01:00\",\"author\":{\"@id\":\"https://w…",
+   "description": "Police Camerounaise | La Délégation Générale À La Sûreté Nationale Aller au contenu Accueil Actualités Actu Police Événements Communiqués Présentation Générale Genèse Missions de la DGSN Le DGSN et ses actions Cadres de la Sûreté Nationale Gardiens de la Paix Inspecteurs de Police Officiers de Police Commissaires de Police Nos Uniformes Nos Métiers Documentation Organisation Le Cabinet du DGSN L’Administration Centrale Les Services Déconcentrés Nos Services Cartes Nationales d’Identité Produites demandes de CNI suspendues Offres de services Titres identitaires Passeports Visas Médias Publications Galerie Photos Émissions Radio Au Service de tous et de chacun Canal Police Vidéos Live Stream Concours Epreuves orales Oral exams Admissibilités 2026 / 2026 Eligibilities Téléchargements Formulaires Certificats Passeports Contacts Menu Fermer Police Camerounaise Délégation Générale à la Sûreté Nationale (DGSN) Appelez lE 1550 pour JOINDRE LE CENTRE DE PRODUCTION DES TITRES IDENTITAIRES Vérifier la position de votre Carte Nationale d’Identité Comprendre pourquoi votre Carte n’est pas produite Toutes autres questions concernant la production de votre carte Avoir les informations fiables Concours 2026 / 2026 Competition Concours 2026 / 2026 Competition ADMISSIBILITES / ELIGIBILITIES EPREUVES ORALES – ETAPES D’INCORPORATION ORAL EXAMS – INCORPORATION STAGES CELEBRATION DU 53 ème ANNIVERSAIRE DE L’ETAT UNITAIRE : Le Chef de l’Etat, Son Excellence Paul BIYA, Chef Suprême des Forces Armées et de Police, félicite le passage des troupes de la Sûreté Nationale lors du défilé militaire. Lire la suite Demander un Titre Identitaire Demander un passeport Actualités Concours 2026 Site de paiement sécurisé : www.concours-dgsn.cm Lire la suite Suivez-nous sur notre chaine Youtube Voir notre Galerie Vidéo Documentation La Délégation Générale à la Sûreté Nationale met à votre disposition sa Documentation Accédez à la Documentation Nos offres de services Titres identitaires Passeports Visas Titres Identitaires Disponibles Demandes CNI Suspendues Formulaires Téléchargez et imprimez Formulaires Administratifs Appelez lE 1500 pour : Dénoncer les tracasseries policières Renseigner utile Solliciter une aide Donner les informations capitales Présentation Générale Genèse Missions de la DGSN Le DGSN et ses actions Nos Uniformes Nos Métiers Documentation Organisation Le Cabinet du DGSN L’Administration Centrale Les Services Déconcentrés Nos services Offres de services Titres identitaires Pas…",
    "comment_postuler": {
     "mode": "lien",
     "valeur": "https://www.dgsn.cm"
@@ -460,7 +460,7 @@
    "pays": "Sénégal",
    "ville": "",
    "domaine": "",
-   "description": "window.workday = window.workday || { tenant: \"mastercardfoundation\", siteId: \"mastercardfdn\", locale: \"en-US\", requestLocale: \"en-US\", supportedLocales:[\"en-US\"], clientOrigin: \"https://wd10.myworkday.com\", language: null, cdnEndpoint: \"prod-wd10.myworkdaycdn.com\", useCdn: true, maintenancePageUrl: \"https://wd10.myworkday.com/wday/drs/outage?t=mastercardfoundation&s=mastercardfdn\", token: \"MmI1ZmM0YWMtMTRjNC00YzM5LWFkODItMDljOTNmOWQ5ZTZhOjE3OTY1NTk2ODY4MjE6bWFzdGVyY2FyZGZvdW5kYXRpb246SXwyODQ2NTE3NS1lYjdmLTRmMWQtOGVjMC00NWIwNjY3YWE0Mzk6VjBSRFF6RXVNSVFBSlFBQUlNam11emlRYWE4SEd6aTVuanZVS1hxWVl2OThBczN1UEcwMlpYTUdIZGhaQUFDTUFCWUJNUUFRdXRQME92MXpXKzVpR0U3TjF1Y3pNQUFBQURKaU5XWmpOR0ZqTFRFMFl6UXROR016T1MxaFpEZ3lMVEE1WXprelpqbGtPV1UyWVRveE56azJOVFU1TmpnMk9ESXhPbTFoYzNSbGNtTmhjbVJtYjNWdVpHRjBhVzl1T2tsOE1qZzBOalV4TnpVdFpXSTNaaTAwWmpGa0xUaGxZekF0TkRWaU1EWTJOMkZoTkRNNQ==\", environment: \"PROD\", isExternal: true, appName: \"cxs\", loggingEndpoint: \"https://wd10.myworkday.com/wday/microscope/prelogin\", postingAvailable: false, allowedFileTypes: [], blockedFileTypes: [\"bas\",\"bat\",\"com\",\"exe\",\"js\",\"lnk\",\"ocx\",\"reg\",\"sct\",\"sys\",\"vb\",\"vbe\",\"vbs\",\"wsc\",\"wsf\",\"wsh\"], toggles: [\"b9739002c86510002015dea9402c0000\",\"36ce9cb779e5100019c1a5050b9a0000\",\"32bccbf501f610002313c4ee6e9c0000\",\"e702eb48468610000d6ad4a553cb0000\",\"812c4a153c711000151c5ca11e310000\",\"0d6ebcfdc39a10001bc8f95b3aac0000\",\"43b4d9d7cb8e10000a703bad20420000\",\"532bfa92863b100019ab08f4c04b0000\",\"dac26076be8510002347bab78d5a0000\",\"badb3f02bef210000e20c92ac0260000\",\"e466d0b066ff10000c3605be74f10000\",\"292c4bafc34210001a28e93bebcf0000\",\"b3999fdcfb7310001ed650a18cc80000\",\"e42e6d1d2524100010042528c43e0000\",\"f45271d06fcd10001b2d8737149f0000\",\"b8ce26d67ff9100014ec4b645b840000\",\"bc9894c7142610001616fde6e0700000\",\"6edcf8e6cd7f10001b1f86c9e3ef0000\",\"a969fb8f4cfd10000ad4ba96cd820000\",\"459bb3f1e4a9100014b8f73a20850000\",\"ab2374beb65d10002c8233ca9b5a0000\",\"13809c87a71610001b62b41c11800000\",\"31177c86226910001079dc24b7110000\",\"4706b65dd8ee100015f0034e1e480000\",\"6c7d10abcf8e100015455f96664e0000\",\"7d2bc1254b7d10000e2b5811864a0000\",\"78b52d8385791000141adb10f19a0000\",\"560b3d5bfd701000208972c8730e0000\",\"158e13f2980210000e5f46c2d5ae0000\",\"b6678cba4dbc10000a476842e3bb0000\",\"2e8eb95af853100024f8c97124d40000\",\"65f18e16aea0100010c0b34df7700000\",\"96cc49ab4185100014c0824814050000\",\"e4f054463fea1000274c8a0d22ad0000\",\"d1584fca3857100011d5595041c00000\",\"5f2ac4f6ebaa1029dd2637abafdb0000\",\"d72ef83634b710001a93a11d485b0000\",\"48edcaace569100023d25fb8d50a0000\"…",
+   "description": "Informations générales sur le poste | Rubrique | Détails || —————————–| ——————————–|| Intitulé du poste | Partenaire, Services aux employés || Organisation | Mastercard Foundation || Lieu d’affectation | Dakar, Sénégal || Type de contrat | Temps plein || Date limite de candidature | 2 décembre 2026 || Référence du poste | JR-0000000784 | Présentation […] L’article Mastercard Foundation recrute 01 Partenaire, Services aux employés est apparu en premier sur Concoursn.com .",
    "comment_postuler": {
     "mode": "lien",
     "valeur": "https://mastercardfoundation.wd10.myworkdayjobs.com/en-US/mastercardfdn/job/Dakar-Senegal/Partner--People-Services_JR-0000000784"
@@ -477,31 +477,6 @@
    "lien_relais": "https://concoursn.com/mastercard-foundation-recrute-01-partenaire-services-aux-employes/"
   },
   {
-   "id": "cameroondesks_rss-622ef96f67",
-   "domaine_swimpe": "local",
-   "type": "emploi",
-   "titre": "Rejoignez la première cohorte de l’École des Activistes d’Afrique centrale | CED",
-   "organisation": "CED",
-   "pays": "Cameroun",
-   "ville": "",
-   "domaine": "",
-   "description": "Rejoignez la première cohorte de l’École des Activistes d’Afrique centrale | CED [{\"@context\":\"https://schema.org\",\"@type\":\"NGO\",\"name\":\"Centre pour l’Environnement et le Développement (CED)\",\"alternateName\":\"CED Cameroun\",\"url\":\"https://cedcameroun.org\",\"logo\":\"https://cedcameroun.org/kit-media/logo-ced-couleur.png\",\"foundingDate\":\"1994\",\"areaServed\":\"Cameroun\",\"address\":{\"@type\":\"PostalAddress\",\"addressLocality\":\"Yaoundé\",\"addressCountry\":\"CM\"},\"sameAs\":[\"https://www.facebook.com/ong.ced\",\"https://x.com/CED_Cameroun\",\"https://www.youtube.com/@cedcameroun\",\"https://www.linkedin.com/company/cedcameroun/\",\"https://whatsapp.com/channel/0029Vb5uStj8V0tvyajS8q1E\",\"https://www.instagram.com/cedcameroun\",\"https://www.tiktok.com/@cedcameroun\"]},{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"CED Cameroun\",\"url\":\"https://cedcameroun.org\",\"inLanguage\":\"fr\"}] if(/^\\/en(\\/|$)/.test(location.pathname)){var d=document.documentElement;d.lang='en';d.classList.add('i18n-wait');setTimeout(function(){d.classList.remove('i18n-wait')},3000);window.__i18n=fetch('/api/i18n/?p='+encodeURIComponent(location.pathname.replace(/^\\/en(?=\\/|$)/,'')||'/')).then(function(r){return r.json()}).catch(function(){return {}})} addEventListener('error',function(e){var t=e.target,u=t&&(t.href||t.src)||'';if(!/\\/_next\\/static\\//.test(u))return;try{var n=Date.now();if(n-(+sessionStorage.getItem('ced-heal')||0) Rechercher FR EN Se connecter Accueil À propos Droit Actualité Ressources Évènements Thématiques Autres plateformes Accueil › Opportunités › École des Activistes Appel à candidatures Rejoignez la première cohorte de l’École des Activistes d’Afrique centrale Vous menez un combat sur le terrain pour la justice sociale ou environnementale ? Passez à l’échelle supérieure. 11 décembre 2026 Date limite 10 activistes Femmes et hommes 01 an Minimum 11 pays d’Afrique centrale 🇦🇴 🇧🇮 🇨🇲 🇨🇬 🇬🇦 🇬🇶 🇨🇫 🇨🇩 🇷🇼 🇸🇹 🇹🇩 Clôture dans -- j : -- h : -- min : -- s Postuler maintenant → Le Centre pour l’Environnement et le Développement (CED) lance un appel à candidatures pour recruter dix (10) activistes (hommes et femmes) engagés en Afrique centrale. Ce programme constitue les prémices de la future École des Activistes d’Afrique centrale : un espace d’apprentissage par l’action, de mentorat et de solidarité pour amplifier l’impact de celles et ceux qui font bouger les lignes. 01. De quoi s’agit-il ? Nous ne cherchons pas de simples théoriciens, mais des acteurs de terrain qui portent déjà une cause préc…",
-   "comment_postuler": {
-    "mode": "lien",
-    "valeur": "https://cedcameroun.org/opportunites/activistes2026/"
-   },
-   "publie_le": "2026-11-25",
-   "expire_le": "2026-12-11",
-   "verifie": true,
-   "source_url": "https://cedcameroun.org/opportunites/activistes2026/",
-   "source_domaine": "cedcameroun.org",
-   "methode_verif": "auto",
-   "verifie_le": "2026-12-06",
-   "ajoute_par": "veille-auto",
-   "profil_international": false,
-   "lien_relais": "https://www.cameroondesks.com/2026/11/long-ced-recrute-10-activistes-en-afrique-centrale-bourses-coaching-bou.html"
-  },
-  {
    "id": "concoursn_rss-4dec9791da",
    "domaine_swimpe": "local",
    "type": "emploi",
@@ -510,7 +485,7 @@
    "pays": "Sénégal",
    "ville": "",
    "domaine": "",
-   "description": "Seeker - Login @font-face { font-family: \"fontSpy\"; font-style: normal; font-weight: normal; src: url('/dos-era/font/fontSpy.eot'); src: url('/dos-era/font/fontSpy.eot?#iefix') format('embedded-opentype'), url('/dos-era/font/fontSpy.woff') format('woff'), url('/dos-era/font/fontSpy.ttf') format('truetype'), url('/dos-era/font/fontSpy.svg') format('svg'); } @font-face { font-family: 'Nunito Variable'; font-style: normal; font-display: swap; font-weight: 200 1000; src: url('/dos-era/font/nunito-latin-wght-normal.woff2') format('woff2-variations'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; } @font-face { font-family: \"Nunito\"; font-style: normal; font-weight: 400; src: url('/dos-era/font/nunito-latin-400-normal.woff2') format('woff2'); } $(document).ready(function(){ $('body').addClass('webfont-disabled'); fontSpy('fontSpy', { failure: function() { $('head').append(' '); $('head').append(' '); }, success: function() { $('body').removeClass('webfont-disabled'); } }); }) var isNewOBMode = false; function addErrorMessage(errorMsg) { $(\"#loginError\").empty(); $(\"#loginError\").attr('aria-live', \"assertive \"); var html = ' Your login attempt was not successful. Reason: ' if (errorMsg == 'invalid') { html += 'The Email address and/or password was invalid. Please try again. '; } else if (errorMsg == 'locked') { html += 'Your login attempt was not successful. The e-mail address and/or password is invalid. Please try again or contact your Agency representative. '; } else if (errorMsg == 'totp') { html += 'The Verification Code is invalid. Please try again. '; } $('#loginError').append(html); } // 0 && back.charAt(0)=='&'){ back = back.substring(1, back.length); } }else{ front = url.substring(0, firstQuestionIndex+1); back = url.substring(firstQuestionIndex+1, url.length); } if(back.length==0){ return front+'_ref=dwrhd1lbpt0'; }else if(back.charAt(0)=='#'){ return front+'_ref=dwrhd1lbpt0'+back; }else if(url.indexOf('&',firstQuestionIndex)!=-1){ return front+'_ref=dwrhd1lbpt0&'+back; }else{ return front+'_ref=dwrhd1lbpt0&'+back; } } } /* * Overriding the default window.open functionality to add the _ref token */ var originalWindowOpen = window.open; window.open = function(url, windowName, windowFeatures){ return originalWindowOpen(addRefToUrl(url), windowName, windowFeatures); } } /* * Only internal domain urls will receive the CSRF token */ func…",
+   "description": "Seeker - Login Skip to main content U.S. Department Of State DIPLOMACY IN ACTION U.S. Department Of State DIPLOMACY IN ACTION We have sent you an email with instructions on how to reset your 2-Step Verification. Please check your email. Login Enter Email Enter Your Password Forgot Password? Authenticate Please enter the code from your authenticator. Having Trouble? We can reset your 2-Step verification using the email address we have on file. Send Email Don't have an account yet? Create Account Not ready to sign in or create account? Search Jobs TERMS AND CONDITIONS By creating an account (login and password), I understand and expressly consent to the following: The information that I provide while filling out this online employment application form and completing the application process, including possibly sensitive data, will be transferred online, stored, and processed on a server in the United States of America. This information may or may not be provided the same level of data protection as provided in my home country. The information that I provide will be retained and destroyed in accordance with U.S. Department of State record retention policies and procedures. The information that I provide will be reviewed and used for official purposes by the government of the United States of America. All data transfers via the internet are not 100% secure and there might be some security vulnerabilities. I may decide not to consent to these terms, but, if I do not consent to all of these terms, then I agree not to proceed with creating an account or moving forward with filling out the application, and I understand that I will not be considered for hiring. OMB APPROVAL NO. 1405-0189 EXPIRES: 09/30/2029 ESTIMATED BURDEN: 15 minutes PRIVACY AND PAPERWORK REDUCTION ACT STATEMENTS (For U.S. Citizens and Legal Permanent Residents of the U.S.) AUTHORITIES - The information is sought pursuant to The Foreign Service Act of 1980, as amended, and 22 U.S.C. 2669(c). Your social security number (SSN) maybe used to confirm the identity and employment eligibility of the individual, pursuant to Executive Order 9397, as amended. PURPOSE - The information solicited on this form will be used to establish your eligibility and qualifications for job vacancies at U.S. Missions. ROUTINE USES - The information may be shared with other federal agencies to the extent relevant and necessary for that agency to make employment decisions and to a Congressional Office in response to your wr…",
    "comment_postuler": {
     "mode": "lien",
     "valeur": "https://erajobs.state.gov/dos-era/vacancy/viewVacancyDetail.hms?_ref=y1raos93pt0&amp;returnToSearch=true&amp;jnum=79306&amp;orgId=17"
@@ -527,6 +502,31 @@
    "lien_relais": "https://concoursn.com/ambassade-des-etats-unis-au-senegal-recrute-01-specialiste-de-programme-inl/"
   },
   {
+   "id": "cameroondesks_rss-edbf59085d",
+   "domaine_swimpe": "local",
+   "type": "emploi",
+   "titre": "Fulbright Teaching Excellence and Achievement Program | Fulbright Teacher Exchanges",
+   "organisation": "Fulbright Teacher Exchanges",
+   "pays": "Cameroun",
+   "ville": "",
+   "domaine": "",
+   "description": "Fulbright Teaching Excellence and Achievement Program | Fulbright Teacher Exchanges Skip to main content Programs U.S. Educators Non-U.S. Educators Program Finder Alumni Alumni Corner Grant Opportunities Alumni Voices Share Your Story Resources News close Menu menu Close close About Programs Alumni Resources News Contact Us All programs chevron_right U.S. Educators chevron_right Non-U.S. Educators chevron_right Alumni Corner chevron_right Grant Opportunities chevron_right Alumni Voices chevron_right Share Your Story Educator Resources chevron_right Online Courses chevron_right Global Teaching Dialogue chevron_right Ask a question FulbrightTeach@irex.org Follow us Program Finder About Programs All programs chevron_right U.S. Educators chevron_right Non-U.S. Educators chevron_right Alumni Alumni Corner chevron_right Grant Opportunities chevron_right Alumni Voices chevron_right Share Your Story Resources Educator Resources chevron_right Online Courses chevron_right Global Teaching Dialogue chevron_right News Contact Us Program Finder Home Explore The Programs Fulbright Teaching Excellence and Achievement Program Fulbright Teaching Excellence and Achievement Program Apply Now Apply Now Who it’s for Secondary-level educators from participating countries and territories Participating countries and territories Albania, Algeria, Argentina, Armenia, Azerbaijan, Bolivia, Bosnia & Herzegovina, Bulgaria, Cambodia, Cameroon, Chile, Colombia, Costa Rica, Croatia, Czechia, Ecuador, Egypt, El Salvador, Estonia, Georgia, Ghana, Guatemala, Guinea-Bissau, Honduras, Hungary, India, Iraq, Jordan, Kazakhstan, Kenya, Kyrgyzstan, Latvia, Lithuania, Malaysia, Moldova, Mongolia, Mozambique, Namibia, Nepal, Nicaragua, North Macedonia, Pakistan, Palestinian Territories, Panama, Papua New Guinea, Peru, Romania, Serbia, Slovakia, Solomon Islands, Sri Lanka, Tajikistan, Thailand, Timor-Leste, Tunisia, Türkiye, Turkmenistan, Ukraine, Uruguay, Uzbekistan, Vanuatu, Vietnam Duration 6 weeks Please contact your local U.S. Embassy or Fulbright Commission for specific application and notification information, as they vary by country or territory. The Fulbright Teaching Excellence and Achievement Program brings international secondary-level teachers to the United States for a six-week professional development program at a U.S. host university. Participants take part in academic seminars, observe and co-teach in U.S. classrooms, and collaborate with U.S. educators and other international teacher…",
+   "comment_postuler": {
+    "mode": "email",
+    "valeur": "FulbrightTeach@irex.org"
+   },
+   "publie_le": "2026-11-25",
+   "expire_le": "2026-12-09",
+   "verifie": true,
+   "source_url": "https://www.fulbrightteacherexchanges.org/programs/tea",
+   "source_domaine": "fulbrightteacherexchanges.org",
+   "methode_verif": "auto",
+   "verifie_le": "2026-12-06",
+   "ajoute_par": "veille-auto",
+   "profil_international": false,
+   "lien_relais": "https://www.cameroondesks.com/2024/02/fulbright-teaching-excellence-and.html"
+  },
+  {
    "id": "concoursn_rss-30278d4b21",
    "domaine_swimpe": "local",
    "type": "formation",
@@ -535,7 +535,7 @@
    "pays": "Sénégal",
    "ville": "",
    "domaine": "",
-   "description": "Seeker - Login @font-face { font-family: \"fontSpy\"; font-style: normal; font-weight: normal; src: url('/dos-era/font/fontSpy.eot'); src: url('/dos-era/font/fontSpy.eot?#iefix') format('embedded-opentype'), url('/dos-era/font/fontSpy.woff') format('woff'), url('/dos-era/font/fontSpy.ttf') format('truetype'), url('/dos-era/font/fontSpy.svg') format('svg'); } @font-face { font-family: 'Nunito Variable'; font-style: normal; font-display: swap; font-weight: 200 1000; src: url('/dos-era/font/nunito-latin-wght-normal.woff2') format('woff2-variations'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; } @font-face { font-family: \"Nunito\"; font-style: normal; font-weight: 400; src: url('/dos-era/font/nunito-latin-400-normal.woff2') format('woff2'); } $(document).ready(function(){ $('body').addClass('webfont-disabled'); fontSpy('fontSpy', { failure: function() { $('head').append(' '); $('head').append(' '); }, success: function() { $('body').removeClass('webfont-disabled'); } }); }) var isNewOBMode = false; function addErrorMessage(errorMsg) { $(\"#loginError\").empty(); $(\"#loginError\").attr('aria-live', \"assertive \"); var html = ' Your login attempt was not successful. Reason: ' if (errorMsg == 'invalid') { html += 'The Email address and/or password was invalid. Please try again. '; } else if (errorMsg == 'locked') { html += 'Your login attempt was not successful. The e-mail address and/or password is invalid. Please try again or contact your Agency representative. '; } else if (errorMsg == 'totp') { html += 'The Verification Code is invalid. Please try again. '; } $('#loginError').append(html); } // 0 && back.charAt(0)=='&'){ back = back.substring(1, back.length); } }else{ front = url.substring(0, firstQuestionIndex+1); back = url.substring(firstQuestionIndex+1, url.length); } if(back.length==0){ return front+'_ref=cwjzqwr3pt0'; }else if(back.charAt(0)=='#'){ return front+'_ref=cwjzqwr3pt0'+back; }else if(url.indexOf('&',firstQuestionIndex)!=-1){ return front+'_ref=cwjzqwr3pt0&'+back; }else{ return front+'_ref=cwjzqwr3pt0&'+back; } } } /* * Overriding the default window.open functionality to add the _ref token */ var originalWindowOpen = window.open; window.open = function(url, windowName, windowFeatures){ return originalWindowOpen(addRefToUrl(url), windowName, windowFeatures); } } /* * Only internal domain urls will receive the CSRF token */ func…",
+   "description": "Seeker - Login Skip to main content U.S. Department Of State DIPLOMACY IN ACTION U.S. Department Of State DIPLOMACY IN ACTION We have sent you an email with instructions on how to reset your 2-Step Verification. Please check your email. Login Enter Email Enter Your Password Forgot Password? Authenticate Please enter the code from your authenticator. Having Trouble? We can reset your 2-Step verification using the email address we have on file. Send Email Don't have an account yet? Create Account Not ready to sign in or create account? Search Jobs TERMS AND CONDITIONS By creating an account (login and password), I understand and expressly consent to the following: The information that I provide while filling out this online employment application form and completing the application process, including possibly sensitive data, will be transferred online, stored, and processed on a server in the United States of America. This information may or may not be provided the same level of data protection as provided in my home country. The information that I provide will be retained and destroyed in accordance with U.S. Department of State record retention policies and procedures. The information that I provide will be reviewed and used for official purposes by the government of the United States of America. All data transfers via the internet are not 100% secure and there might be some security vulnerabilities. I may decide not to consent to these terms, but, if I do not consent to all of these terms, then I agree not to proceed with creating an account or moving forward with filling out the application, and I understand that I will not be considered for hiring. OMB APPROVAL NO. 1405-0189 EXPIRES: 09/30/2029 ESTIMATED BURDEN: 15 minutes PRIVACY AND PAPERWORK REDUCTION ACT STATEMENTS (For U.S. Citizens and Legal Permanent Residents of the U.S.) AUTHORITIES - The information is sought pursuant to The Foreign Service Act of 1980, as amended, and 22 U.S.C. 2669(c). Your social security number (SSN) maybe used to confirm the identity and employment eligibility of the individual, pursuant to Executive Order 9397, as amended. PURPOSE - The information solicited on this form will be used to establish your eligibility and qualifications for job vacancies at U.S. Missions. ROUTINE USES - The information may be shared with other federal agencies to the extent relevant and necessary for that agency to make employment decisions and to a Congressional Office in response to your wr…",
    "comment_postuler": {
     "mode": "lien",
     "valeur": "https://erajobs.state.gov/dos-era/vacancy/viewVacancyDetail.hms?_ref=y1raos93pt0&amp;returnToSearch=true&amp;jnum=79171&amp;orgId=17"
@@ -586,7 +586,7 @@
    "pays": "Cameroun",
    "ville": "",
    "domaine": "",
-   "description": "MTN EXTERNAL CAREER SITE const HASHBANG_REGEX = /\\/?#\\/(job|requisitions|jobs)\\//; if (window.location.href.match(HASHBANG_REGEX)) { window.location.replace(window.location.href.replace(HASHBANG_REGEX, '/$1/')); } /* 1. General Elements */ img.app-header__logo-image { width: 100px; } button { color: #000000 !important; } hr.candidate-self-service__separator { display: none; } .cs-sign-in__container .buttons-bar__spacer { display: none !important; } li.categories-list__group { background: #ffffff; color: black; border-radius: 4px; transition:all .3s ease-in-out; } li.categories-list__group:hover{ background-color: #000000; } li.categories-list__group:hover a{ text-decoration: none; color:#ffffff !important; cursor:pointer; } .button.apply-flow-pagination__button--prev::before,.button.apply-flow-profile-item-tile__new-tile::before{ background: transparent !important; border: 1px solid #000000 !important; } .button.apply-flow-pagination__button--prev::before{ border: 1px solid #FFCB04 !important } .button::before { border-radius: 90px; background:#FFCB04 !important; z-index:-1; border:none !important; transition: all .3s ease-in-out; } .offer-content-wrapper .button::before { border-radius: 90px; background: #FFCB04 !important; z-index: 0 !important; border: none !important; transition: all .3s ease-in-out; } .offer-content-wrapper .button span.button__label { position: relative; } button.apply-flow-dialog__button--primary::before{ border-radius: 90px; z-index:-1; transition: all .3s ease-in-out; } button.apply-flow-dialog__button--primary:hover::before{ border:1px solid #000000; text-decoration: none; box-shadow: 0px 2px 2px rgb(0 0 0 / 29%); } button.button.apply-flow-profile-item-tile__new-tile { display: flex; width: auto; margin-right: auto !important; } .button:hover::before{ text-decoration: none; box-shadow: 0px 2px 2px rgb(0 0 0 / 29%); } button.app-dialog__close span.app-dialog__close-label { display: none; } button.button.buttons-bar__button.theme-color-1::before { position: absolute; z-index: 0; } .apply-flow__content button.button.buttons-bar__button.theme-color-1 span.button__arrow.button__arrow--right { display: none; } .apply-flow__content button.button.buttons-bar__button.theme-color-1 span.button__label { position: relative; } .apply-flow-pagination__buttons button.apply-flow-pagination__button.apply-flow-pagination__button--prev { background-repeat: no-repeat; background-position: 12px 24px; } .apply-flow-block.apply-flow-block--personal-id…",
+   "description": "Responsable - Centre de vente régional Yaoundé Two.Ventes et distribution Description de l'emploi Le/La responsable du centre de vente régional de Yaoundé 2 mettra en œuvre le plan stratégique de MTNC au sein du département de Garoua, dans la région Nord, en veillant à l'atteinte des objectifs de vente pour l'ensemble de la gamme de produits MTN. Vous encadrerez une équipe pluridisciplinaire, gérerez les canaux de distribution directs et indirects et offrirez une expérience client fluide et personnalisée sur tous les points de contact afin de soutenir les ambitions de croissance de MTN. Responsabilités Mettre en œuvre la stratégie MTNC dans la région assignée et atteindre les objectifs de vente de produits. Guider et motiver l'équipe commerciale pour atteindre et dépasser les objectifs mensuels et trimestriels. Garantir une disponibilité constante des produits MTN sur tous les canaux directs et indirects. Développer et entretenir des relations avec les principaux distributeurs, détaillants et partenaires. Surveillez les performances du canal et mettez en œuvre des actions correctives pour améliorer les résultats. Collaborer avec les services marketing et opérations pour harmoniser les promotions et la planification des stocks. Analyser les tendances du marché et l'activité des concurrents pour éclairer les décisions stratégiques. Rendre compte des performances commerciales, des prévisions et des analyses à la direction. Offrir une expérience client unique et centrée sur le cl",
    "comment_postuler": {
     "mode": "lien",
     "valeur": "https://ehle.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs/preview/7571"
@@ -603,6 +603,31 @@
    "lien_relais": "https://www.cameroondesks.com/2026/10/recrutement-mtn-cameroon-octobre-2026.html"
   },
   {
+   "id": "cameroondesks_rss-d5dd21dafe",
+   "domaine_swimpe": "local",
+   "type": "concours",
+   "titre": "Jeunes artistes du Cameroun : Faites parler votre créativité et votre talent ! | EEAS",
+   "organisation": "Délégation de l'Union européenne au Cameroun",
+   "pays": "Cameroun",
+   "ville": "",
+   "domaine": "",
+   "description": "Jeunes artistes du Cameroun : Faites parler votre créativité et votre talent ! | EEAS Skip to main content Délégation de l'Union européenne en République du Cameroun et pour la Guinée Equatoriale À propos de nous Notre mission A propos de l'Ambassadeur Voir aussi Le coin de l’Ambassadeur Le siège du SEAE Relations avec l'UE Informations pratiques Informations pratiques Voir aussi Voyager et Étudier Soutien consulaire Projets Global Gateway Projets Voir aussi Voir tous les projets Opportunités Opportunités Voir aussi Postes vacants Subventions Appel d’offres Vente aux enchères Rédaction et ressources Rédaction et ressources Voir aussi Matériels de presse Articles et blogs Publications Campagnes Médiathèque EEAS ARCHIVES Language Website Language English Français Page Translation English Български Español Čeština Dansk Deutsch Eesti Ελληνικά Gaeilge Hrvatski Italiano Latviešu Lietuvių Magyar Malti Nederlands Polski Português Română Slovenčina Slovenščina Suomi Svenska Русский Українська RECHERCHE Search From To Breadcrumb EEAS Cameroun Jeunes artistes du Cameroun : Faites parler votre créativité et votre talent ! IMPRIMER Jeunes artistes du Cameroun : Faites parler votre créativité et votre talent ! 23.11.2026 Équipe de presse et information de la Délégation de l'UE au Cameroun La Délégation de l’Union européenne au Cameroun lance l'édition 2026 du concours artistique « Dessine-moi la Carte de Vœux 2027 de l’UE ». Ce concours invite les esprits créatifs à décliner, dans un tableau artistique, leur perception du partenariat UE-Cameroun. C’est une opportunité offerte aux jeunes talents, aux étudiants ou aux artistes professionnels de montrer et faire connaitre leur créativité. Les candidatures/œuvres sont attendues jusqu’au 7 décembre 2026 à 23h59 min. © DUE_CMR Les participants devront créer des œuvres originales conçues uniquement pour cette circonstance. Les dessins sélectionnés doivent inspirer des messages d’espoir, de paix et de progrès mutuel des peuples d’Europe et du Cameroun. L’œuvre à soumettre dans le cadre de cette initiative, doit être originale, en couleur et en format A4 (sous forme paysage). Tous les moyens de réalisation technique de dessins (dessin sur tablette graphique, usage de crayons, de peintures, de feutres, du collage et autres) sont autorisés. L’œuvre soumise doit être compatible avec la production d’une Carte de vœux. En effet, le meilleur dessin retenu servira d’image illustrative de la carte de vœux 2027 de l’Union européenne. Vo…",
+   "comment_postuler": {
+    "mode": "lien",
+    "valeur": "https://www.eeas.europa.eu/delegations/cameroun/jeunes-artistes-du-cameroun-faites-parler-votre-creativite-et-votre-talent_fr"
+   },
+   "publie_le": "2026-11-24",
+   "expire_le": "2026-12-07",
+   "verifie": true,
+   "source_url": "https://www.eeas.europa.eu/delegations/cameroun/jeunes-artistes-du-cameroun-faites-parler-votre-creativite-et-votre-talent_fr",
+   "source_domaine": "eeas.europa.eu",
+   "methode_verif": "auto",
+   "verifie_le": "2026-12-06",
+   "ajoute_par": "veille-auto",
+   "profil_international": false,
+   "lien_relais": "https://www.cameroondesks.com/2026/11/concours-dessine-moi-la-carte-de-vux-ue-cameroun-ordinateur-gagner-con.html"
+  },
+  {
    "id": "cameroondesks_rss-445af5eaeb",
    "domaine_swimpe": "local",
    "type": "emploi",
@@ -611,7 +636,7 @@
    "pays": "Cameroun",
    "ville": "",
    "domaine": "",
-   "description": "Entrée express : Sélection axée sur les catégories (ensembles) - Canada.ca !function(a){var e=\"https://s.go-mpulse.net/boomerang/\",t=\"addEventListener\";if(\"False\"==\"True\")a.BOOMR_config=a.BOOMR_config||{},a.BOOMR_config.PageParams=a.BOOMR_config.PageParams||{},a.BOOMR_config.PageParams.pci=!0,e=\"https://s2.go-mpulse.net/boomerang/\";if(window.BOOMR_API_key=\"KBFUZ-C9D7G-RB8SX-GRGEN-HGMC9\",function(){function n(e){a.BOOMR_onload=e&&e.timeStamp||(new Date).getTime()}if(!a.BOOMR||!a.BOOMR.version&&!a.BOOMR.snippetExecuted){a.BOOMR=a.BOOMR||{},a.BOOMR.snippetExecuted=!0;var i,_,o,r=document.createElement(\"iframe\");if(a[t])a[t](\"load\",n,!1);else if(a.attachEvent)a.attachEvent(\"onload\",n);r.src=\"javascript:void(0)\",r.title=\"\",r.role=\"presentation\",(r.frameElement||r).style.cssText=\"width:0;height:0;border:0;display:none;\",o=document.getElementsByTagName(\"script\")[0],o.parentNode.insertBefore(r,o);try{_=r.contentWindow.document}catch(O){i=document.domain,r.src=\"javascript:var d=document.open();d.domain='\"+i+\"';void(0);\",_=r.contentWindow.document}_.open()._l=function(){var a=this.createElement(\"script\");if(i)this.domain=i;a.id=\"boomr-if-as\",a.src=e+\"KBFUZ-C9D7G-RB8SX-GRGEN-HGMC9\",BOOMR_lstart=(new Date).getTime(),this.body.appendChild(a)},_.write(\" '),_.close()}}(),\"\".length>0)if(a&&\"performance\"in a&&a.performance&&\"function\"==typeof a.performance.setResourceTimingBufferSize)a.performance.setResourceTimingBufferSize();!function(){if(BOOMR=a.BOOMR||{},BOOMR.plugins=BOOMR.plugins||{},!BOOMR.plugins.AK){var e=\"\"==\"true\"?1:0,t=\"\",n=\"q2fc7rlin2hsu2yvlbia-f-6d7726706-clientnsv4-s.akamaihd.net\",i=\"false\"==\"true\"?2:1,_={\"ak.v\":\"41\",\"ak.cp\":\"653406\",\"ak.ai\":parseInt(\"231651\",10),\"ak.ol\":\"0\",\"ak.cr\":17,\"ak.ipv\":4,\"ak.proto\":\"http/1.1\",\"ak.rid\":\"1018ac06\",\"ak.r\":47408,\"ak.a2\":e,\"ak.m\":\"dscb\",\"ak.n\":\"essl\",\"ak.cport\":51240,\"ak.gh\":\"23.1.104.240\",\"ak.quicv\":\"\",\"ak.tlsv\":\"tls1.3\",\"ak.0rtt\":\"\",\"ak.0rtt.ed\":\"\",\"ak.csrc\":\"-\",\"ak.acc\":\"bbr\",\"ak.t\":\"1796560976\",\"ak.ak\":\"hOBiQwZUYzCg5VSAfCLimQ==nwV/brzMbHZM2s9Puj8jpBlUbEZsPj9wOPZY4wycxZ9JdlThP+sF1gH5yKq05i7LMn79wNd3RgXqrUqW0gi9wUgZrj1gw8Xrudtr0/xeJ/6UZbG6mvyxb+wdqE16L0+uoyKc6pprya9jUrw+VHOd414rYIU+/HtfJt2fG0FHs4qyZ6keu6kA9QHrHWVgGL8lOV3wrqN+iHSEORRyNjPYovVEUBpY4R615ChgPJ4OvRzG3b05eglkujRbGqlvzbK+VFsOu41zpgPjE5DgKvFAdbiReUShD7ex8T+Yxb39oefL6UXjAbnMqIXrjUpLMF0H5+WacgRtdK/GhR9oom7XKT9YMR2zVqn1yAfV0hWvpoU8OtizojqhG/TTp+wfNZ181f4Mmq/8D0zVP7orW+NM+S8frM2sQhEr6N1q9pgrLg4=\",\"ak.pv\":\"851\",\"ak.dpoabenc\":\"\",\"ak.tf\":i};if(\"\"!==t)_[\"ak.ruds\"]=t;v…",
+   "description": "Entrée express : Sélection axée sur les catégories (ensembles) - Canada.ca Passer au contenu principal Passer à « Au sujet du gouvernement » Sélection de la langue English en / Government of Canada Recherche Rechercher dans IRCC Recherche Menu Menu principal Emplois et milieu de travail Immigration et citoyenneté Voyage et tourisme Entreprises et industrie Prestations Santé Impôts Environnement et ressources naturelles Sécurité nationale et défense Culture, histoire et sport Services de police, justice et urgences Transport et infrastructure Canada et le monde Argent et finances Science et innovation Gérer les événements de la vie Se connecter Se connecter Se connecter à IRCC Vous êtes ici : Canada.ca Immigration et citoyenneté Vivre au Canada Immigrer dans le cadre d’Entrée express Entrée express : Rondes d’invitations Entrée express Quels sont les modifications Qui peut présenter une demande Vérifier votre note Préparer vos documents Créer un profil Rondes d'invitations Sélection axée sur les catégories (ensembles) Présenter une demande de résidence permanente Après avoir présenté une demande Si nous approuvons votre demande Sélection axée sur les catégories (ensembles) Sur cette page Qu’est-ce que la sélection axée sur les ensembles Catégories (ensembles) actuelles Choix des catégories (ensembles) et présentation de rapports sur celles-ci Qui est admissible à chaque ensemble Qu’est-ce que la sélection axée sur les ensembles Dans le cadre des rondes d’invitations axées sur les catégories (ensembles), nous invitons des candidats du bassin d’Entrée express qui sont admissibles à un ensemble précis créé par le ministre afin d’atteindre un objectif économique . Les candidats sont invités à présenter une demande de résidence permanente en fonction de critères tels que : la capacité de communiquer dans une langue officielle; l’expérience de travail dans un emploi (profession) particulier; les études. Les ensembles choisies seront annoncés à l’avance. Guide étape par étape de la sélection axée sur les catégories (ensembles) Ce guide étape par étape montre comment la sélection axée sur les catégories (ensembles) diffère du processus actuel d’Entrée Express et les étapes qui demeurent inchangées. Guide étape par étape de la sélection axée sur les catégories (ensembles) dans le cadre d’Entrée Express (PDF, 2,1 Mo) Version texte : Guide étape par étape de la sélection axée sur les catégories (ensembles) dans le cadre d’Entrée express Vous manifestez votre intérêt C…",
    "comment_postuler": {
     "mode": "lien",
     "valeur": "https://www.canada.ca/fr/immigration-refugies-citoyennete/services/immigrer-canada/entree-express/soumettre-profil/selections-candidats/selection-axee-ensembles.html"
@@ -636,10 +661,10 @@
    "pays": "Cameroun",
    "ville": "",
    "domaine": "",
-   "description": "var litespeed_docref=sessionStorage.getItem(\"litespeed_docref\");litespeed_docref&&(Object.defineProperty(document,\"referrer\",{get:function(){return litespeed_docref}}),sessionStorage.removeItem(\"litespeed_docref\")); Sud Forum 2026, le futur dépôt pétrolier de Kribi en vitrine - Société Camerounaise des Dépôts Pétroliers (SCDP) {\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"Article\",\"@id\":\"https:\\/\\/scdp.cm\\/sud-forum-2026-le-futur-depot-petrolier-de-kribi-en-vitrine\\/#article\",\"isPartOf\":{\"@id\":\"https:\\/\\/scdp.cm\\/sud-forum-2026-le-futur-depot-petrolier-de-kribi-en-vitrine\\/\"},\"author\":{\"name\":\"Patrick Backinday\",\"@id\":\"https:\\/\\/scdp.cm\\/#\\/schema\\/person\\/bcd68346373c8e9e995b0329cf45ff8a\"},\"headline\":\"Sud Forum 2026, le futur dépôt pétrolier de Kribi en vitrine\",\"datePublished\":\"2026-11-13T06:10:17+00:00\",\"dateModified\":\"2026-11-24T09:37:49+00:00\",\"mainEntityOfPage\":{\"@id\":\"https:\\/\\/scdp.cm\\/sud-forum-2026-le-futur-depot-petrolier-de-kribi-en-vitrine\\/\"},\"wordCount\":478,\"publisher\":{\"@id\":\"https:\\/\\/scdp.cm\\/#organization\"},\"image\":{\"@id\":\"https:\\/\\/scdp.cm\\/sud-forum-2026-le-futur-depot-petrolier-de-kribi-en-vitrine\\/#primaryimage\"},\"thumbnailUrl\":\"https:\\/\\/scdp.cm\\/wp-content\\/uploads\\/2026\\/11\\/35b961ea-2876-4a53-837f-5c0e1371686f.jpeg\",\"articleSection\":[\"actualités\",\"Notre actualité\",\"Vie de l'entreprise\"],\"inLanguage\":\"fr-FR\"},{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/scdp.cm\\/sud-forum-2026-le-futur-depot-petrolier-de-kribi-en-vitrine\\/\",\"url\":\"https:\\/\\/scdp.cm\\/sud-forum-2026-le-futur-depot-petrolier-de-kribi-en-vitrine\\/\",\"name\":\"Sud Forum 2026, le futur dépôt pétrolier de Kribi en vitrine - Société Camerounaise des Dépôts Pétroliers (SCDP)\",\"isPartOf\":{\"@id\":\"https:\\/\\/scdp.cm\\/#website\"},\"primaryImageOfPage\":{\"@id\":\"https:\\/\\/scdp.cm\\/sud-forum-2026-le-futur-depot-petrolier-de-kribi-en-vitrine\\/#primaryimage\"},\"image\":{\"@id\":\"https:\\/\\/scdp.cm\\/sud-forum-2026-le-futur-depot-petrolier-de-kribi-en-vitrine\\/#primaryimage\"},\"thumbnailUrl\":\"https:\\/\\/scdp.cm\\/wp-content\\/uploads\\/2026\\/11\\/35b961ea-2876-4a53-837f-5c0e1371686f.jpeg\",\"datePublished\":\"2026-11-13T06:10:17+00:00\",\"dateModified\":\"2026-11-24T09:37:49+00:00\",\"description\":\"Au Sud Forum 2026 à Kribi, la SCDP a présenté sur son stand le projet du Terminal à Hydrocarbures de Kribi (THK), futur dépôt pétrolier de la région.\",\"inLanguage\":\"fr-FR\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/scdp.cm\\/sud-forum-2026-le-futur-depot-petrolier-de-kribi-en-vitrine\\/\"]}]},{\"@type\"…",
+   "description": "Sud Forum 2026, le futur dépôt pétrolier de Kribi en vitrine - Société Camerounaise des Dépôts Pétroliers (SCDP) +237 233 40 27 79 | +237 233 40 22 07 Facebook Linkedin Accueil À propos Présentation de l’entreprise Nos dépôts Actionnariats Activités Stockage et distribution Mise à consommation École à Feu Formation Qualifiante Œuvres sociales Projets et perspectives Actualités Notre actualité Parole à …. Documentation SCDP PANORAMA RAPPORTS ANNUELS ÉTATS FINANCIERS Appel Manifestation Intérêt Galerie Contact Search for: Search for: Accueil À propos Présentation de l’entreprise Nos dépôts Actionnariats Activités Stockage et distribution Mise à consommation École à Feu Formation Qualifiante Œuvres sociales Projets et perspectives Actualités Notre actualité Parole à …. Documentation SCDP PANORAMA RAPPORTS ANNUELS ÉTATS FINANCIERS Appel Manifestation Intérêt Galerie Contact Sud Forum 2026, le futur dépôt pétrolier de Kribi en vitrine actualités Notre actualité Vie de l'entreprise 13 novembre 2026 La deuxième édition du Sud forum s’achève à Kribi ce vendredi 13 novembre 2026. Le rendez-vous qui a vocation à mettre en lumière les potentialités de la région du Sud et d’en faire une région attractive, regroupe en plus de l’élite de la région, les opérateurs économiques originaires de cette région, ainsi que les entreprises et industries qui s’y trouvent. La société Camerounaise des Dépôts Pétroliers (SCDP), prend part à cet important rendez-vous, elle est représentée par une délégation que conduit Véronique Moampea Mbio, le Directeur Général. En accueillant hier sur le stand de la SCDP le ministre de la décentralisation et du développement local Georges Elanga Obam, représentant du Premier ministre Chef du gouvernement, en marge de la cérémonie officielle d’ouverture, Véronique Moampea Mbio a présenté les contours du projet de construction du Terminal à hydrocarbures de Kribi(THK). Elle a fait savoir au représentant du Premier ministre que la pose de la première pierre de ce projet stratégique, cher au Président de la République, était imminente. Le Directeur Général a surtout mis en relief le volet social du projet qui va générer près de 500 emplois directs. Un projet qui comporte un volet Rse ( Responsabilité sociale de l’entreprise), avec la prise en compte des populations riveraines. À cet effet, les consultations conduites par un cabinet dans le cadre de l’étude d’impact environnemental et social (eies) ont été menées au mois de juin 2026 à Kribi et ses envir…",
    "comment_postuler": {
-    "mode": "lien",
-    "valeur": "https://scdp.cm/sud-forum-2026-le-futur-depot-petrolier-de-kribi-en-vitrine/"
+    "mode": "email",
+    "valeur": "courrier@scdp.cm"
    },
    "publie_le": "2026-11-23",
    "expire_le": "2026-12-07",
@@ -661,7 +686,7 @@
    "pays": "Cameroun",
    "ville": "",
    "domaine": "",
-   "description": "Seeker - Login @font-face { font-family: \"fontSpy\"; font-style: normal; font-weight: normal; src: url('/dos-era/font/fontSpy.eot'); src: url('/dos-era/font/fontSpy.eot?#iefix') format('embedded-opentype'), url('/dos-era/font/fontSpy.woff') format('woff'), url('/dos-era/font/fontSpy.ttf') format('truetype'), url('/dos-era/font/fontSpy.svg') format('svg'); } @font-face { font-family: 'Nunito Variable'; font-style: normal; font-display: swap; font-weight: 200 1000; src: url('/dos-era/font/nunito-latin-wght-normal.woff2') format('woff2-variations'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; } @font-face { font-family: \"Nunito\"; font-style: normal; font-weight: 400; src: url('/dos-era/font/nunito-latin-400-normal.woff2') format('woff2'); } $(document).ready(function(){ $('body').addClass('webfont-disabled'); fontSpy('fontSpy', { failure: function() { $('head').append(' '); $('head').append(' '); }, success: function() { $('body').removeClass('webfont-disabled'); } }); }) var isNewOBMode = false; function addErrorMessage(errorMsg) { $(\"#loginError\").empty(); $(\"#loginError\").attr('aria-live', \"assertive \"); var html = ' Your login attempt was not successful. Reason: ' if (errorMsg == 'invalid') { html += 'The Email address and/or password was invalid. Please try again. '; } else if (errorMsg == 'locked') { html += 'Your login attempt was not successful. The e-mail address and/or password is invalid. Please try again or contact your Agency representative. '; } else if (errorMsg == 'totp') { html += 'The Verification Code is invalid. Please try again. '; } $('#loginError').append(html); } // 0 && back.charAt(0)=='&'){ back = back.substring(1, back.length); } }else{ front = url.substring(0, firstQuestionIndex+1); back = url.substring(firstQuestionIndex+1, url.length); } if(back.length==0){ return front+'_ref=ymzrmkf3pt0'; }else if(back.charAt(0)=='#'){ return front+'_ref=ymzrmkf3pt0'+back; }else if(url.indexOf('&',firstQuestionIndex)!=-1){ return front+'_ref=ymzrmkf3pt0&'+back; }else{ return front+'_ref=ymzrmkf3pt0&'+back; } } } /* * Overriding the default window.open functionality to add the _ref token */ var originalWindowOpen = window.open; window.open = function(url, windowName, windowFeatures){ return originalWindowOpen(addRefToUrl(url), windowName, windowFeatures); } } /* * Only internal domain urls will receive the CSRF token */ func…",
+   "description": "Seeker - Login Skip to main content U.S. Department Of State DIPLOMACY IN ACTION U.S. Department Of State DIPLOMACY IN ACTION We have sent you an email with instructions on how to reset your 2-Step Verification. Please check your email. Login Enter Email Enter Your Password Forgot Password? Authenticate Please enter the code from your authenticator. Having Trouble? We can reset your 2-Step verification using the email address we have on file. Send Email Don't have an account yet? Create Account Not ready to sign in or create account? Search Jobs TERMS AND CONDITIONS By creating an account (login and password), I understand and expressly consent to the following: The information that I provide while filling out this online employment application form and completing the application process, including possibly sensitive data, will be transferred online, stored, and processed on a server in the United States of America. This information may or may not be provided the same level of data protection as provided in my home country. The information that I provide will be retained and destroyed in accordance with U.S. Department of State record retention policies and procedures. The information that I provide will be reviewed and used for official purposes by the government of the United States of America. All data transfers via the internet are not 100% secure and there might be some security vulnerabilities. I may decide not to consent to these terms, but, if I do not consent to all of these terms, then I agree not to proceed with creating an account or moving forward with filling out the application, and I understand that I will not be considered for hiring. OMB APPROVAL NO. 1405-0189 EXPIRES: 09/30/2029 ESTIMATED BURDEN: 15 minutes PRIVACY AND PAPERWORK REDUCTION ACT STATEMENTS (For U.S. Citizens and Legal Permanent Residents of the U.S.) AUTHORITIES - The information is sought pursuant to The Foreign Service Act of 1980, as amended, and 22 U.S.C. 2669(c). Your social security number (SSN) maybe used to confirm the identity and employment eligibility of the individual, pursuant to Executive Order 9397, as amended. PURPOSE - The information solicited on this form will be used to establish your eligibility and qualifications for job vacancies at U.S. Missions. ROUTINE USES - The information may be shared with other federal agencies to the extent relevant and necessary for that agency to make employment decisions and to a Congressional Office in response to your wr…",
    "comment_postuler": {
     "mode": "lien",
     "valeur": "https://erajobs.state.gov/dos-era/vacancy/viewVacancyDetail.hms?_ref=dgznv0nnpt0&amp;returnToSearch=true&amp;jnum=79224&amp;orgId=73"
@@ -686,7 +711,7 @@
    "pays": "Sénégal",
    "ville": "",
    "domaine": "",
-   "description": "Contact Centre Team Leader - Senegal - BURN MANUFACTURING - Career Page Date.now = Date.now || function() { return +new Date; }; (window.NREUM||(NREUM={})).init={\"privacy\":{\"cookies_enabled\":true},\"ajax\":{\"deny_list\":[\"bam.nr-data.net\"]},\"feature_flags\":[\"rum_v2\"],\"distributed_tracing\":{\"enabled\":true}};(window.NREUM||(NREUM={})).loader_config={\"agentID\":\"29127180\",\"accountID\":\"135748\",\"trustKey\":\"28811\",\"xpid\":\"VQUCVlJbGwEJVVNVBgYC\",\"licenseKey\":\"7232591015\",\"applicationID\":\"29127175\",\"browserID\":\"29127180\"};;/*! For license information please see nr-loader-spa-1.324.1.min.js.LICENSE.txt */ (()=>{var e={8122(e,t,r){\"use strict\";r.d(t,{a:()=>i});var n=r(944);function i(e,t){try{if(!e||\"object\"!=typeof e)return(0,n.R)(3);if(!t||\"object\"!=typeof t)return(0,n.R)(4);const r=Object.create(Object.getPrototypeOf(t),Object.getOwnPropertyDescriptors(t)),s=0===Object.keys(r).length?e:r;for(let a in s)if(void 0!==e[a])try{if(null===e[a]){r[a]=null;continue}Array.isArray(e[a])&&Array.isArray(t[a])?r[a]=Array.from(new Set([...e[a],...t[a]])):e[a]instanceof Map||e[a]instanceof Set||e[a]instanceof Date||e[a]instanceof RegExp?r[a]=e[a]:\"object\"==typeof e[a]&&null!==t[a]&&\"object\"==typeof t[a]?r[a]=i(e[a],t[a]):r[a]=e[a]}catch(e){r[a]||(0,n.R)(1,e)}return r}catch(e){(0,n.R)(2,e)}}},2555(e,t,r){\"use strict\";r.d(t,{f:()=>a});var n=r(384),i=r(8122);const s={beacon:n.NT.beacon,errorBeacon:n.NT.errorBeacon,licenseKey:void 0,applicationID:void 0,sa:void 0,queueTime:void 0,applicationTime:void 0,ttGuid:void 0,user:void 0,account:void 0,product:void 0,extra:void 0,jsAttributes:{},userAttributes:void 0,atts:void 0,transactionName:void 0,tNamePlain:void 0};function a(e){try{return!!e.licenseKey&&!!e.errorBeacon&&!!e.applicationID}catch(e){return!1}}r.d(t,[\"D\",0,e=>(0,i.a)(e,s)])},7699(e,t,r){\"use strict\";var n=r(860);const i=1e6,s={[n.K7.logging]:!0,[n.K7.genericEvents]:!0,[n.K7.jserrors]:!0,[n.K7.ajax]:!0};r.d(t,[\"It\",0,i,\"KC\",0,s,\"qh\",0,\"SESSION_ERROR\",\"zd\",0,5e5])},9324(e,t,r){\"use strict\";r.d(t,[\"A\",0,\"@newrelic/rrweb\",\"x\",0,\"1.324.1\"])},981(e,t,r){\"use strict\";r.d(t,[\"R\",0,{AJAX:\"AjaxRequest\",PA:\"PageAction\",UA:\"UserAction\",BP:\"BrowserPerformance\",WS:\"WebSocket\",SPV:\"SecurityPolicyViolation\",JSE:\"JavaScriptError\",LOG:\"Log\",PVE:\"PageView\",PVT:\"PageViewTiming\",SR:\"SessionReplay\",ST:\"SessionTrace\",BI:\"BrowserInteraction\"}])},9752(e,t,r){\"use strict\";const n=\"newrelic-iframe-\",i=n+\"timing-update\",s=n+\"api\",a=n+\"api-response\",o=n+\"vitals-update\",c=n+\"ajax\";r.d(t,[\"$8\",0,o,\"Gi\",0,a,\"…",
+   "description": "Contact Centre Team Leader - Senegal - BURN MANUFACTURING - Career Page Skip To Job Description View All Jobs View Our Website Thanks for visiting our Career Page. Please review our open positions and apply to the positions that match your qualifications. Contact Centre Team Leader - Senegal Darkar, Senegal Full Time Mid Level Share About the role: BURN is looking for an exceptional, efficient Customer Team Leader to fill the role. The successful candidate must have experience in customer-facing tasks such as customer care, direct sales and or client relation management. Kindly submit your CV in English Duties & Responsibilities: Team Leadership: Work closely with the team, providing motivation and coaching to enhance individual and collective performance. Host daily pre/post-shift meetings. Attend all calibration sessions. Maintain training and development plans for all team members in collaboration with QA & training team.. Lead and inspire a team of agents to deliver excellent individual/team performance and customer satisfaction. Performance Management & Tracking: Update daily, weekly, and monthly Agent/team Performance Tracker and VOC tracker. Maintain the CTA Tracker. Document coaching sessions, Weekly Performance Review (WPR) sessions, pre-shift logs, and attendance logs. Use company methodology, team input, and initiative to achieve attendance and retention targets (below 5% absence rate per month). Fair and consistent application of performance management and disciplinary measures as necessary. Support the team in achieving daily, weekly, and monthly sales and debt collection targets. Operational Management: Manage day-to-day line activities, prioritize tasks, and make risk/impact assessments to achieve SLAs. Ensure adherence to the Workforce Plan. Keep up-to-date with business development and new product lines. Support the Operations Manager/Call Centre Manager in highlighting operational risks and areas for improvement. Work with the management team to identify and deliver positive change and business efficiencies. Deliver the allocated part of the operation within agreed budgets, service levels, and business targets. Escalate any appropriate problems to management. Process Proficiency: Demonstrate proficiency in debt collection and/or Pay-go processes. Other Duties and Responsibilities: Perform other responsibilities and miscellaneous duties as requested or assigned by management. BURN Ambassador Always maintain integrity and be a positive amba…",
    "comment_postuler": {
     "mode": "lien",
     "valeur": "https://burnmanufacturing.applytojob.com/apply/4uebtrcqCG/Contact-Centre-Team-Leader-Senegal"
@@ -711,7 +736,7 @@
    "pays": "Cameroun",
    "ville": "",
    "domaine": "",
-   "description": "OCM Jobs English Français La Promesse Orange Etre un employeur digital et humain En savoir plus En savoir plus sur la promesse d'Orange Allez à la section du contenu principal. | Mes options de compte | Connexion Vous serez automatiquement déconnecté après {0} minutes d'inactivité sur ce service. Votre session se terminera dans {1} minutes. Cliquez sur OK pour réinitialiser le minuteur à {0} minutes. Votre session est terminée. Vous serez automatiquement déconnecté après {0} minutes d'inactivité sur ce service. Recherche d'emplois Mes activités Recherche de base | Recherche avancée | Tous les emplois Mes candidatures | Mon panier | Mes recherches sauvegardées | Début de la section du contenu principal. var _ftl = { _acts:[['reqListAllJobsPage','joblist'],['requisitionDescriptionPage','jobdetail'],['requisitionDescriptionViewPage','jobview'],['requisitionDescriptionPrintablePage','jobprint'],['unavailableRequisitionPrintablePage','jobprintunavailable'],['reqListBasicPage','jobsearch'],['reqListAdvancedPage','moresearch'],['unavaibleRequisitionPage','unavailablerequisition'],['myJobCartPage','mycart'],['reqListPersonalizedPage','myjobs'],['mySavedSearchesPage','mysearches'],['applicationStatusDetailPage','applicationstatusdetail'],['applicationStatusDetailPrintableFormatPage','applicationstatusdetailprint'],['myReferralsPage','myreferrals'],['mySubmissionsPage','mysubmissions'],['withdrawApplicationConfirmationPage','withdrawapplicationconfirm'],['confirmCandidatePage','confirmcandidate'],['correspondenceListPage','emaillist'],['correspondenceDetailPage','emaildetail'],['correspondencePrintableFormatPage','emailprint'],['requestErrorPage','error'],['notAvailablePage','notavailable'],['noJavaScriptPage','nojavascript'],['unsupportedPage','unsupported'],['selectorPage','selector'],['ftlpspage','ftlps']], _ints:['topNavInterface','requisitionUnavailableInterface','bottomBarInterface'], topNavInterface: { _ctls: [], _hles: ['userNameLabel','ID179','ID185','jobCartAction','technicalHelpInfoTop','ID477','ID508','ID547','ID585','ID623','ID660','ID698','ID736'], _pars: [], _prps: [['ID179','ID174','title',\"\"],['ID185','ID174','alt',\"\"],['ID477','jobSearchTabAction','title',\"\"],['ID508','myJobPageTabActionS','title',\"\"],['ID547','basicSearchTabAction','title',\"\"],['ID585','advancedSearchTabAction','title',\"\"],['ID623','allJobsTabAction','title',\"\"],['ID660','mySubmissionsTabAction','title',\"\"],['ID698','myJobCartTabAction','title',\"\"],['ID736','mySavedSearchTabAction…",
+   "description": "OCM Jobs English Français La Promesse Orange Etre un employeur digital et humain En savoir plus En savoir plus sur la promesse d'Orange Allez à la section du contenu principal. | Mes options de compte | Connexion Vous serez automatiquement déconnecté après {0} minutes d'inactivité sur ce service. Votre session se terminera dans {1} minutes. Cliquez sur OK pour réinitialiser le minuteur à {0} minutes. Votre session est terminée. Vous serez automatiquement déconnecté après {0} minutes d'inactivité sur ce service. Recherche d'emplois Mes activités Recherche de base | Recherche avancée | Tous les emplois Mes candidatures | Mon panier | Mes recherches sauvegardées | Début de la section du contenu principal.",
    "comment_postuler": {
     "mode": "lien",
     "valeur": "https://orangecameroun.taleo.net/careersection/ex/jobdetail.ftl"
@@ -736,7 +761,7 @@
    "pays": "Cameroun",
    "ville": "",
    "domaine": "",
-   "description": "Talentech - Page Overview $(document).ready(function () { if (window.self !== window.top){ $('.zoom').hide(); } }); navigator.sayswho = (function () { var ua = navigator.userAgent, tem, M = ua.match(/(opera|chrome|safari|firefox|msie|trident(?=\\/))\\/?\\s*(\\d+)/i) || []; if (/trident/i.test(M[1])) { tem = /\\brv[ :]+(\\d+)/g.exec(ua) || []; return 'IE ' + (tem[1] || ''); } if (M[1] === 'Chrome') { tem = ua.match(/\\b(OPR|Edg|Edge|UBrowser)\\/(\\d+)/); if (tem != null) return tem.slice(1).join(' ').replace('OPR', 'Opera'); } // check if it is a web view. //var is_uiwebview = /(iPhone|iPod|iPad).*AppleWebKit(?!.*Safari)/i.test(navigator.userAgent); //if (is_uiwebview) { // return \"webview 0\"; //} //detection of iphone/ipad/ipod if (M.length === 0) { if (iOS()) { return \"webview 0\"; } } M = M[2] ? [M[1], M[2]] : [navigator.appName, navigator.appVersion, '-?']; if ((tem = ua.match(/version\\/(\\d+)/i)) != null) M.splice(1, 1, tem[1]); return M.join(' '); })(); function iOS() { return [ 'iPad Simulator', 'iPhone Simulator', 'iPod Simulator', 'iPad', 'iPhone', 'iPod' ].includes(navigator.platform) // iPad on iOS 13 detection || (navigator.userAgent.includes(\"Mac\") && \"ontouchend\" in document) } $(document).ready(function () { //Check cookie and show/hide warning if ($(\"#ctl00_ctl00_HiddenField_browserCookie\").val() == 'true') { $('#Div_WarningPopup').hide(); } else { var str = navigator.sayswho; var browser = str.substring(0, str.indexOf(\" \")); browser = browser.toLowerCase(); var validbrowser = [\"firefox\", \"safari\", \"opera\", \"edge\", \"edg\", \"chrome\", \"webview\"]; if (validbrowser.indexOf(browser) >= 0) { $('#Div_WarningPopup').hide(); } else { //$('#span_debugInfo').text(\"Your browser details(browser : \" + browser + // \", userAgent : \" + navigator.userAgent + // \", platform : \" + navigator.platform + \", appName : \" + // navigator.appName + \", appVersion : \" + navigator.appVersion + \")\"); $('#Div_WarningPopup').show(); } } }); var hostName = window.location.hostname; var trackerId = \"GTM-TJ222W\"; // default // if (hostName == \"candidate.hr-manager.net\" || hostName == \"stage-candidate.hr-manager.net\") { // trackerId = \"GTM-TJ222W\"; // } try { document.write(unescape( \"%3Cscript%3E\\n\" + \"dataLayer = [{\\n\" + \"'customerId': '1036',\\n\" + \"'sessionId': 'acjlxgye1p3tpdae0ybabxyi'\\n\" + \"}];\\n\" + \"%3C/script%3E\\n\"+ \"%3C!-- Google Tag Manager --%3E\\n\" + '%3Cnoscript%3E%3Ciframe src=\"//www.googletagmanager.com/ns.html?id=' + trackerId + '&customerId=1036&sessionId=acjlxgye1p3tpdae0yb…",
+   "description": "Position Title Project Manager Reporting to Country Director Technical Supervisor HoP Duty Station Bamenda (NW), with frequent travel in NWSW of Cameroon Area of Operation Southwest and Northwest Region, Cameroon Employment Period 1 year Type of Contract (Expat/National) Expat or national Salary & Benefits TBC Expériences / Formation Introduction The Danish Refugee Council assists refugees […] L’article DRC recrute 01 Project Manager (Open to Nationals and Expatriates) est apparu en premier sur Concoursn.com .",
    "comment_postuler": {
     "mode": "lien",
     "valeur": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=1036&amp;ProjectId=177228&amp;DepartmentId=19109&amp;MediaId=5"
@@ -761,7 +786,7 @@
    "pays": "Côte d'Ivoire",
    "ville": "",
    "domaine": "",
-   "description": "(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-KRRQC38H'); window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',{\"ad_personalization\":\"denied\",\"ad_storage\":\"denied\",\"ad_user_data\":\"denied\",\"analytics_storage\":\"denied\",\"functionality_storage\":\"denied\",\"security_storage\":\"denied\",\"personalization_storage\":\"denied\",\"region\":[\"AT\",\"BE\",\"BG\",\"CH\",\"CY\",\"CZ\",\"DE\",\"DK\",\"EE\",\"ES\",\"FI\",\"FR\",\"GB\",\"GR\",\"HR\",\"HU\",\"IE\",\"IS\",\"IT\",\"LI\",\"LT\",\"LU\",\"LV\",\"MT\",\"NL\",\"NO\",\"PL\",\"PT\",\"RO\",\"SE\",\"SI\",\"SK\"],\"wait_for_update\":500});window._googlesitekitConsentCategoryMap={\"statistics\":[\"analytics_storage\"],\"marketing\":[\"ad_storage\",\"ad_user_data\",\"ad_personalization\"],\"functional\":[\"functionality_storage\",\"security_storage\"],\"preferences\":[\"personalization_storage\"]};window._googlesitekitConsents={\"ad_personalization\":\"denied\",\"ad_storage\":\"denied\",\"ad_user_data\":\"denied\",\"analytics_storage\":\"denied\",\"functionality_storage\":\"denied\",\"security_storage\":\"denied\",\"personalization_storage\":\"denied\",\"region\":[\"AT\",\"BE\",\"BG\",\"CH\",\"CY\",\"CZ\",\"DE\",\"DK\",\"EE\",\"ES\",\"FI\",\"FR\",\"GB\",\"GR\",\"HR\",\"HU\",\"IE\",\"IS\",\"IT\",\"LI\",\"LT\",\"LU\",\"LV\",\"MT\",\"NL\",\"NO\",\"PL\",\"PT\",\"RO\",\"SE\",\"SI\",\"SK\"],\"wait_for_update\":500}; Recrutement d'enquêteurs.trices terrain – Coopération sécuritaire et droits humains - Coordination SUD {\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/www.coordinationsud.org\\/appel-offre\\/recrutement-des-charge%c2%b7e-de-recherche-terrain-cooperation-securitaire-et-droits-humains\\/\",\"url\":\"https:\\/\\/www.coordinationsud.org\\/appel-offre\\/recrutement-des-charge%c2%b7e-de-recherche-terrain-cooperation-securitaire-et-droits-humains\\/\",\"name\":\"Recrutement d'enquêteurs.trices terrain – Coopération sécuritaire et droits humains - Coordination SUD\",\"isPartOf\":{\"@id\":\"https:\\/\\/www.coordinationsud.org\\/#website\"},\"primaryImageOfPage\":{\"@id\":\"https:\\/\\/www.coordinationsud.org\\/appel-offre\\/recrutement-des-charge%c2%b7e-de-recherche-terrain-cooperation-securitaire-et-droits-humains\\/#primaryimage\"},\"image\":{\"@id\":\"https:\\/\\/www.coordinationsud.org\\/appel-offre\\/recrutement-des-charge%c2%b7e-de-recherche-terrain-cooperation-securitaire-et-droits-humains\\/…",
+   "description": "Recrutement d'enquêteurs.trices terrain – Coopération sécuritaire et droits humains - Coordination SUD Notice The translation is produced by a computer. It may not be fully accurate. I understand Faire un don Espace presse Connexion Accès membre Accès annonceur / prestataire Accès Maia Coordination SUD Rassembler & agir pour la solidarité internationale × Vous souhaitez Contacter nos relations presse Chercher un emploi/mission Publier une offre d’emploi Trouver un prestataire Publier un appel d’offre Publier une actualité Rassembler Notre association Nos membres Nous contacter Donner Faire un don pour soutenir Coordination SUD Agir Nos combats Baromètre climat Nos soutiens aux ONGs Nos formations FRIO Fonds de Renforcement Institutionnel et Organisationnel FRIO d’urgence – Soutenir les ASI en situation de crise Décrypter Les publications Les actualités OngLAB études, analyses, capitalisations Travailler ensemble Offres de financement Emplois et missions / Job search Appels d’offres Prestataires de la solidarité internationale Séparateur Les newsletters de Coordination SUD Espace presse Mentions légales Politique de vie privée Connexion Menu Menu Appels d'offres Vous êtes ici : Accueil > Appels d'offres > Recrutement d’enquêteurs.trices terrain – Coopération sécuritaire et droits humains le 09/11/2026 par Tournons La Page (TLP) Partager Partager sur Facebook Partager sur X Partager sur LinkedIn Partager par Mail Pays # Afrique Recrutement d’enquêteurs.trices terrain – Coopération sécuritaire et droits humains Nous recrutons des enquêteurs·trices indépendants·es : « Documentation des violations des droits humains et des accords de coopération sécuritaire » ORGANISATION : Tournons La Page (TLP) DURÉE : 17 mois (décembre 2026 à avril 2028) INDEMNITÉ : 350 € par mois et par pays d’intervention LIEU : Sur le terrain, dans le ou les pays d’intervention RATTACHEMENT : Coalition nationale TLP du.des pays concerné.s, en lien avec le Secrétariat international PRÉSENTATION DE L’ORGANISATION Tournons La Page (TLP) est un mouvement citoyen international réunissant plus de 150 organisations de la société civile en Afrique et en Europe, qui agit depuis 2014 pour la promotion de l’alternance démocratique par des actions pacifiques et non partisanes. TLP est présent dans 11 pays africains – Bénin, Burundi, Tchad, Congo, Côte d’Ivoire, Gabon, Guinée, Malawi, Ouganda, Sénégal et Togo – ainsi qu’en Europe à travers une coalition régionale. Le mouvement intervient par la mobili…",
    "comment_postuler": {
     "mode": "lien",
     "valeur": "https://www.coordinationsud.org/appel-offre/recrutement-des-charge·e-de-recherche-terrain-cooperation-securitaire-et-droits-humains/"
@@ -786,7 +811,7 @@
    "pays": "Côte d'Ivoire",
    "ville": "",
    "domaine": "",
-   "description": "(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-KRRQC38H'); window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',{\"ad_personalization\":\"denied\",\"ad_storage\":\"denied\",\"ad_user_data\":\"denied\",\"analytics_storage\":\"denied\",\"functionality_storage\":\"denied\",\"security_storage\":\"denied\",\"personalization_storage\":\"denied\",\"region\":[\"AT\",\"BE\",\"BG\",\"CH\",\"CY\",\"CZ\",\"DE\",\"DK\",\"EE\",\"ES\",\"FI\",\"FR\",\"GB\",\"GR\",\"HR\",\"HU\",\"IE\",\"IS\",\"IT\",\"LI\",\"LT\",\"LU\",\"LV\",\"MT\",\"NL\",\"NO\",\"PL\",\"PT\",\"RO\",\"SE\",\"SI\",\"SK\"],\"wait_for_update\":500});window._googlesitekitConsentCategoryMap={\"statistics\":[\"analytics_storage\"],\"marketing\":[\"ad_storage\",\"ad_user_data\",\"ad_personalization\"],\"functional\":[\"functionality_storage\",\"security_storage\"],\"preferences\":[\"personalization_storage\"]};window._googlesitekitConsents={\"ad_personalization\":\"denied\",\"ad_storage\":\"denied\",\"ad_user_data\":\"denied\",\"analytics_storage\":\"denied\",\"functionality_storage\":\"denied\",\"security_storage\":\"denied\",\"personalization_storage\":\"denied\",\"region\":[\"AT\",\"BE\",\"BG\",\"CH\",\"CY\",\"CZ\",\"DE\",\"DK\",\"EE\",\"ES\",\"FI\",\"FR\",\"GB\",\"GR\",\"HR\",\"HU\",\"IE\",\"IS\",\"IT\",\"LI\",\"LT\",\"LU\",\"LV\",\"MT\",\"NL\",\"NO\",\"PL\",\"PT\",\"RO\",\"SE\",\"SI\",\"SK\"],\"wait_for_update\":500}; Recrutement d'enquêteurs.trices terrain – Coopération sécuritaire et droits humains - Coordination SUD {\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/www.coordinationsud.org\\/appel-offre\\/recrutement-des-charge%c2%b7e-de-recherche-terrain-cooperation-securitaire-et-droits-humains\\/\",\"url\":\"https:\\/\\/www.coordinationsud.org\\/appel-offre\\/recrutement-des-charge%c2%b7e-de-recherche-terrain-cooperation-securitaire-et-droits-humains\\/\",\"name\":\"Recrutement d'enquêteurs.trices terrain – Coopération sécuritaire et droits humains - Coordination SUD\",\"isPartOf\":{\"@id\":\"https:\\/\\/www.coordinationsud.org\\/#website\"},\"primaryImageOfPage\":{\"@id\":\"https:\\/\\/www.coordinationsud.org\\/appel-offre\\/recrutement-des-charge%c2%b7e-de-recherche-terrain-cooperation-securitaire-et-droits-humains\\/#primaryimage\"},\"image\":{\"@id\":\"https:\\/\\/www.coordinationsud.org\\/appel-offre\\/recrutement-des-charge%c2%b7e-de-recherche-terrain-cooperation-securitaire-et-droits-humains\\/…",
+   "description": "Recrutement d'enquêteurs.trices terrain – Coopération sécuritaire et droits humains - Coordination SUD Notice The translation is produced by a computer. It may not be fully accurate. I understand Faire un don Espace presse Connexion Accès membre Accès annonceur / prestataire Accès Maia Coordination SUD Rassembler & agir pour la solidarité internationale × Vous souhaitez Contacter nos relations presse Chercher un emploi/mission Publier une offre d’emploi Trouver un prestataire Publier un appel d’offre Publier une actualité Rassembler Notre association Nos membres Nous contacter Donner Faire un don pour soutenir Coordination SUD Agir Nos combats Baromètre climat Nos soutiens aux ONGs Nos formations FRIO Fonds de Renforcement Institutionnel et Organisationnel FRIO d’urgence – Soutenir les ASI en situation de crise Décrypter Les publications Les actualités OngLAB études, analyses, capitalisations Travailler ensemble Offres de financement Emplois et missions / Job search Appels d’offres Prestataires de la solidarité internationale Séparateur Les newsletters de Coordination SUD Espace presse Mentions légales Politique de vie privée Connexion Menu Menu Appels d'offres Vous êtes ici : Accueil > Appels d'offres > Recrutement d’enquêteurs.trices terrain – Coopération sécuritaire et droits humains le 09/11/2026 par Tournons La Page (TLP) Partager Partager sur Facebook Partager sur X Partager sur LinkedIn Partager par Mail Pays # Afrique Recrutement d’enquêteurs.trices terrain – Coopération sécuritaire et droits humains Nous recrutons des enquêteurs·trices indépendants·es : « Documentation des violations des droits humains et des accords de coopération sécuritaire » ORGANISATION : Tournons La Page (TLP) DURÉE : 17 mois (décembre 2026 à avril 2028) INDEMNITÉ : 350 € par mois et par pays d’intervention LIEU : Sur le terrain, dans le ou les pays d’intervention RATTACHEMENT : Coalition nationale TLP du.des pays concerné.s, en lien avec le Secrétariat international PRÉSENTATION DE L’ORGANISATION Tournons La Page (TLP) est un mouvement citoyen international réunissant plus de 150 organisations de la société civile en Afrique et en Europe, qui agit depuis 2014 pour la promotion de l’alternance démocratique par des actions pacifiques et non partisanes. TLP est présent dans 11 pays africains – Bénin, Burundi, Tchad, Congo, Côte d’Ivoire, Gabon, Guinée, Malawi, Ouganda, Sénégal et Togo – ainsi qu’en Europe à travers une coalition régionale. Le mouvement intervient par la mobili…",
    "comment_postuler": {
     "mode": "lien",
     "valeur": "https://www.coordinationsud.org/appel-offre/recrutement-des-charge·e-de-recherche-terrain-cooperation-securitaire-et-droits-humains/"
@@ -836,7 +861,7 @@
    "pays": "Cameroun",
    "ville": "",
    "domaine": "",
-   "description": "Talentech - Page Overview $(document).ready(function () { if (window.self !== window.top){ $('.zoom').hide(); } }); navigator.sayswho = (function () { var ua = navigator.userAgent, tem, M = ua.match(/(opera|chrome|safari|firefox|msie|trident(?=\\/))\\/?\\s*(\\d+)/i) || []; if (/trident/i.test(M[1])) { tem = /\\brv[ :]+(\\d+)/g.exec(ua) || []; return 'IE ' + (tem[1] || ''); } if (M[1] === 'Chrome') { tem = ua.match(/\\b(OPR|Edg|Edge|UBrowser)\\/(\\d+)/); if (tem != null) return tem.slice(1).join(' ').replace('OPR', 'Opera'); } // check if it is a web view. //var is_uiwebview = /(iPhone|iPod|iPad).*AppleWebKit(?!.*Safari)/i.test(navigator.userAgent); //if (is_uiwebview) { // return \"webview 0\"; //} //detection of iphone/ipad/ipod if (M.length === 0) { if (iOS()) { return \"webview 0\"; } } M = M[2] ? [M[1], M[2]] : [navigator.appName, navigator.appVersion, '-?']; if ((tem = ua.match(/version\\/(\\d+)/i)) != null) M.splice(1, 1, tem[1]); return M.join(' '); })(); function iOS() { return [ 'iPad Simulator', 'iPhone Simulator', 'iPod Simulator', 'iPad', 'iPhone', 'iPod' ].includes(navigator.platform) // iPad on iOS 13 detection || (navigator.userAgent.includes(\"Mac\") && \"ontouchend\" in document) } $(document).ready(function () { //Check cookie and show/hide warning if ($(\"#ctl00_ctl00_HiddenField_browserCookie\").val() == 'true') { $('#Div_WarningPopup').hide(); } else { var str = navigator.sayswho; var browser = str.substring(0, str.indexOf(\" \")); browser = browser.toLowerCase(); var validbrowser = [\"firefox\", \"safari\", \"opera\", \"edge\", \"edg\", \"chrome\", \"webview\"]; if (validbrowser.indexOf(browser) >= 0) { $('#Div_WarningPopup').hide(); } else { //$('#span_debugInfo').text(\"Your browser details(browser : \" + browser + // \", userAgent : \" + navigator.userAgent + // \", platform : \" + navigator.platform + \", appName : \" + // navigator.appName + \", appVersion : \" + navigator.appVersion + \")\"); $('#Div_WarningPopup').show(); } } }); var hostName = window.location.hostname; var trackerId = \"GTM-TJ222W\"; // default // if (hostName == \"candidate.hr-manager.net\" || hostName == \"stage-candidate.hr-manager.net\") { // trackerId = \"GTM-TJ222W\"; // } try { document.write(unescape( \"%3Cscript%3E\\n\" + \"dataLayer = [{\\n\" + \"'customerId': '1036',\\n\" + \"'sessionId': 'n2xpxa5twxt3vhkzz0qniwxu'\\n\" + \"}];\\n\" + \"%3C/script%3E\\n\"+ \"%3C!-- Google Tag Manager --%3E\\n\" + '%3Cnoscript%3E%3Ciframe src=\"//www.googletagmanager.com/ns.html?id=' + trackerId + '&customerId=1036&sessionId=n2xpxa5twxt3vhkzz0q…",
+   "description": "DRC recrute 01 Chargé(e) Gestion de l’Information Titre du poste Chargé(e) Gestion de l’Information Supervisé par Chief of Party Responsable hiérarchique technique Spécialiste Protection et Cohésion Sociale Lieu d’affectation Garoua-BoulaÏ, Région de l’Est, Cameroun Zone d’intervention Territoire du Cameroun Période considérée 12 mois (possibilité d’extension) Type de contrat Contrat national Salaire & Avantages Non-Management, band […] L’article DRC recrute 01 Chargé(e) Gestion de l’Information est apparu en premier sur Concoursn.com .",
    "comment_postuler": {
     "mode": "lien",
     "valeur": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=1036&amp;ProjectId=177214&amp;DepartmentId=19109&amp;SkipAdvertisement=true"
@@ -861,7 +886,7 @@
    "pays": "Cameroun",
    "ville": "",
    "domaine": "",
-   "description": "Talentech - Page Overview $(document).ready(function () { if (window.self !== window.top){ $('.zoom').hide(); } }); navigator.sayswho = (function () { var ua = navigator.userAgent, tem, M = ua.match(/(opera|chrome|safari|firefox|msie|trident(?=\\/))\\/?\\s*(\\d+)/i) || []; if (/trident/i.test(M[1])) { tem = /\\brv[ :]+(\\d+)/g.exec(ua) || []; return 'IE ' + (tem[1] || ''); } if (M[1] === 'Chrome') { tem = ua.match(/\\b(OPR|Edg|Edge|UBrowser)\\/(\\d+)/); if (tem != null) return tem.slice(1).join(' ').replace('OPR', 'Opera'); } // check if it is a web view. //var is_uiwebview = /(iPhone|iPod|iPad).*AppleWebKit(?!.*Safari)/i.test(navigator.userAgent); //if (is_uiwebview) { // return \"webview 0\"; //} //detection of iphone/ipad/ipod if (M.length === 0) { if (iOS()) { return \"webview 0\"; } } M = M[2] ? [M[1], M[2]] : [navigator.appName, navigator.appVersion, '-?']; if ((tem = ua.match(/version\\/(\\d+)/i)) != null) M.splice(1, 1, tem[1]); return M.join(' '); })(); function iOS() { return [ 'iPad Simulator', 'iPhone Simulator', 'iPod Simulator', 'iPad', 'iPhone', 'iPod' ].includes(navigator.platform) // iPad on iOS 13 detection || (navigator.userAgent.includes(\"Mac\") && \"ontouchend\" in document) } $(document).ready(function () { //Check cookie and show/hide warning if ($(\"#ctl00_ctl00_HiddenField_browserCookie\").val() == 'true') { $('#Div_WarningPopup').hide(); } else { var str = navigator.sayswho; var browser = str.substring(0, str.indexOf(\" \")); browser = browser.toLowerCase(); var validbrowser = [\"firefox\", \"safari\", \"opera\", \"edge\", \"edg\", \"chrome\", \"webview\"]; if (validbrowser.indexOf(browser) >= 0) { $('#Div_WarningPopup').hide(); } else { //$('#span_debugInfo').text(\"Your browser details(browser : \" + browser + // \", userAgent : \" + navigator.userAgent + // \", platform : \" + navigator.platform + \", appName : \" + // navigator.appName + \", appVersion : \" + navigator.appVersion + \")\"); $('#Div_WarningPopup').show(); } } }); var hostName = window.location.hostname; var trackerId = \"GTM-TJ222W\"; // default // if (hostName == \"candidate.hr-manager.net\" || hostName == \"stage-candidate.hr-manager.net\") { // trackerId = \"GTM-TJ222W\"; // } try { document.write(unescape( \"%3Cscript%3E\\n\" + \"dataLayer = [{\\n\" + \"'customerId': '1036',\\n\" + \"'sessionId': '2uzthfdfahqzpy1ppzsybijj'\\n\" + \"}];\\n\" + \"%3C/script%3E\\n\"+ \"%3C!-- Google Tag Manager --%3E\\n\" + '%3Cnoscript%3E%3Ciframe src=\"//www.googletagmanager.com/ns.html?id=' + trackerId + '&customerId=1036&sessionId=2uzthfdfahqzpy1ppzs…",
+   "description": "DRC recrute 01 Spécialiste Protection et Cohésion Sociale Titre du poste Spécialiste Protection et Cohésion Sociale Supervisé par Chief of Party Responsable hiérarchique technique Protection Coordinator Lieu d’affectation Garoua-BoulaÏ, Région de l’Est, Cameroun Zone d’intervention Territoire du Cameroun Période considérée 12 mois (possibilité d’extension) Type de contrat Contrat national Salaire & Avantages Non-Management, band G […] L’article DRC recrute 01 Spécialiste Protection et Cohésion Sociale est apparu en premier sur Concoursn.com .",
    "comment_postuler": {
     "mode": "lien",
     "valeur": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=1036&amp;ProjectId=177216&amp;DepartmentId=19109&amp;SkipAdvertisement=true"
@@ -886,7 +911,7 @@
    "pays": "Cameroun",
    "ville": "",
    "domaine": "",
-   "description": "ï»¿ HR Manager - Talent Recruiter function GetQueryParameter(name) { name = name.replace(/[\\[]/, \"\\\\\\[\").replace(/[\\]]/, \"\\\\\\]\"); var regexS = \"[\\\\?&]\" + name + \"=([^&#]*)\"; var regex = new RegExp(regexS); var results = regex.exec(window.location.href); if (results == null) { return ''; } else { return results[1]; } } function SetLanguage(lang) { if (lang == null || lang == typeof ('undefined') || lang == '') { lang = GetQueryParameter('language'); } if (lang == null || lang == typeof ('undefined') || lang == '') { lang = 'en'; // Default fallback } var messageWrapper = document.getElementById('message-wrapper'); var divs = messageWrapper.getElementsByTagName('div'); if (lang != null && lang != typeof ('undefined')) { for (var i = 0; i body, p, br, nobr, div, table, tr, th, td, a, textarea, input, select, option { color: #4E4D4D; font-family: Verdana,Arial,Helvetica,sans-serif; font-size: 11px; } table { border-collapse: collapse; } #message-wrapper div { margin: 15px; } p { line-height: 25px; margin-top: 0; } a { white-space: nowrap; } a:link { color: #147ECF; text-decoration: none; } a:visited { color: #147ECF; text-decoration: none; } a:hover { color: #F17903; text-decoration: none; } a:active { color: #147ECF; text-decoration: none; } Deutsch | Dansk | English | EspaÃ±ol | Eesti | Suomi Norsk | Polski | Svenska | LietuviÅ¡kai | LatvieÅ¡u | Ð ÑÑÑÐºÐ¸Ð¹ Wir bedauern... Im System ist ein unerwarteter Fehler aufgetreten, wir bedauern die hiermit verbundenen Unannehmlichkeiten. Der Vorfall wurde protokolliert und wir werden versuchen, den Fehler baldmöglichst zu beheben. Falls der Fehler weiterhin auftritt, teilen Sie uns dies bitte unter Angabe von Tag und Uhrzeit des Auftretens mit. Unsere Kontaktdaten finden Sie auf unserer Internetseite unter http://www.hr-manager.net « Zurück Vi beklagerâ¦ LÃ¸sningen er stÃ¸dt pÃ¥ en uventet fejl. Vi beklager den ulejlighed, som dette mÃ¥tte medfÃ¸re for dig. HÃ¦ndelsen er blevet registreret, og vore teknikere er i fuld gang med at undersÃ¸ge sagen. SÃ¥fremt fejlen vedbliver med at optrÃ¦de, tag da venligst kontakt med os med information om dato og klokkeslÃ¦t for hÃ¦ndelsen. Du kan finde vore supportoplysninger pÃ¥ vor hjemmeside http://www.hr-manager.net « Go Back We apologize... The system has encountered an unexpected error. We apologize for the inconvenience. This incident has been logged and we are looking into the issue. If this error persists, please contact us and state the day and time that you received t…",
+   "description": "ï»¿ HR Manager - Talent Recruiter Deutsch | Dansk | English | EspaÃ±ol | Eesti | Suomi Norsk | Polski | Svenska | LietuviÅ¡kai | LatvieÅ¡u | Ð ÑÑÑÐºÐ¸Ð¹ Wir bedauern... Im System ist ein unerwarteter Fehler aufgetreten, wir bedauern die hiermit verbundenen Unannehmlichkeiten. Der Vorfall wurde protokolliert und wir werden versuchen, den Fehler baldmöglichst zu beheben. Falls der Fehler weiterhin auftritt, teilen Sie uns dies bitte unter Angabe von Tag und Uhrzeit des Auftretens mit. Unsere Kontaktdaten finden Sie auf unserer Internetseite unter http://www.hr-manager.net « Zurück Vi beklagerâ¦ LÃ¸sningen er stÃ¸dt pÃ¥ en uventet fejl. Vi beklager den ulejlighed, som dette mÃ¥tte medfÃ¸re for dig. HÃ¦ndelsen er blevet registreret, og vore teknikere er i fuld gang med at undersÃ¸ge sagen. SÃ¥fremt fejlen vedbliver med at optrÃ¦de, tag da venligst kontakt med os med information om dato og klokkeslÃ¦t for hÃ¦ndelsen. Du kan finde vore supportoplysninger pÃ¥ vor hjemmeside http://www.hr-manager.net « Go Back We apologize... The system has encountered an unexpected error. We apologize for the inconvenience. This incident has been logged and we are looking into the issue. If this error persists, please contact us and state the day and time that you received this error. Please find contact information on our website at http://www.hr-manager.net « Go Back Discúlpenos... El sistema ha detectado un error inesperado. Lamentamos las molestias. Se ha registrado el incidente y estamos investigando el problema. Si el error persiste, póngase en contacto con nosotros e indíquenos el día y la hora en los que recibió el error. Encontrará información de contacto en nuestro sitio web, en http://www.hr-manager.net « Atrás Vabandame... Süsteemis tekkis ootamatu viga. Vabandame Teile tekitatud ebamugavuste eest. Juhtum on registreeritud ja me tegeleme probleemi lahendamisega. Vea püsimisel võtke palun meiega ühendust ja teatage veateate saamise päev ja kellaaeg. Kontaktandmed leiate meie veebilehelt http://www.hr-manager.net « Tagasi Pahoittelemme häiriötä... Järjestelmä kohtasi odottamattoman virheen. Pahoittelemme tilanteesta aiheutuvaa häiriötä. Virhetapahtuma on rekisteröity ja sen selvitys käynnistetty. Jos virhe jatkuu, ilmoittakaa meille virheilmoituksen päivämäärä ja kellonaika. Yhteystiedot ovat verkkosivustollamme osoitteessa http://www.hr-manager.net « Palaa takaisin Vi beklagerâ¦ LÃ¸sningen er stÃ¸dt pÃ¥ en uventet feil. Vi beklager den ulempen, som dette mÃ¥tte me…",
    "comment_postuler": {
     "mode": "lien",
     "valeur": "https://candidate.hr-manager.net/ApplicationForm/SinglePageApplicationForm.aspx?cid=1036&amp;departmentId=19109&amp;ProjectId=177213"
@@ -911,7 +936,7 @@
    "pays": "Cameroun",
    "ville": "",
    "domaine": "",
-   "description": "Talentech - Page Overview $(document).ready(function () { if (window.self !== window.top){ $('.zoom').hide(); } }); navigator.sayswho = (function () { var ua = navigator.userAgent, tem, M = ua.match(/(opera|chrome|safari|firefox|msie|trident(?=\\/))\\/?\\s*(\\d+)/i) || []; if (/trident/i.test(M[1])) { tem = /\\brv[ :]+(\\d+)/g.exec(ua) || []; return 'IE ' + (tem[1] || ''); } if (M[1] === 'Chrome') { tem = ua.match(/\\b(OPR|Edg|Edge|UBrowser)\\/(\\d+)/); if (tem != null) return tem.slice(1).join(' ').replace('OPR', 'Opera'); } // check if it is a web view. //var is_uiwebview = /(iPhone|iPod|iPad).*AppleWebKit(?!.*Safari)/i.test(navigator.userAgent); //if (is_uiwebview) { // return \"webview 0\"; //} //detection of iphone/ipad/ipod if (M.length === 0) { if (iOS()) { return \"webview 0\"; } } M = M[2] ? [M[1], M[2]] : [navigator.appName, navigator.appVersion, '-?']; if ((tem = ua.match(/version\\/(\\d+)/i)) != null) M.splice(1, 1, tem[1]); return M.join(' '); })(); function iOS() { return [ 'iPad Simulator', 'iPhone Simulator', 'iPod Simulator', 'iPad', 'iPhone', 'iPod' ].includes(navigator.platform) // iPad on iOS 13 detection || (navigator.userAgent.includes(\"Mac\") && \"ontouchend\" in document) } $(document).ready(function () { //Check cookie and show/hide warning if ($(\"#ctl00_ctl00_HiddenField_browserCookie\").val() == 'true') { $('#Div_WarningPopup').hide(); } else { var str = navigator.sayswho; var browser = str.substring(0, str.indexOf(\" \")); browser = browser.toLowerCase(); var validbrowser = [\"firefox\", \"safari\", \"opera\", \"edge\", \"edg\", \"chrome\", \"webview\"]; if (validbrowser.indexOf(browser) >= 0) { $('#Div_WarningPopup').hide(); } else { //$('#span_debugInfo').text(\"Your browser details(browser : \" + browser + // \", userAgent : \" + navigator.userAgent + // \", platform : \" + navigator.platform + \", appName : \" + // navigator.appName + \", appVersion : \" + navigator.appVersion + \")\"); $('#Div_WarningPopup').show(); } } }); var hostName = window.location.hostname; var trackerId = \"GTM-TJ222W\"; // default // if (hostName == \"candidate.hr-manager.net\" || hostName == \"stage-candidate.hr-manager.net\") { // trackerId = \"GTM-TJ222W\"; // } try { document.write(unescape( \"%3Cscript%3E\\n\" + \"dataLayer = [{\\n\" + \"'customerId': '1036',\\n\" + \"'sessionId': 'tihojnpqdrtxs0nhjb13gkho'\\n\" + \"}];\\n\" + \"%3C/script%3E\\n\"+ \"%3C!-- Google Tag Manager --%3E\\n\" + '%3Cnoscript%3E%3Ciframe src=\"//www.googletagmanager.com/ns.html?id=' + trackerId + '&customerId=1036&sessionId=tihojnpqdrtxs0nhjb1…",
+   "description": "DRC recrute 01 Chargé(e) Protection et Cohésion Sociale- Garoua-BoulaÏ Titre du poste Chargé(e) Protection et Cohésion Sociale Supervisé par Chief of Party Responsable hiérarchique technique Specialiste Protection et Cohésion Sociale Lieu d’affectation Garoua-BoulaÏ, Région de l’Est, Cameroun Zone d’intervention Territoire du Cameroun Période considérée 12 mois (possibilité d’extension) Type de contrat Contrat national Salaire & […] L’article DRC recrute 01 Chargé(e) Protection et Cohésion Sociale- Garoua-BoulaÏ est apparu en premier sur Concoursn.com .",
    "comment_postuler": {
     "mode": "lien",
     "valeur": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=1036&amp;ProjectId=177215&amp;DepartmentId=19109&amp;SkipAdvertisement=true"
@@ -928,15 +953,40 @@
    "lien_relais": "https://concoursn.com/drc-recrute-01-chargee-protection-et-cohesion-sociale-garoua-boulai/"
   },
   {
+   "id": "concoursn_rss-5ba59d1bb6",
+   "domaine_swimpe": "local",
+   "type": "emploi",
+   "titre": "MyAgro",
+   "organisation": "myAgro (agriculture)",
+   "pays": "Sénégal",
+   "ville": "",
+   "domaine": "",
+   "description": "MyAgro my Agro About Our Team Our Story Impact Updates In the News Careers Contact DONATE Donate Working with farmers for farmers to reduce poverty innovate increase harvests support women combat climate change At the Forefront Discover how myAgro is empowering farmers to overcome climate challenges through sustainable agriculture practices with founder Anushka Ratnayake’s Dial Fellowship video. Our model has reached 250,000+ farmers in 2025. See how we plan to reach 1 million. Mobile Layaway myAgro’s unique mobile layaway platform allows farmers to use their mobile phones to purchase seeds and fertilizer in small increments. Delivery After 6-8 months of paying on mobile layaway, myAgro delivers input packages directly to the farmers’ villages, right in time for planting season. Training + Support myAgro provides agricultural training and mobile support to all our farmers, sharing harvest-improving agricultural techniques tailored to specific regions and crops. Learn more Features & Stories Out of the Norm: myAgro Breaks Down Barriers to Serving Rural Women Designing financial products and services that address gendered social norms is not only a win for rural women – it’s also good for business. This is one key takeaway from myAgro’s recent experience in Senegal, where early results from two new pilots suggest that by breaking down normative barriers, the social enterprise can drive up enrollment amongst women and grow its customer base. This article originally appeared on CGAP myAgro Partners with the Institut Sénégalais de Recherche Agricole/Centre National de Recherche Agronomique (ISRA/CNRA) “We remain convinced that this collaboration, which is beginning to bear fruit, will allow us to better contribute to the improvement of the income of small producers” – Nathalie Diagne. Partnerships How myAgro’s Layaway Model Transformed a Senegalese Farming Family’s Livelihood Mamadu and Khady, farmers from Lambaye village in Senegal, have always relied on farming as their main source of livelihood to support their large family of seven children. However, in recent years, they have faced significant challenges due to the impact of climate change on their crops. Layaway Model View more Bill Gates speaks about “myAgro’s particularly creative approach to helping farmers afford high-quality seeds and fertilizer.” “The thing that impresses me most about myAgro is their ability to develop trust with their customers.” Bill Gates gatesnotes.com Recognised as a top perfo…",
+   "comment_postuler": {
+    "mode": "lien",
+    "valeur": "http://www.myagro.org/"
+   },
+   "publie_le": "2026-11-16",
+   "expire_le": "2026-12-07",
+   "verifie": true,
+   "source_url": "http://www.myagro.org/",
+   "source_domaine": "myagro.org",
+   "methode_verif": "auto",
+   "verifie_le": "2026-12-06",
+   "ajoute_par": "veille-auto",
+   "profil_international": false,
+   "lien_relais": "https://concoursn.com/sama-mbey-myagro-recrute-02-prestataires-en-controle-des-donnees-et-relation-client/"
+  },
+  {
    "id": "concoursn_rss-43be6ccfdd",
    "domaine_swimpe": "local",
    "type": "emploi",
    "titre": "Epidémies et maladies émergentes - ALIMA",
    "organisation": "ALIMA (ONG médicale)",
-   "pays": "Sénégal",
+   "pays": "Cameroun",
    "ville": "",
    "domaine": "",
-   "description": "#moove_gdpr_cookie_info_bar,#moove_gdpr_cookie_modal,#moove_gdpr_save_popup_settings_button{display:none!important} /* ydu_alima_gtm */ (function () { function showBanner() { var s = document.getElementById('ydu-alima-gdpr-hide'); if (s) { s.remove(); } } function outside() { // hors Europe : pas de banniere, consentement accorde (Moove le refuse par defaut), puis GTM window.dataLayer = window.dataLayer || []; function gtag() { dataLayer.push(arguments); } gtag('consent', 'update', {ad_storage: 'granted', analytics_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', functionality_storage: 'granted', personalization_storage: 'granted', security_storage: 'granted'}); // Moove peut deja avoir charge ce conteneur (reglages Google Tag Manager de Moove) : pas de doublon if (document.querySelector('script[src*=\"id=GTM-MVMS4CL\"]') || (window.google_tag_manager && window.google_tag_manager['GTM-MVMS4CL'])) { return; } (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0], j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src= 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f); })(window,document,'script','dataLayer','GTM-MVMS4CL'); } // Moove (scripts differes) pose son propre consentement \"denied\" ; on attend ce signal (max 4 s) avant d'accorder le notre, sinon il ecrase le notre function afterMoove(done) { var n = 0; (function poll() { var dl = window.dataLayer || [], seen = false; for (var i = 0; i 40) { setTimeout(done, 50); } else { setTimeout(poll, 100); } })(); } function decide(isOutside) { if (!isOutside) { showBanner(); return; } afterMoove(outside); } // Reponse memorisee 24 h dans le navigateur (juste un booleen) : l'appel admin-ajax (boot WP ~0,6 s) n'est plus fait a chaque page vue var KEY = 'ydu_alima_geo', c = null; try { c = JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (e) { c = null; } if (c && typeof c.o === 'boolean' && Date.now() - c.t Epidémies et maladies émergentes - ALIMA .flying-press-lazy-bg{background-image:none!important;} {\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Place\",\"@id\":\"https://alima.ngo/#place\",\"geo\":{\"@type\":\"GeoCoordinates\",\"latitude\":\"48.850440979003906\",\"longitude\":\"2.4081737995147705\"},\"hasMap\":\"https://www.google.com/maps/search/?api=1&query=48.850440979003906,2.4081737995147705\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"1 Rue Philidor\",\"addres…",
+   "description": "Epidémies et maladies émergentes - ALIMA Aller au contenu English Espace Donateur Rechercher Découvrir ALIMA Qui sommes-nous ? Notre modèle unique La charte ALIMA Notre équipe de direction Notre gouvernance Comité de campagne Europe Notre expertise Epidémies et maladies émergentes Malnutrition Santé des femmes Pédiatrie Santé mentale Recherche et innovation Renforcement du système de santé Chirurgie Nos opérations Burkina Faso Cameroun Ethiopie Guinée Haïti Mali Mauritanie Niger Nigeria République Démocratique du Congo République Centrafricaine Soudan Soudan du Sud Tchad Notre action environnementale Transparence financière Recherches et publications Agir avec ALIMA Donner à ALIMA Don ponctuel ou régulier Don en cryptomonnaie ou en actions Legs et assurances-vie Don de Miles Flying Blue Soutien gratuit avec LILO Course solidaire Devenir membre Rejoindre nos équipes Nos actualités Sur le terrain Longs formats En vidéo Dans les médias La voix d’ALIMA Découvrir ALIMA Qui sommes-nous ? Notre modèle unique La charte ALIMA Notre équipe de direction Notre gouvernance Comité de campagne Europe Notre expertise Epidémies et maladies émergentes Malnutrition Santé des femmes Pédiatrie Santé mentale Recherche et innovation Renforcement du système de santé Chirurgie Nos opérations Burkina Faso Cameroun Ethiopie Guinée Haïti Mali Mauritanie Niger Nigeria République Démocratique du Congo République Centrafricaine Soudan Soudan du Sud Tchad Notre action environnementale Transparence financière Recherches et publications Agir avec ALIMA Donner à ALIMA Don ponctuel ou régulier Don en cryptomonnaie ou en actions Legs et assurances-vie Don de Miles Flying Blue Soutien gratuit avec LILO Course solidaire Devenir membre Rejoindre nos équipes Nos actualités Sur le terrain Longs formats En vidéo Dans les médias La voix d’ALIMA FAIRE UN DON Accueil » Découvrir ALIMA » Notre expertise » Epidémies et maladies émergentes Plus de 14 millions de personnes meurent chaque année d’une maladie infectieuse, dont 90 % dans les pays en développement ( The Lancet ). Plus de 330 maladies infectieuses émergentes ont été identifiées depuis 1940 ( Pasteur ). 75 % sont des zoonoses, transmises de l’animal à l’homme ( OMS ). Dans un monde de plus en plus interconnecté, les maladies émergentes et réémergentes se multiplient , exigeant une réponse rapide et adaptée. Face à ces crises sanitaires, ALIMA déploie des solutions innovantes et adaptées aux contextes humanitaires . Contexte et défi humanitaire …",
    "comment_postuler": {
     "mode": "lien",
     "valeur": "https://alima.ngo/decouvrir/expertises/epidemies-maladies-emergentes/"
@@ -979,6 +1029,14 @@
    "liens_trouves": []
   },
   {
+   "id": "cameroondesks_rss-02fad0c8f6",
+   "titre": "Recrutement à l'hôtel HILTON YAOUNDE decembre 2026 : plusieurs profils",
+   "diagnostic": [
+    "aucun lien exploitable"
+   ],
+   "liens_trouves": []
+  },
+  {
    "id": "concoursn_rss-52728fb0a0",
    "titre": "Le SIF recrute 01 Coordinateur logistique volant H/F",
    "diagnostic": [
@@ -1004,16 +1062,6 @@
    ],
    "liens_trouves": [
     "app.beetween.com"
-   ]
-  },
-  {
-   "id": "concoursn_rss-468f0d57a5",
-   "titre": "ALIMA recruis 01 Nursing Activity Manager – YOBE- M/F",
-   "diagnostic": [
-    "🟡 alliance.alima.ngo officiel, mais titre/pays cible non détectés sur la page — à confirmer"
-   ],
-   "liens_trouves": [
-    "alliance.alima.ngo"
    ]
   },
   {
@@ -1329,16 +1377,6 @@
    ]
   },
   {
-   "id": "concoursn_rss-12fb3b8cfb",
-   "titre": "CCFD-Terre Solidaire recrute 01 Attaché·e de direction, Paris, CDD (F/H/X)",
-   "diagnostic": [
-    "🟡 careers.flatchr.io officiel, mais titre/pays cible non détectés sur la page — à confirmer"
-   ],
-   "liens_trouves": [
-    "careers.flatchr.io"
-   ]
-  },
-  {
    "id": "cameroondesks_rss-85fa32c586",
    "titre": "Bourse d'Exemption – Université de Montréal au Canada 2027",
    "diagnostic": [
@@ -1488,15 +1526,9 @@
    "id": "afriqueemplois-328d8306e9",
    "titre": "Niveau BAC+5 PNUD recrute un(e) Expert en engagement du secteur privé et facilitation Recrutement d'un(e) expert en engagement du secteur pr",
    "diagnostic": [
-    "🔴 procurement-notices.undp.org ressemble au domaine officiel jobs.undp.org — sosie probable, NE PAS diffuser",
-    "🟡 undp.org est officiel mais la page n'a pas répondu (403 Client Error: Forbidden for url: https://www.undp.org/)",
-    "🔴 supplier.quantum.partneragencies.org ressemble au domaine officiel cies.ch — sosie probable, NE PAS diffuser"
+    "aucun lien exploitable"
    ],
-   "liens_trouves": [
-    "procurement-notices.undp.org",
-    "undp.org",
-    "supplier.quantum.partneragencies.org"
-   ]
+   "liens_trouves": []
   },
   {
    "id": "concoursn_rss-a3c389ef1a",
@@ -1510,11 +1542,9 @@
    "id": "cameroondesks_rss-e37aad8ccf",
    "titre": "Résultats Master Recherche 1 & 2, et en Doctorat Université d'Ebolowa 2026",
    "diagnostic": [
-    "🟡 domaine inconnu : cutt.ly — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+    "aucun lien exploitable"
    ],
-   "liens_trouves": [
-    "cutt.ly"
-   ]
+   "liens_trouves": []
   },
   {
    "id": "concoursn_rss-4694df8674",
@@ -1661,14 +1691,6 @@
   {
    "id": "afriqueemplois-51bb5b2854",
    "titre": "Recruter",
-   "diagnostic": [
-    "aucun lien exploitable"
-   ],
-   "liens_trouves": []
-  },
-  {
-   "id": "cameroondesks_rss-05c90e4078",
-   "titre": "Advans Cameroun recrute : deux postes en CDI en Marketing & Communication",
    "diagnostic": [
     "aucun lien exploitable"
    ],
@@ -1911,6 +1933,14 @@
    ]
   },
   {
+   "id": "cameroondesks_rss-5a0c88aeb8",
+   "titre": "Concours police 2025 : calendrier des oraux, visites médicales et sport",
+   "diagnostic": [
+    "aucun lien exploitable"
+   ],
+   "liens_trouves": []
+  },
+  {
    "id": "cameroondesks_rss-f3296722ee",
    "titre": "Master en Télécommunications à distance à l'ENSPY : appel à candidatures 2027",
    "diagnostic": [
@@ -1950,6 +1980,16 @@
    ],
    "liens_trouves": [
     "en.lp4y.org"
+   ]
+  },
+  {
+   "id": "cameroondesks_rss-e92bc46689",
+   "titre": "Recrutement ONG International Rescue Committee novembre 2026",
+   "diagnostic": [
+    "🟡 theirc.wd1.myworkdayjobs.com est officiel mais la page n'a pas répondu (429 Client Error: Too Many Requests for url: https://theirc.wd1.myworkdayjobs.com/en-US/External_Careers/job/Kousseri-Cameroon/Education-Project-Manager-Makary_JR00006217?source=LinkedIn)"
+   ],
+   "liens_trouves": [
+    "theirc.wd1.myworkdayjobs.com"
    ]
   },
   {
@@ -2006,11 +2046,9 @@
    "id": "cameroondesks_rss-cee9d81d99",
    "titre": "Entrée express Canada : 6 000 francophones invités le 25 novembre 2026, score minimum 401",
    "diagnostic": [
-    "🟡 canada.ca officiel, mais titre/pays cible non détectés sur la page — à confirmer"
+    "aucun lien exploitable"
    ],
-   "liens_trouves": [
-    "canada.ca"
-   ]
+   "liens_trouves": []
   },
   {
    "id": "cameroondesks_rss-e8e8a29ade",
@@ -2048,10 +2086,7 @@
    "id": "concoursn_rss-d8edbc0832",
    "titre": "SI recrute 01 Co-Facilitateur Groupe Sectoriel EHA (H/F) – IRIBA",
    "diagnostic": [
-    "🟡 solidarites.org officiel, mais titre/pays cible non détectés sur la page — à confirmer"
-   ],
-   "liens_trouves": [
-    "solidarites.org"
+    "page officielle trouvée mais pays non confirmé"
    ]
   },
   {
@@ -2125,26 +2160,20 @@
    "liens_trouves": []
   },
   {
-   "id": "cameroondesks_rss-09e31cfd05",
-   "titre": "Recrutement Matrix Télécoms SA : Technico-commercial (H/F)",
+   "id": "cameroondesks_rss-622ef96f67",
+   "titre": "L'ONG CED recrute 10 activistes en Afrique centrale : Bourses et coaching offerts !",
    "diagnostic": [
     "aucun lien exploitable"
    ],
    "liens_trouves": []
   },
   {
-   "id": "cameroondesks_rss-edbf59085d",
-   "titre": "Fulbright Teaching Excellence and Achievement Program 2027",
+   "id": "cameroondesks_rss-09e31cfd05",
+   "titre": "Recrutement Matrix Télécoms SA : Technico-commercial (H/F)",
    "diagnostic": [
-    "🟡 fulbrightteacherexchanges.org officiel, mais titre/pays cible non détectés sur la page — à confirmer",
-    "🟡 fulbright.irex.org officiel, mais titre/pays cible non détectés sur la page — à confirmer",
-    "🔴 apply.unicaf.org ressemble au domaine officiel jobs.unicef.org — sosie probable, NE PAS diffuser"
+    "aucun lien exploitable"
    ],
-   "liens_trouves": [
-    "fulbrightteacherexchanges.org",
-    "fulbright.irex.org",
-    "apply.unicaf.org"
-   ]
+   "liens_trouves": []
   },
   {
    "id": "cameroondesks_rss-9bb024280d",
@@ -2174,15 +2203,9 @@
    "id": "cameroondesks_rss-20f211c90d",
    "titre": "Fulbright TEA 2027 : 6 semaines aux USA pour enseignants",
    "diagnostic": [
-    "🟡 fulbright.irex.org officiel, mais titre/pays cible non détectés sur la page — à confirmer",
-    "🟡 fulbrightteacherexchanges.org officiel, mais titre/pays cible non détectés sur la page — à confirmer",
-    "🔴 apply.unicaf.org ressemble au domaine officiel jobs.unicef.org — sosie probable, NE PAS diffuser"
+    "aucun lien exploitable"
    ],
-   "liens_trouves": [
-    "fulbright.irex.org",
-    "fulbrightteacherexchanges.org",
-    "apply.unicaf.org"
-   ]
+   "liens_trouves": []
   },
   {
    "id": "cameroondesks_rss-cb710d038c",
@@ -2369,14 +2392,6 @@
     "ulaval.ca",
     "apply.unicaf.org"
    ]
-  },
-  {
-   "id": "cameroondesks_rss-d5dd21dafe",
-   "titre": "Concours « Dessine-moi la Carte de Vœux 2027 de l'UE » au Cameroun : Un ordinateur dernière génération à gagner !",
-   "diagnostic": [
-    "aucun lien exploitable"
-   ],
-   "liens_trouves": []
   },
   {
    "id": "cameroondesks_rss-0dbf07beef",
@@ -2584,10 +2599,7 @@
    "id": "concoursn_rss-2adf04a67d",
    "titre": "SI recrute 01 Assistant SPDO DESK (SPDO) (M/F) – CLICHY",
    "diagnostic": [
-    "🟡 solidarites.org officiel, mais titre/pays cible non détectés sur la page — à confirmer"
-   ],
-   "liens_trouves": [
-    "solidarites.org"
+    "page officielle trouvée mais pays non confirmé"
    ]
   },
   {
@@ -2786,9 +2798,11 @@
    "id": "cameroondesks_rss-e308e2bc03",
    "titre": "Stage UNESCO 2026 : Priorité Afrique et Relations Extérieures",
    "diagnostic": [
-    "aucun lien exploitable"
+    "🟡 careers.unesco.org officiel, mais titre/pays cible non détectés sur la page — à confirmer"
    ],
-   "liens_trouves": []
+   "liens_trouves": [
+    "careers.unesco.org"
+   ]
   },
   {
    "id": "concoursn_rss-0fcfaff689",
@@ -3003,16 +3017,6 @@
    "liens_trouves": []
   },
   {
-   "id": "concoursn_rss-5ba59d1bb6",
-   "titre": "Sama Mbey (myAgro) recrute 02 Prestataires en Contrôle des Données et Relation Client",
-   "diagnostic": [
-    "🟡 myagro.org officiel, mais titre/pays cible non détectés sur la page — à confirmer"
-   ],
-   "liens_trouves": [
-    "myagro.org"
-   ]
-  },
-  {
    "id": "concoursn_rss-085285e2ce",
    "titre": "Bourse d’Études Japon – Banque Mondiale : Master en Politiques Publiques et Fiscales à l’Université Nationale de Yokohama (Session 2027)",
    "diagnostic": [
@@ -3062,10 +3066,7 @@
    "id": "concoursn_rss-d1c50de6cf",
    "titre": "SI YEMEN recruits 01 Wash advisor (F/M)",
    "diagnostic": [
-    "🟡 solidarites.org officiel, mais titre/pays cible non détectés sur la page — à confirmer"
-   ],
-   "liens_trouves": [
-    "solidarites.org"
+    "page officielle trouvée mais pays non confirmé"
    ]
   },
   {
@@ -3291,10 +3292,6 @@
   ],
   [
    "jobs.cadyst-app.com",
-   1
-  ],
-  [
-   "cutt.ly",
    1
   ],
   [
