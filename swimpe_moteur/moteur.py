@@ -177,6 +177,7 @@ CODES_PAYS = {"bf": "burkina faso", "ml": "mali", "ne": "niger", "tg": "togo", "
               "cm": "cameroun", "ci": "côte d'ivoire", "sn": "sénégal"}
 # Navigateur « normal » pour lire les articles des relais : certains (AfriqueEmplois) renvoient
 # les robots vers leur page d'accueil, et le moteur lisait alors la mauvaise page.
+PAUSE_HOTE = {"afriqueemplois.com": 10.0}   # bloque l'adresse après une dizaine de lectures rapprochées
 UA_NAVIGATEUR = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
                                "(KHTML, like Gecko) Chrome/120.0 Safari/537.36",
                  "Accept-Language": "fr-FR,fr;q=0.9,en;q=0.5"}
@@ -216,7 +217,8 @@ def lire_article_relais(url):
     host = (_up.urlparse(url).hostname or "").replace("www.", "")
     statut, html_src = "?", ""
     for essai in range(3):
-        attente = 2.0 - (_time.time() - _DERNIER_ACCES.get(host, 0))
+        # politesse : 2 s entre deux lectures d'un même site, plus pour ceux qui bloquent vite
+        attente = PAUSE_HOTE.get(host, 2.0) - (_time.time() - _DERNIER_ACCES.get(host, 0))
         if attente > 0:
             _time.sleep(attente)
         try:
