@@ -154,6 +154,57 @@ _EMAILS_GENERIQUES = ("gmail.com", "yahoo.com", "yahoo.fr", "hotmail.com",
                       "outlook.com", "live.com", "icloud.com", "aol.com", "mail.com")
 
 
+_CACHE_ARTICLE = {}
+_DERNIER_ACCES = {}
+_ETIQUETTES_VUES = {}
+# Étiquette « pays » posée par le relais sur l'article (catégorie WordPress) : si elle
+# nomme un pays hors cible, l'offre est hors cible, quoi qu'en dise notre base.
+ETIQUETTES_HORS_CIBLE = {"france", "mali", "niger", "togo", "bénin", "benin", "guinée", "guinee", "gabon",
+                         "congo", "rdc", "rd congo", "tchad", "rca", "centrafrique", "maroc", "tunisie",
+                         "algérie", "algerie", "ghana", "nigeria", "rwanda", "kenya", "burkina", "burkina faso",
+                         "belgique", "suisse", "canada", "europe", "international"}
+ETIQUETTES_CIBLE = {"cameroun", "cameroon", "sénégal", "senegal", "côte d'ivoire", "cote d'ivoire", "côte d’ivoire"}
+
+
+def etiquette_hors_cible(etiquettes):
+    """-> nom de l'étiquette hors cible, ou '' (une étiquette cible présente l'emporte)."""
+    e = [str(x).strip().lower() for x in (etiquettes or [])]
+    if any(x in ETIQUETTES_CIBLE for x in e):
+        return ""
+    for x in e:
+        if x in ETIQUETTES_HORS_CIBLE:
+            return x
+    return ""
+
+
+def lire_article_relais(url):
+    """Lit UNE fois l'article d'un relais (cache), 3 tentatives avec pause (429, délais),
+    et au moins 2 s entre deux accès au même site. Retourne (statut, html)."""
+    import time as _time
+    import urllib.parse as _up
+    if url in _CACHE_ARTICLE:
+        return _CACHE_ARTICLE[url]
+    host = (_up.urlparse(url).hostname or "").replace("www.", "")
+    statut, html_src = "?", ""
+    for essai in range(3):
+        attente = 2.0 - (_time.time() - _DERNIER_ACCES.get(host, 0))
+        if attente > 0:
+            _time.sleep(attente)
+        try:
+            _DERNIER_ACCES[host] = _time.time()
+            r = requests.get(url, timeout=25, headers=UA)
+            statut, html_src = getattr(r, "status_code", "?"), (r.text or "")
+            if getattr(r, "ok", False) and len(html_src) > 5000:
+                break
+        except Exception:
+            statut, html_src = "?", ""
+        _time.sleep(4 + 6 * essai)   # 429 / délai : on laisse souffler le site
+    if os.environ.get("MOTEUR_VERBEUX"):
+        print("    · article relais : statut %s, %d car." % (statut, len(html_src)), file=sys.stderr)
+    _CACHE_ARTICLE[url] = (statut, html_src if len(html_src) > 5000 else "")
+    return _CACHE_ARTICLE[url]
+
+
 def est_relais(domaine, sources=None):
     """Vrai si ce domaine est un site relais (liste fixe + sources marquees relais)."""
     d = (domaine or "").replace("www.", "").lower()
@@ -179,10 +230,11 @@ def liens_sortants_article(article_url, relais_domaine, confiance=None):
     try:
         if not article_url or not str(article_url).startswith("http"):
             return out, emails
-        r = requests.get(article_url, timeout=20, headers=UA)
-        if not getattr(r, "ok", False):
+        _st, html_src = lire_article_relais(article_url)
+        if not html_src:
             return out, emails
-        html_src = r.text or ""
+        _ETIQUETTES_VUES[article_url] = [nettoyer_html(x).strip() for x in re.findall(
+            r'rel=["\']category tag["\'][^>]*>(.*?)</a>', html_src, re.I | re.S)][:8]
         relais = (relais_domaine or "").replace("www.", "").lower()
         confiance = confiance or {}
 
@@ -320,20 +372,9 @@ def images_article(article_url, relais_domaine):
     import time as _time
     out = []
     try:
-        r = None
-        for essai in range(3):   # relais capricieux (limite de requêtes, page d'attente) : on insiste
-            try:
-                r = requests.get(article_url, timeout=25, headers=UA)
-                if getattr(r, "ok", False) and len(r.text or "") > 5000:
-                    break
-            except Exception:
-                r = None
-            _time.sleep(3 + 4 * essai)
-        if os.environ.get("MOTEUR_VERBEUX"):
-            print("    · article relais : statut %s, %d car." % (getattr(r, "status_code", "?"), len(getattr(r, "text", "") or "")), file=sys.stderr)
-        if r is None or not getattr(r, "ok", False):
+        _st, html_src = lire_article_relais(article_url)
+        if not html_src:
             return out
-        html_src = r.text or ""
         bruts = []
         # <img src> / data-src / data-original / srcset (chargement différé Blogger, WordPress)
         for m in re.finditer(r'<img\b[^>]*>', html_src, re.I):
@@ -516,6 +557,7 @@ def offre_vers_candidat(o, relais_domaine, confiance=None):
         "type": o.get("type", ""),
         "organisation": o.get("organisation", ""),
         "lien_relais": article,
+        "etiquettes": _ETIQUETTES_VUES.get(article, []),
         "id_origine": o.get("id", ""),   # la version officielle REMPLACE l'offre relais (même id)
         "texte_relais": (o.get("description") or "")[:4000],
         "statut": "a_valider",
@@ -2200,6 +2242,13 @@ def trier_candidats(candidats, confiance, pays_cibles, mock_pages=None):
     offres_auto, restants = [], []
     for c in candidats:
         verdicts, publie = [], False
+        hc = etiquette_hors_cible(c.get("etiquettes"))
+        if hc:
+            c2 = dict(c)
+            c2["diagnostic"] = ["⛔ étiquette « %s » sur l'article du relais : hors pays cible" % hc]
+            c2["hors_cible"] = True
+            restants.append(c2)
+            continue
         for item in c.get("liens", []):
             dom = item.get("domaine", "")
             statut, officiel = verifier_domaine(dom, confiance)

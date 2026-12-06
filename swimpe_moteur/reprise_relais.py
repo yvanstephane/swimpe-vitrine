@@ -104,6 +104,9 @@ def main():
                 restantes.append({"id": row["id"], "titre": titre, "diagnostic": ["page officielle trouvée mais pays non confirmé"]})
                 continue
             publiees.append(off)
+        elif restes and restes[0].get("hors_cible"):
+            ecartees.append({"id": row["id"], "titre": titre, "raison": restes[0]["diagnostic"][0],
+                             "source_url": row.get("source_url"), "postuler_valeur": row.get("postuler_valeur")})
         else:
             diag = restes[0].get("diagnostic", []) if restes else ["aucun lien exploitable"]
             for d in diag:
