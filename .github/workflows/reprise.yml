@@ -29,6 +29,7 @@ jobs:
       - name: Reprise des offres relais
         env:
           REPRISE_LIMITE: ${{ github.event.inputs.limite }}
+          MOTEUR_VERBEUX: "1"
         run: python3 swimpe_moteur/reprise_relais.py
       - name: Publier les résultats (documents archivés + SQL à coller)
         run: |

@@ -304,8 +304,23 @@ def images_article(article_url, relais_domaine):
         r = requests.get(article_url, timeout=20, headers=UA)
         if not getattr(r, "ok", False):
             return out
-        for m in re.finditer(r'<img\b[^>]*src=["\']([^"\']+)["\']', r.text or "", re.I):
-            u = m.group(1).strip()
+        html_src = r.text or ""
+        bruts = []
+        # <img src> / data-src / data-original / srcset (chargement différé Blogger, WordPress)
+        for m in re.finditer(r'<img\b[^>]*>', html_src, re.I):
+            tag = m.group(0)
+            for att in ("data-src", "data-original", "data-lazy-src", "src"):
+                mm = re.search(att + r'=["\']([^"\']+)["\']', tag, re.I)
+                if mm and mm.group(1).startswith("http"):
+                    bruts.append(mm.group(1).strip())
+                    break
+            ms = re.search(r'srcset=["\']([^"\']+)["\']', tag, re.I)
+            if ms:
+                bruts.append(ms.group(1).split(",")[-1].strip().split(" ")[0])
+        # <a href="...jpg"> : Blogger enveloppe chaque image d'un lien vers la taille d'origine
+        for m in re.finditer(r'<a\b[^>]*href=["\']([^"\']+\.(?:jpe?g|png|webp)(?:\?[^"\']*)?)["\']', html_src, re.I):
+            bruts.append(m.group(1).strip())
+        for u in bruts:
             if not u.startswith("http"):
                 continue
             nom = u.rsplit("/", 1)[-1].split("?")[0].lower()
@@ -325,19 +340,30 @@ def document_officiel_depuis_relais(article_url, relais_domaine, confiance):
     """Cherche des scans de communiqué officiel dans l'article d'un relais.
     Retourne {"pages":[bytes], "texte":str, "domaine":str, "reference":str, "date":str} ou None."""
     pages, textes = [], []
-    for u in images_article(article_url, relais_domaine):
+    imgs = images_article(article_url, relais_domaine)
+    verbeux = os.environ.get("MOTEUR_VERBEUX")
+    if verbeux:
+        print("    · document ? %d image(s) dans %s" % (len(imgs), article_url[:80]), file=sys.stderr)
+    for u in imgs:
         try:
             r = requests.get(u, timeout=20, headers=UA)
             if not getattr(r, "ok", False) or len(r.content) < 40_000:
+                if verbeux:
+                    print("      - %s : %s octets, ignorée" % (u[-40:], len(getattr(r, "content", b""))), file=sys.stderr)
                 continue   # trop petit pour être un scan lisible
             t = ocr_image(r.content)
+            tn = _sans_accents(t)
+            hits = sum(1 for k in MOTS_ENTETE_OFFICIEL if _sans_accents(k) in tn)
+            if verbeux:
+                print("      - %s : %d octets, OCR %d car., en-tête %d" % (u[-40:], len(r.content), len(t), hits), file=sys.stderr)
             if not t.strip():
                 continue
-            tn = _sans_accents(t)
-            if sum(1 for k in MOTS_ENTETE_OFFICIEL if _sans_accents(k) in tn) >= 2 or (pages and len(t) > 400):
+            if hits >= 2 or (pages and len(t) > 400):
                 pages.append(r.content)
                 textes.append(t)
-        except Exception:
+        except Exception as e:
+            if verbeux:
+                print("      - %s : erreur %s" % (u[-40:], e), file=sys.stderr)
             continue
     if not pages:
         return None
