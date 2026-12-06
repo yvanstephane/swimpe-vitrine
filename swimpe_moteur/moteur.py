@@ -20,6 +20,11 @@ Principes anti-arnaque :
 - methode_verif = "auto" : l'offre vient d'une source de confiance, verifiee a la date du jour.
 - Les offres expirees sont ecartees ; celles sans date limite recoivent une fenetre
   d'expiration automatique (fenetre_jours) pour garantir la fraicheur.
+- RÈGLE RELAIS (06/12/2026) : un site relais/agrégateur (CameroonDesks, AfriqueEmplois…)
+  n'est JAMAIS la « page officielle » ni « Vérifié ». On va toujours scraper à la source :
+  l'offre est publiee depuis la page de l'organisme, sinon elle reste « à valider ».
+- RÈGLE PAYS (06/12/2026) : le pays se lit dans le texte de l'offre, jamais impose par la
+  source ; hors Cameroun / Sénégal / Côte d'Ivoire, l'offre est jetee.
 
 Usage :
   python3 moteur.py                 # extraction reelle -> ecrit offres.json
@@ -100,6 +105,163 @@ def trouver_lien_officiel(article_url, relais_domaine, confiance):
     return (None, None)
 
 
+# ===========================================================================
+# RÈGLE FIXE — SITES RELAIS (agrégateurs : CameroonDesks, AfriqueEmplois, …)
+# ===========================================================================
+# Décision de Yvan (06/12/2026) : « Il faut TOUJOURS aller scraper l'information
+# à la source. Je ne veux plus de site relais sur la page officielle. »
+#
+# Concrètement, pour TOUTE offre qui vient d'un relais :
+#   1. le moteur ouvre l'article du relais et en extrait les liens SORTANTS
+#      (site de l'organisme, PDF de l'avis, e-mail de candidature) ;
+#   2. l'offre devient un CANDIDAT : le trieur (trier_candidats) va LIRE LA PAGE
+#      OFFICIELLE elle-même et publie l'offre depuis cette page ;
+#   3. si aucun domaine officiel connu n'est trouvé, l'offre reste « à valider »
+#      (une validation humaine du domaine suffit, puis c'est automatique) ;
+#   4. le relais est gardé en mémoire (lien_relais) mais n'apparaît JAMAIS
+#      comme « Offre officielle », ni avec le badge « Vérifié ».
+# Un garde-fou final (appliquer_regle_relais) retire des offres publiables tout
+# ce qui pointerait encore vers un relais, quelle que soit la source.
+DOMAINES_RELAIS = {
+    "cameroondesks.com",
+    "afriqueemplois.com",
+}
+_EXCLUS_SORTANTS = (
+    "facebook.com", "fb.com", "instagram.com", "twitter.com", "x.com",
+    "wa.me", "whatsapp.com", "t.me", "telegram.me", "bit.ly", "tinyurl.com",
+    "lnkd.in", "linkedin.com", "youtube.com", "youtu.be", "tiktok.com",
+    "google.com", "gstatic.com", "gravatar.com", "wordpress.org", "w.org",
+    "blogger.com", "blogspot.com", "googleusercontent.com", "googleapis.com",
+    "doubleclick.net", "googlesyndication.com", "pinterest.com", "apple.com",
+    "play.google.com", "addthis.com", "sharethis.com", "feedburner.com",
+)
+_EMAILS_GENERIQUES = ("gmail.com", "yahoo.com", "yahoo.fr", "hotmail.com",
+                      "outlook.com", "live.com", "icloud.com", "aol.com", "mail.com")
+
+
+def est_relais(domaine, sources=None):
+    """Vrai si ce domaine est un site relais (liste fixe + sources marquees relais)."""
+    d = (domaine or "").replace("www.", "").lower()
+    if not d:
+        return False
+    if d in DOMAINES_RELAIS or any(d.endswith("." + r) for r in DOMAINES_RELAIS):
+        return True
+    for s in (sources or []):
+        if s.get("relais") and s.get("domaine"):
+            sd = s["domaine"].replace("www.", "").lower()
+            if d == sd or d.endswith("." + sd):
+                return True
+    return False
+
+
+def liens_sortants_article(article_url, relais_domaine, confiance=None):
+    """Ouvre l'article d'un RELAIS et renvoie ses liens sortants, les meilleurs d'abord :
+    domaines officiels connus > PDF/candidature > site cite par un e-mail > autres.
+    Chaque element : {"lien", "domaine", "email"?}. Ne leve jamais d'exception."""
+    import urllib.parse as _up
+    out, vus = [], set()
+    emails = []
+    try:
+        if not article_url or not str(article_url).startswith("http"):
+            return out, emails
+        r = requests.get(article_url, timeout=20, headers=UA)
+        if not getattr(r, "ok", False):
+            return out, emails
+        html_src = r.text or ""
+        relais = (relais_domaine or "").replace("www.", "").lower()
+        confiance = confiance or {}
+
+        def _ok_dom(dom):
+            if not dom or "." not in dom:
+                return False
+            if relais and (dom == relais or dom.endswith("." + relais)):
+                return False
+            if est_relais(dom):
+                return False
+            return not any(dom == e or dom.endswith("." + e) for e in _EXCLUS_SORTANTS)
+
+        # 1) liens href avec leur texte d'ancre (pour reperer « postuler », « avis », PDF)
+        cands = []
+        for m in re.finditer(r'<a\b[^>]*href=["\']([^"\']+)["\'][^>]*>(.*?)</a>', html_src, re.I | re.S):
+            h, ancre = m.group(1).strip(), nettoyer_html(m.group(2)).lower()
+            if not h.startswith("http"):
+                continue
+            dom = (_up.urlparse(h).hostname or "").replace("www.", "").lower()
+            if not _ok_dom(dom):
+                continue
+            score = 0
+            if dom in confiance or any(dom.endswith("." + c) for c in confiance):
+                score += 100
+            if h.lower().endswith(".pdf") or ".pdf" in h.lower():
+                score += 30
+            if re.search(r"postul|candidat|apply|career|carri[eè]re|recrut|avis|communiqu|offre", ancre + " " + h.lower()):
+                score += 20
+            cands.append((score, h.split("?utm")[0].split("&utm")[0], dom))
+        # 2) e-mails de candidature : le domaine de l'e-mail = site de l'organisme
+        for em in re.findall(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}", nettoyer_html(html_src)[:20000]):
+            dm = em.split("@")[1].lower()
+            if dm in _EMAILS_GENERIQUES or not _ok_dom(dm):
+                continue
+            emails.append(em)
+            score = 100 if (dm in confiance or any(dm.endswith("." + c) for c in confiance)) else 15
+            cands.append((score, "https://" + dm, dm))
+        for score, h, dom in sorted(cands, key=lambda x: -x[0]):
+            if dom in vus:
+                continue
+            vus.add(dom)
+            out.append({"lien": h, "domaine": dom})
+            if len(out) >= 8:
+                break
+    except Exception:
+        pass
+    return out, emails
+
+
+def offre_vers_candidat(o, relais_domaine, confiance=None):
+    """Transforme une offre lue sur un RELAIS en candidat « a valider » : l'offre ne sera
+    publiee QUE depuis sa page officielle (trier_candidats), jamais depuis le relais."""
+    article = o.get("source_url") or ""
+    liens, emails = liens_sortants_article(article, relais_domaine, confiance)
+    cp = o.get("comment_postuler") or {}
+    return {
+        "sujet": (o.get("titre") or "")[:160],
+        "expediteur": "relais %s" % (relais_domaine or ""),
+        "recu_le": o.get("publie_le") or today(),
+        "liens": liens,
+        "emails": emails,
+        "pays": o.get("pays", ""),
+        "expire": o.get("expire_le", ""),
+        "type": o.get("type", ""),
+        "organisation": o.get("organisation", ""),
+        "lien_relais": article,
+        "texte_relais": (o.get("description") or "")[:4000],
+        "statut": "a_valider",
+        "_rappel": "Offre lue sur un RELAIS. Règle : on publie uniquement depuis la page "
+                   "officielle de l'organisme. Si un domaine ci-dessus est bien officiel, "
+                   "l'ajouter à domaines_confiance.json : la suite devient automatique.",
+    }
+
+
+def appliquer_regle_relais(offres, sources, confiance=None):
+    """GARDE-FOU FINAL : aucune offre publiable ne doit pointer vers un relais
+    (source_url ou lien de candidature). Celles qui le font deviennent des candidats.
+    Retourne (offres_propres, candidats_relais)."""
+    import urllib.parse as _up
+    propres, cands = [], []
+    for o in offres:
+        cp = (o.get("comment_postuler") or {})
+        urls = [o.get("source_url") or ""]
+        if cp.get("mode") == "lien":
+            urls.append(cp.get("valeur") or "")
+        doms = [(_up.urlparse(u).hostname or "") for u in urls if str(u).startswith("http")]
+        rel = next((d for d in doms if est_relais(d, sources)), None)
+        if rel:
+            cands.append(offre_vers_candidat(o, rel.replace("www.", "").lower(), confiance))
+        else:
+            propres.append(o)
+    return propres, cands
+
+
 def today():
     return datetime.date.today().isoformat()
 
@@ -175,6 +337,66 @@ def detecter_pays(texte, pays_cibles):
             if v in t:
                 return fr
     return ""
+
+
+# RÈGLE FIXE — PAYS (Yvan, 06/12/2026) : « on a même le Burkina Faso, une offre de
+# Ouagadougou ». Le pays se lit dans le TEXTE de l'offre ; une source ne peut pas
+# l'imposer. Si le texte nomme un pays/une capitale HORS cible et aucun pays cible,
+# l'offre est jetée (journalisée), quelle que soit la source.
+PAYS_HORS_CIBLE = {
+    "Burkina Faso": ["burkina", "ouagadougou", "bobo-dioulasso"],
+    "Mali": ["mali ", "bamako"],
+    "Niger": ["niger ", "niamey"],
+    "Togo": ["togo", "lomé", "lome "],
+    "Bénin": ["bénin", "benin", "cotonou", "porto-novo"],
+    "Guinée": ["guinée", "guinea", "conakry"],
+    "Gabon": ["gabon", "libreville"],
+    "Congo": ["congo", "brazzaville", "kinshasa", "rdc "],
+    "Tchad": ["tchad", "chad ", "n'djamena", "ndjamena"],
+    "RCA": ["centrafri", "bangui"],
+    "Maroc": ["maroc", "morocco", "casablanca", "rabat"],
+    "Tunisie": ["tunisie", "tunisia", "tunis "],
+    "Algérie": ["algérie", "algeria", "alger "],
+    "Ghana": ["ghana", "accra"],
+    "Nigeria": ["nigeria", "lagos", "abuja"],
+    "Rwanda": ["rwanda", "kigali"],
+    "Kenya": ["kenya", "nairobi"],
+    "France": ["paris ", "lyon ", "marseille"],
+}
+
+
+def pays_hors_cible(texte):
+    """Renvoie le nom du pays HORS cible nomme dans le texte, ou ''."""
+    t = " " + (texte or "").lower().replace("’", "'") + " "
+    for nom, variantes in PAYS_HORS_CIBLE.items():
+        if any(v in t for v in variantes):
+            return nom
+    return ""
+
+
+def appliquer_regle_pays(offres, pays_cibles):
+    """GARDE-FOU FINAL : garde une offre seulement si son texte confirme un pays cible.
+    Retourne (offres_gardees, journal)."""
+    gardees, journal = [], []
+    for o in offres:
+        texte = " ".join([o.get("titre", ""), o.get("ville", ""), o.get("organisation", ""),
+                          (o.get("description") or "")[:3000]])
+        cible = detecter_pays(texte, pays_cibles)
+        autre = pays_hors_cible(texte)
+        if autre and not cible:
+            journal.append("jeté « %s » : %s (hors cible), pays annoncé par la source = %s"
+                           % (o.get("titre", "")[:60], autre, o.get("pays", "")))
+            continue
+        if cible:
+            o["pays"] = cible          # le texte fait foi, pas la source
+        elif o.get("pays") not in (pays_cibles or []):
+            # ni pays cible dans le texte, ni pays cible annoncé : hors périmètre
+            journal.append("jeté « %s » : pays « %s » hors cible et aucun pays cible dans le texte"
+                           % (o.get("titre", "")[:60], o.get("pays", "")))
+            continue
+        # sinon : la source annonce un pays cible et le texte ne contredit rien -> on garde
+        gardees.append(o)
+    return gardees, journal
 
 
 def detecter_type(titre, defaut="emploi"):
@@ -1701,29 +1923,41 @@ def trier_candidats(candidats, confiance, pays_cibles, mock_pages=None):
                 titre = re.sub(r"^(alerte google|google alerte?)\s*[:\-]\s*", "",
                                c.get("sujet", ""), flags=re.I).strip()
             texte = nettoyer_html(page or "")
-            pays = detecter_pays(" ".join([c.get("sujet", ""), titre, texte[:4000]]), pays_cibles)
+            texte_relais = c.get("texte_relais") or ""   # texte de l'article du relais (contexte)
+            pays = detecter_pays(" ".join([c.get("sujet", ""), titre, texte[:4000], texte_relais[:3000]]), pays_cibles)
+            if pays_hors_cible(" ".join([c.get("sujet", ""), titre, texte_relais[:3000]])) and not pays:
+                verdicts.append("🟡 %s : l'annonce vise un pays hors cible — non publiée" % dom)
+                continue
             if not pays or not titre:
                 verdicts.append("🟡 %s officiel, mais titre/pays cible non détectés sur la page — à confirmer" % dom)
                 continue
-            expire = date_limite_texte(titre + " " + texte) or fen
+            expire = date_limite_texte(titre + " " + texte) or date_limite_texte(texte_relais) \
+                or c.get("expire") or fen
             if not non_expiree(expire):
                 verdicts.append("🟡 %s : la date limite trouvée est déjà passée" % dom)
                 continue
             # e-mail de candidature accepte UNIQUEMENT s'il est sur un domaine de confiance
             mode, valeur = "lien", lien
-            for em in re.findall(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}", texte[:6000]):
+            for em in re.findall(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}", texte[:6000]) \
+                    + list(c.get("emails") or []):
                 dm = em.split("@")[1].lower()
                 if verifier_domaine(dm, confiance)[0] == "ok":
                     mode, valeur = "email", em
                     break
-            desc = (texte[:2500] + "…") if len(texte) > 2500 else (
-                texte or "Offre publiée sur le site officiel.")
-            organisation = (confiance.get(officiel, "") or "").split("—")[0].strip()[:90]
+            # la page officielle fait foi ; si elle est trop courte (portail ATS), le texte
+            # de l'article relais sert de secours — mais le LIEN reste la page officielle
+            base = texte if len(texte) >= 300 else (texte_relais or texte)
+            desc = (base[:2500] + "…") if len(base) > 2500 else (
+                base or "Offre publiée sur le site officiel.")
+            organisation = (confiance.get(officiel, "") or "").split("—")[0].strip()[:90] \
+                or (c.get("organisation") or "")[:90]
             o = _offre({"domaine": dom}, id_stable("veille", lien),
-                       detecter_type(titre, "emploi"), titre[:140], organisation,
+                       detecter_type(titre, c.get("type") or "emploi"), titre[:140], organisation,
                        pays, "", "", desc, lien, c.get("recu_le", today()), expire)
             o["comment_postuler"] = {"mode": mode, "valeur": valeur}
             o["ajoute_par"] = "veille-auto"
+            if c.get("lien_relais"):
+                o["lien_relais"] = c["lien_relais"]   # memoire du relais, jamais affiche en officiel
             offres_auto.append(o)
             publie = True
             break  # un lien officiel publié suffit pour ce candidat
@@ -1805,14 +2039,15 @@ def executer(config, mock=None):
                       % (src["id"], len(cand)), file=sys.stderr)
                 continue
             offres = lire_source(src, pays_cibles, mock)
-            # Option 1 : pour un RELAIS, retrouver le lien officiel dans chaque article
-            if src.get("relais") and not mock and confiance_glob:
-                for o in offres[: int(src.get("max_officiel", 15))]:
-                    u2, d2 = trouver_lien_officiel(o.get("source_url", ""), src.get("domaine", ""), confiance_glob)
-                    if u2:
-                        o["lien_relais"] = o.get("source_url")
-                        o["source_url"] = u2
-                        o["source_domaine"] = d2
+            # RÈGLE FIXE (voir DOMAINES_RELAIS) : une offre lue sur un RELAIS n'est JAMAIS
+            # publiee telle quelle. Elle devient un candidat ; le trieur ira lire la page
+            # officielle de l'organisme et publiera depuis cette page, ou laissera a valider.
+            if (src.get("relais") or est_relais(src.get("domaine", ""))) and not mock:
+                cand = [offre_vers_candidat(o, src.get("domaine", ""), confiance_glob) for o in offres]
+                a_valider += cand
+                print("  · %s : %d offre(s) de RELAIS -> candidats (publication uniquement depuis la source officielle)"
+                      % (src["id"], len(cand)), file=sys.stderr)
+                continue
             for o in offres:
                 o["_src"] = src["id"]   # pour le bilan par source (retiré avant écriture)
             toutes += offres
@@ -1820,6 +2055,15 @@ def executer(config, mock=None):
         except Exception as e:
             # une source en panne ne casse pas tout le moteur
             print("  ! source %s en erreur: %s" % (src.get("id"), e), file=sys.stderr)
+    # GARDE-FOU 1 (règle relais) : quelle que soit la source (sites suivis depuis l'admin,
+    # veille, manuelles…), une offre qui pointe vers un RELAIS n'est jamais publiee telle
+    # quelle -> elle devient un candidat, publie uniquement depuis sa page officielle.
+    if not mock:
+        toutes, cands_relais = appliquer_regle_relais(toutes, config.get("sources", []), confiance_glob)
+        if cands_relais:
+            a_valider += cands_relais
+            print("  · garde-fou relais : %d offre(s) retirée(s) de la publication -> candidats"
+                  % len(cands_relais), file=sys.stderr)
     # tri automatique des candidats de veille : domaine officiel -> publie ;
     # sosie -> alerte ; inconnu -> reste a valider (une validation humaine par domaine)
     if a_valider:
@@ -1831,6 +2075,11 @@ def executer(config, mock=None):
                 print("  · veille → %d offre(s) AUTO-validée(s) (domaine officiel confirmé)"
                       % len(autos), file=sys.stderr)
             toutes += autos
+    # GARDE-FOU 2 (règle pays) : le pays se lit dans le texte ; hors Cameroun / Sénégal /
+    # Côte d'Ivoire (ex. Ouagadougou), l'offre est jetée même si la source disait « Cameroun ».
+    toutes, journal_pays = appliquer_regle_pays(toutes, pays_cibles)
+    for ligne in journal_pays:
+        print("  · garde-fou pays : %s" % ligne, file=sys.stderr)
     # dedup par id PUIS par (titre+organisation) — l'ordre des sources = priorite ;
     # PUIS par page officielle (meme lien d'offre) : la fiche la plus complete gagne
     vus_id, vus_cle, vus_url, uniques = set(), set(), {}, []
