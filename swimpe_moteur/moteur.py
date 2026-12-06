@@ -126,7 +126,8 @@ def trouver_lien_officiel(article_url, relais_domaine, confiance):
 # multi-offres, articles d'info) : jamais publiées — règle « non-offre ».
 RE_PAS_OFFRE = re.compile(
     r"^(revue de presse|commentaires? sur|informations? |annales? |my applications$)"
-    r"|grand r[ée]capitulatif|r[ée]capitulatif (du|des)|s[ée]lection des offres|à l[’']honneur",
+    r"|grand r[ée]capitulatif|r[ée]capitulatif (du|des)|s[ée]lection des offres|à l[’']honneur"
+    r"|à conna[îi]tre|comment r[ée]ussir|comment changer|comment postuler|salaire d[’']un|pourquoi, et comment|voici pourquoi",
     re.I)
 
 DOMAINES_RELAIS = {
