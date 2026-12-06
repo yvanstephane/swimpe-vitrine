@@ -1,0 +1,45 @@
+name: Diagnostic page relais
+
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: "URL de l'article à inspecter"
+        required: true
+      motifs:
+        description: "Mots à chercher (séparés par |)"
+        default: "beetween|category|Postuler|France|mailto|href=\"https://(?!concoursn)"
+
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Inspecter
+        env:
+          URL: ${{ github.event.inputs.url }}
+          MOTIFS: ${{ github.event.inputs.motifs }}
+        run: |
+          python3 - <<'PY'
+          import os, re, requests
+          url=os.environ["URL"]; motifs=os.environ["MOTIFS"]
+          for ua in ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36",
+                     "Mozilla/5.0 (compatible; SwimpeMoteur/1.0; +https://swimpe.com)"):
+              r=requests.get(url, timeout=30, headers={"User-Agent": ua, "Accept-Language": "fr-FR,fr;q=0.9"})
+              h=r.text or ""
+              print("=== UA:", ua[:40], "| statut", r.status_code, "|", len(h), "car. | final:", r.url)
+              print("  <title>:", re.search(r"<title>(.*?)</title>", h, re.S|re.I).group(1).strip()[:100] if re.search(r"<title>", h, re.I) else "?")
+              for m in motifs.split("|"):
+                  hits=[mm.start() for mm in re.finditer(m, h)]
+                  print("  %-45s %d occurrence(s)" % (m, len(hits)))
+                  for pos in hits[:3]:
+                      print("      …", re.sub(r"\s+"," ", h[max(0,pos-120):pos+160]).replace("\n"," "))
+              # liens sortants (hors concoursn) présents dans le HTML brut
+              liens=sorted(set(re.findall(r'href="(https?://(?!(?:www\.)?concoursn\.com)[^"]+)"', h)))
+              print("  liens sortants (%d) :" % len(liens)); [print("     ", l[:120]) for l in liens[:25]]
+          PY
