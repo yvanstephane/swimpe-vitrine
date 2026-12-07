@@ -124,7 +124,9 @@
         return avant + c[0] + "\n" + c[1] + (fin === ":" ? " :" : "") + "\n" + (c[2] ? c[2] + fin : "");
       });
       // 6. titres de sections connus (les LIBRES partout, les STRICTS seulement après une fin de phrase)
-      t = t.replace(RE_SECTION_PLAT, function (m, avant, titre, apres) {
+      t = t.replace(RE_SECTION_PLAT, function (m, avant, titre, apres, offset, tout) {
+      // « Candidature : sur la page… » (suite en minuscules) est une phrase, pas un titre de section
+      if (/:/.test(apres) && /[a-zà-ÿ]/.test(tout.charAt(offset + m.length))) return m;
         if (!majuscule(titre.charAt(0))) return m;
         if (!RE_LIBRE_EXACT.test(titre) && !/^[.!?:…»)]$/.test(avant)) return m;
         return avant + "\n" + titre + (/:/.test(apres) ? " :\n" : "\n");
