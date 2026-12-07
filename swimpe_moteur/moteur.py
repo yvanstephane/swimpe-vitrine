@@ -671,11 +671,26 @@ def id_stable(prefixe, lien):
 
 
 def nettoyer_html(s):
+    """HTML -> texte lisible EN GARDANT LA STRUCTURE : paragraphes, titres et listes deviennent
+    des sauts de ligne (les <li> des puces « • »). L'app et la vitrine s'appuient dessus pour
+    afficher une offre propre (sections, listes) au lieu d'un bloc à plat."""
     if not s:
         return ""
+    if "<" not in s:
+        return re.sub(r"[ \t]+", " ", htmllib.unescape(s)).strip()
+    s = re.sub(r"(?is)<(script|style|noscript|svg|iframe)[^>]*>.*?</\1>", " ", s)
+    s = re.sub(r"(?i)<br\s*/?>", "\n", s)
+    s = re.sub(r"(?i)<li[^>]*>", "\n• ", s)
+    s = re.sub(r"(?i)</(p|div|li|ul|ol|tr|section|article|blockquote|dd|dt|td|th)\s*>", "\n", s)
+    s = re.sub(r"(?i)</?h[1-6][^>]*>", "\n", s)
+    s = re.sub(r"(?i)<(p|div|ul|ol|table|section|article|blockquote)[^>]*>", "\n", s)
     s = re.sub(r"<[^>]+>", " ", s)
-    s = htmllib.unescape(s)
-    return re.sub(r"\s+", " ", s).strip()
+    s = htmllib.unescape(s).replace("\xa0", " ")
+    s = re.sub(r"[ \t\r\f\v]+", " ", s)
+    s = re.sub(r" *\n *", "\n", s)
+    s = re.sub(r"\n{3,}", "\n\n", s)
+    s = re.sub(r"\n+(• )", r"\n\1", s)  # les puces se suivent sans ligne vide
+    return s.strip()
 
 
 def texte_pdf(url, source):
