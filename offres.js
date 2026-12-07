@@ -295,7 +295,9 @@
     if (o.publie_le) tags.appendChild(tag("Publié le " + dateFr(o.publie_le)));
     if (o.expire_le) tags.appendChild(tag("Expire le " + dateFr(o.expire_le)));
     d.appendChild(tags);
-    var desc = el("p", "of-desc"); desc.textContent = o.description; d.appendChild(desc);
+    // Description mise en forme (faits clés, sections, puces) ; repli sur le texte brut si le module manque.
+    if (window.SwimpeDesc) { var bloc = el("div", "of-desc"); bloc.appendChild(window.SwimpeDesc.rendre(o.description)); d.appendChild(bloc); }
+    else { var desc = el("p", "of-desc"); desc.textContent = o.description; d.appendChild(desc); }
     if (Array.isArray(o.pieces_a_fournir) && o.pieces_a_fournir.length) d.appendChild(blocPieces(o));
     var al = el("div", "of-alerte");
     var txtAlerte = o.type === "concours"

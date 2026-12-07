@@ -139,6 +139,16 @@ a.of-pill{display:inline-block;text-decoration:none}
 .of-tags{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
 .of-tag{font-family:var(--mono);font-size:11px;padding:5px 11px;border-radius:3px;background:var(--papier-2);color:var(--encre-2);border:1px solid var(--filet)}
 .of-desc{font-size:15px;line-height:1.65;margin:0 0 18px}
+.of-faits{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px 18px;background:var(--papier-2);border:1px solid var(--filet);border-radius:4px;padding:14px 16px;margin:0 0 20px}
+.of-faits dt{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muet);margin-bottom:2px}
+.of-faits dd{margin:0;font-size:14.5px;font-weight:700;color:var(--encre);overflow-wrap:anywhere}
+.of-faits>div{min-width:0}
+.of-corps h3{font-family:var(--mono);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--sceau);font-weight:700;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--filet)}
+.of-corps h3:first-child{margin-top:4px}
+.of-corps p{margin:0 0 12px}
+.of-corps ul{margin:0 0 14px;padding-left:0;list-style:none}
+.of-corps li{position:relative;padding-left:18px;margin-bottom:6px}
+.of-corps li::before{content:"";position:absolute;left:2px;top:.62em;width:7px;height:7px;border-radius:50%;background:var(--sceau)}
 .of-prep{background:var(--papier-2);border:1px solid var(--filet);border-radius:4px;padding:16px 18px;margin-bottom:18px}
 .of-prep h4{font-family:var(--serif);font-weight:800;font-size:15.5px;margin-bottom:4px}
 .of-prep .cpt{font-family:var(--mono);font-size:11px;color:var(--muet);margin-bottom:12px}
@@ -248,6 +258,7 @@ footer .fin{border-top:1px solid #3A4E6B;margin-top:28px;padding-top:16px;displa
   </div>
 </footer>
 
+<script src="description.js"></script>
 <script src="offres.js"></script>
 </body>
 </html>
