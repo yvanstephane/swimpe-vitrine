@@ -1408,11 +1408,14 @@ def fetch_workday(source, _mock=None):
     # Workday CXS : limite MAX 20 par requete -> on pagine jusqu'a limite_totale
     cap = min(int(source.get("limite_api", 20)), 20)
     total = int(source.get("limite_totale", 60))
+    import time as _time
     recherches = source.get("recherches") or [source.get("recherche", "")]
+    pause = float(source.get("pause", 3.0))  # Workday renvoie 429 si l'on enchaîne trop vite
     posts, vus = [], set()
     for recherche in recherches:  # une recherche par pays pour les portails mondiaux (PAM, HCR…)
         offset = 0
         while offset < total:
+            _time.sleep(pause)
             corps = {"limit": cap, "offset": offset, "searchText": recherche, "appliedFacets": {}}
             r = requests.post(url, json=corps, timeout=int(source.get("timeout", 30)),
                               headers={**UA, "Accept": "application/json",
@@ -2744,6 +2747,10 @@ def executer(config, mock=None):
             if len(o.get("description") or "") > len(uniques[i].get("description") or "") + 200:
                 journal_liens.append("remplacé « %s » (%s) par « %s » (%s), fiche plus complète"
                                      % (uniques[i]["titre"][:40], uniques[i]["id"], o["titre"][:40], o["id"]))
+                # On garde le titre le plus propre : celui du connecteur dédié (sans « Détails du poste | X »)
+                t_avant, t_apres = uniques[i].get("titre", ""), o.get("titre", "")
+                if t_avant and (" | " in t_apres or "Détails du poste" in t_apres or len(t_apres) > len(t_avant) + 15):
+                    o = dict(o, titre=t_avant)
                 uniques[i] = o
             else:
                 journal_liens.append("gardé « %s » (%s), doublon de lien : %s"

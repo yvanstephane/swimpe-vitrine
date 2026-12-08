@@ -674,14 +674,12 @@
       "recherches": [
         "Cameroon",
         "Senegal",
-        "Côte d'Ivoire",
-        "Yaoundé",
-        "Dakar",
-        "Abidjan"
+        "Côte d'Ivoire"
       ],
       "fenetre_jours": 21,
       "limite": 30,
-      "_note": "Ajouté le 08/12/2026. Une recherche par pays/capitale ; le pays est relu dans le lieu."
+      "_note": "Ajouté le 08/12/2026. Une recherche par pays/capitale ; le pays est relu dans le lieu.",
+      "limite_totale": 40
     },
     {
       "id": "unhcr_workday",
@@ -695,14 +693,12 @@
       "recherches": [
         "Cameroon",
         "Senegal",
-        "Côte d'Ivoire",
-        "Yaoundé",
-        "Dakar",
-        "Abidjan"
+        "Côte d'Ivoire"
       ],
       "fenetre_jours": 21,
       "limite": 30,
-      "_note": "Ajouté le 08/12/2026. Une recherche par pays/capitale ; le pays est relu dans le lieu."
+      "_note": "Ajouté le 08/12/2026. Une recherche par pays/capitale ; le pays est relu dans le lieu.",
+      "limite_totale": 40
     }
   ]
 }
