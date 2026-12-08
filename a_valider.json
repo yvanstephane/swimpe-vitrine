@@ -162,32 +162,20 @@
       "sujet": "Travailler au Luxembourg quand on vit en Afrique : ce qui est vraiment possible",
       "expediteur": "relais cameroondesks.com",
       "recu_le": "2026-12-08",
-      "liens": [
-        {
-          "lien": "https://guichet.public.lu/fr/citoyens/immigration/vivre/non-luxembourg/immigration/pays-tiers/salarie/salarie-pays-tiers.html",
-          "domaine": "guichet.public.lu"
-        },
-        {
-          "lien": "https://cutt.ly/ryFKfcGc",
-          "domaine": "cutt.ly"
-        }
-      ],
+      "liens": [],
       "emails": [],
       "pays": "Cameroun",
       "expire": "2026-12-22",
       "type": "emploi",
       "organisation": "",
       "lien_relais": "https://www.cameroondesks.com/2026/12/travailler-au-luxembourg-quand-on-vit-en-afrique-fre.html",
-      "etiquettes": [
-        "epreuves concours"
-      ],
+      "etiquettes": [],
       "id_origine": "cameroondesks_rss-56a04e7865",
       "texte_relais": "Chaque semaine, des abonnés nous écrivent en privé avec la même question : comment partir travailler au Luxembourg ? Nous avons vérifié les règles officielles et lu ce qui circule sur Facebook à ce sujet. Voici ce qui est vrai, sans rien enjoliver.\n\nLe Luxembourg paie bien, mais il laisse entrer peu de monde\n\nLe salaire minimum y est de 2 771,33 euros brut par mois. C'est ce chiffre qui fait rêver.\n\nVoici l'autre chiffre, dont personne ne parle : en 2024, le pays a délivré 9 251 premiers titres de séjour à des non-Européens. Ce total couvre le monde entier et tous les motifs : travail, études, famille. La porte existe, mais elle est étroite.\n\nSans contrat signé, il n'y a pas de visa\n\nSous les publications Facebook sur le Luxembourg, une question revient sans cesse : peut-on entrer avec un visa touriste, puis chercher du travail sur place ?\n\nLa réponse est non. Une demande déposée une fois sur le territoire est déclarée irrecevable. Il n'existe pas non plus de visa pour venir chercher un emploi.\n\nTout commence par un contrat de travail, signé par vous et par un employeur installé au Luxembourg, avant votre départ. Sans ce contrat, aucun dossier ne peut être déposé.\n\nPourquoi un patron luxembourgeois vous choisirait, vous\n\nC'est la question à vous poser avant de dépenser le moindre franc.\n\nAvant de recruter hors d'Europe, l'employeur doit déclarer son poste à l'ADEM, l'agence nationale pour l'emploi. Il doit ensuite chercher un candidat sur place pendant trois semaines. C'est seulement s'il ne trouve personne qu'il reçoit le certificat qui l'autorise à vous recruter.\n\nEt sur place, la concurrence est forte : plus de 210 000 travailleurs viennent chaque jour de France, de Belgique et d'Allemagne. Un patron ne fera donc cette démarche pour vous que si votre profil est difficile à trouver chez lui.\n\nLes profils qui ont une vraie chance\n\nChaque année, l'ADEM publie la liste des métiers « très en pénurie ». Celle de 2026 en compte 20. Pour ces métiers, l'employeur reçoit son certificat en cinq jours ouvrables. Sont concernés :\n• les infirmiers et les aides-soignants ;\n• les informaticiens : développement, administration des systèmes, support technique ;\n• les techniciens de maintenance industrielle, les mécaniciens industriels et les carrossiers ;\n• les couvreurs ;\n• les éducateurs de la petite enfance et les travailleurs sociaux ;\n• les profils de la banque et de la finance : analyse de crédit, comptabilité, audit ;\n• les ingénieurs en recherche et en qualité in…",
       "statut": "a_valider",
       "_rappel": "Offre lue sur un RELAIS. Règle : on publie uniquement depuis la page officielle de l'organisme. Si un domaine ci-dessus est bien officiel, l'ajouter à domaines_confiance.json : la suite devient automatique.",
       "diagnostic": [
-        "🟡 domaine inconnu : guichet.public.lu — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-        "🟡 domaine inconnu : cutt.ly — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+        "aucun lien exploitable"
       ]
     },
     {
@@ -1095,6 +1083,22 @@
       ]
     },
     {
+      "sujet": "Man Utd : un nouveau coup dur pour Yoro ? - Maxifoot",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-08",
+      "liens": [
+        {
+          "lien": "https://m.maxifoot.fr/man-utd/un-nouveau-coup-dur-pour-yoro-foot-469179.htm",
+          "domaine": "m.maxifoot.fr"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : m.maxifoot.fr — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
       "sujet": "« Je recrute » : le gagnant de « Top Chef » Quentin Mauro ouvre son premier restaurant ...",
       "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
       "recu_le": "2026-12-08",
@@ -1375,22 +1379,6 @@
       "liens": [
         {
           "lien": "https://x.com/EmploisCi/status/2130226019856433587",
-          "domaine": "x.com"
-        }
-      ],
-      "statut": "a_valider",
-      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
-      "diagnostic": [
-        "🟡 domaine inconnu : x.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
-      ]
-    },
-    {
-      "sujet": "SOCIETE DE NETWORKING DE SALARIES (SNS) RECRUTE – TECHNICIEN GENIE CIVIL (H/F) - X",
-      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
-      "recu_le": "2026-12-08",
-      "liens": [
-        {
-          "lien": "https://x.com/EmploisCi/status/2130219709261844629",
           "domaine": "x.com"
         }
       ],
@@ -2562,6 +2550,22 @@
       ]
     },
     {
+      "sujet": "Emplois au Cameroun | Emploi.cm",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-08",
+      "liens": [
+        {
+          "lien": "https://www.emploi.cm/recherche-jobs-cameroun?f[0]=im_field_offre_secteur:148&f[1]=im_field_offre_secteur:23&f[2]=im_field_offre_secteur:143&f[3]=im_field_offre_niveau_etude:52&f[4]=im_field_offre_secteur:117",
+          "domaine": "emploi.cm"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : emploi.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
       "sujet": "Législatives 2027 : candidat UFPC, Messanga Nyamding défie le RDPC dans le Nkam",
       "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
       "recu_le": "2026-12-08",
@@ -2594,19 +2598,19 @@
       ]
     },
     {
-      "sujet": "Cameroun : l'État réduit de moitié l'impôt de certaines start-ups technologiques pendant cinq ans",
+      "sujet": "Coopération militaire : Le Sénégal et le Maroc trouvent un terrain d'entente - SeneNews",
       "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
       "recu_le": "2026-12-08",
       "liens": [
         {
-          "lien": "https://ecomatin.net/cameroun-letat-reduit-de-moitie-limpot-de-certaines-start-ups-technologiques-pendant-cinq-ans",
-          "domaine": "ecomatin.net"
+          "lien": "https://www.senenews.com/actualites/cooperation-militaire-le-senegal-et-le-maroc-trouvent-un-terrain-dentente_608947.html",
+          "domaine": "senenews.com"
         }
       ],
       "statut": "a_valider",
       "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
       "diagnostic": [
-        "🟡 domaine inconnu : ecomatin.net — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+        "🟡 domaine inconnu : senenews.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
       ]
     },
     {
@@ -2623,6 +2627,22 @@
       "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
       "diagnostic": [
         "🟡 domaine inconnu : leconomiste.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "La Sonatel prend 35% de Comium Gambia | SenePlus",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-08",
+      "liens": [
+        {
+          "lien": "https://www.seneplus.com/article/la-sonatel-prend-35-de-comium-gambia",
+          "domaine": "seneplus.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : seneplus.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
       ]
     },
     {
@@ -2803,38 +2823,6 @@
       "alerte_arnaque_probable": true
     },
     {
-      "sujet": "`Recrutement Sénégal : Récapitulatif du 08 Décembre 2026` - Concoursn.com",
-      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
-      "recu_le": "2026-12-08",
-      "liens": [
-        {
-          "lien": "https://concoursn.com/recrutement-au-senegal-le-grand-recapitulatif-du-08-decembre-2026-22-opportunites-majeures-ouvertes/",
-          "domaine": "concoursn.com"
-        }
-      ],
-      "statut": "a_valider",
-      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
-      "diagnostic": [
-        "🟡 domaine inconnu : concoursn.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
-      ]
-    },
-    {
-      "sujet": "Momar Assane on X: \" JEUNES DU SÉNÉGAL , VOTRE EXPÉRIENCE COMPTE ! Vous ...",
-      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
-      "recu_le": "2026-12-08",
-      "liens": [
-        {
-          "lien": "https://x.com/Noo_IDcard/status/2130317915396124697",
-          "domaine": "x.com"
-        }
-      ],
-      "statut": "a_valider",
-      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
-      "diagnostic": [
-        "🟡 domaine inconnu : x.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
-      ]
-    },
-    {
       "sujet": "Recruter",
       "expediteur": "relais afriqueemplois.com",
       "recu_le": "2026-12-08",
@@ -2925,6 +2913,102 @@
         "⛔ étiquette « burkina faso » sur l'article du relais : hors pays cible"
       ],
       "hors_cible": true
+    },
+    {
+      "sujet": "Travailler au Luxembourg quand on vit en Afrique : ce qui est vraiment possible",
+      "expediteur": "relais cameroondesks.com",
+      "recu_le": "2026-12-08",
+      "liens": [
+        {
+          "lien": "https://guichet.public.lu/fr/citoyens/immigration/vivre/non-luxembourg/immigration/pays-tiers/salarie/salarie-pays-tiers.html",
+          "domaine": "guichet.public.lu"
+        },
+        {
+          "lien": "https://cutt.ly/ryFKfcGc",
+          "domaine": "cutt.ly"
+        }
+      ],
+      "emails": [],
+      "pays": "Cameroun",
+      "expire": "2026-12-22",
+      "type": "emploi",
+      "organisation": "",
+      "lien_relais": "https://www.cameroondesks.com/2026/12/travailler-au-luxembourg-quand-on-vit-en-afrique-fre.html",
+      "etiquettes": [
+        "epreuves concours"
+      ],
+      "id_origine": "cameroondesks_rss-56a04e7865",
+      "texte_relais": "Chaque semaine, des abonnés nous écrivent en privé avec la même question : comment partir travailler au Luxembourg ? Nous avons vérifié les règles officielles et lu ce qui circule sur Facebook à ce sujet. Voici ce qui est vrai, sans rien enjoliver.\n\nLe Luxembourg paie bien, mais il laisse entrer peu de monde\n\nLe salaire minimum y est de 2 771,33 euros brut par mois. C'est ce chiffre qui fait rêver.\n\nVoici l'autre chiffre, dont personne ne parle : en 2024, le pays a délivré 9 251 premiers titres de séjour à des non-Européens. Ce total couvre le monde entier et tous les motifs : travail, études, famille. La porte existe, mais elle est étroite.\n\nSans contrat signé, il n'y a pas de visa\n\nSous les publications Facebook sur le Luxembourg, une question revient sans cesse : peut-on entrer avec un visa touriste, puis chercher du travail sur place ?\n\nLa réponse est non. Une demande déposée une fois sur le territoire est déclarée irrecevable. Il n'existe pas non plus de visa pour venir chercher un emploi.\n\nTout commence par un contrat de travail, signé par vous et par un employeur installé au Luxembourg, avant votre départ. Sans ce contrat, aucun dossier ne peut être déposé.\n\nPourquoi un patron luxembourgeois vous choisirait, vous\n\nC'est la question à vous poser avant de dépenser le moindre franc.\n\nAvant de recruter hors d'Europe, l'employeur doit déclarer son poste à l'ADEM, l'agence nationale pour l'emploi. Il doit ensuite chercher un candidat sur place pendant trois semaines. C'est seulement s'il ne trouve personne qu'il reçoit le certificat qui l'autorise à vous recruter.\n\nEt sur place, la concurrence est forte : plus de 210 000 travailleurs viennent chaque jour de France, de Belgique et d'Allemagne. Un patron ne fera donc cette démarche pour vous que si votre profil est difficile à trouver chez lui.\n\nLes profils qui ont une vraie chance\n\nChaque année, l'ADEM publie la liste des métiers « très en pénurie ». Celle de 2026 en compte 20. Pour ces métiers, l'employeur reçoit son certificat en cinq jours ouvrables. Sont concernés :\n• les infirmiers et les aides-soignants ;\n• les informaticiens : développement, administration des systèmes, support technique ;\n• les techniciens de maintenance industrielle, les mécaniciens industriels et les carrossiers ;\n• les couvreurs ;\n• les éducateurs de la petite enfance et les travailleurs sociaux ;\n• les profils de la banque et de la finance : analyse de crédit, comptabilité, audit ;\n• les ingénieurs en recherche et en qualité in…",
+      "statut": "a_valider",
+      "_rappel": "Offre lue sur un RELAIS. Règle : on publie uniquement depuis la page officielle de l'organisme. Si un domaine ci-dessus est bien officiel, l'ajouter à domaines_confiance.json : la suite devient automatique.",
+      "diagnostic": [
+        "🟡 domaine inconnu : guichet.public.lu — à vérifier UNE fois puis ajouter à domaines_confiance.json",
+        "🟡 domaine inconnu : cutt.ly — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "SOCIETE DE NETWORKING DE SALARIES (SNS) RECRUTE – TECHNICIEN GENIE CIVIL (H/F) - X",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-08",
+      "liens": [
+        {
+          "lien": "https://x.com/EmploisCi/status/2130219709261844629",
+          "domaine": "x.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : x.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Cameroun : l'État réduit de moitié l'impôt de certaines start-ups technologiques pendant cinq ans",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-08",
+      "liens": [
+        {
+          "lien": "https://ecomatin.net/cameroun-letat-reduit-de-moitie-limpot-de-certaines-start-ups-technologiques-pendant-cinq-ans",
+          "domaine": "ecomatin.net"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : ecomatin.net — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "`Recrutement Sénégal : Récapitulatif du 08 Décembre 2026` - Concoursn.com",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-08",
+      "liens": [
+        {
+          "lien": "https://concoursn.com/recrutement-au-senegal-le-grand-recapitulatif-du-08-decembre-2026-22-opportunites-majeures-ouvertes/",
+          "domaine": "concoursn.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : concoursn.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Momar Assane on X: \" JEUNES DU SÉNÉGAL , VOTRE EXPÉRIENCE COMPTE ! Vous ...",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-08",
+      "liens": [
+        {
+          "lien": "https://x.com/Noo_IDcard/status/2130317915396124697",
+          "domaine": "x.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : x.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
     },
     {
       "sujet": "EXCLUSIF Niveau BEPC AVANSEIL recrute 50 commerciaux terrain à tricycle RECRUTEMENT DE CINQUANTE (50) COMMERCIAUX TERRAIN À TRICYCLE Le cabi",
