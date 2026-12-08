@@ -1576,11 +1576,15 @@ def map_successfactors(pages, source, pays_cibles=None):
             vus.add(lien)
             loc = tr.select_one(".jobLocation")
             lieu = re.sub(r"\s+", " ", loc.get_text(" ", strip=True)).strip() if loc else ""
-            # Pays : lu dans le lieu (puis le titre). Rien de connu -> on passe.
-            pays = detecter_pays(lieu + " " + titre, pays_cibles or [])
+            ligne = re.sub(r"\s+", " ", tr.get_text(" ", strip=True))
+            # Pays : lu dans le lieu, sinon dans le titre ou le reste de la ligne (portails sans
+            # colonne jobLocation, ex. Plan International). Rien de connu -> on passe.
+            pays = detecter_pays(" ".join([lieu, titre, ligne]), pays_cibles or [])
             if not pays:
                 continue
-            ligne = re.sub(r"\s+", " ", tr.get_text(" ", strip=True))
+            if not lieu:
+                mv = re.search(r"(Yaound[ée]|Douala|Garoua|Maroua|Bamenda|Buea|Bertoua|Dakar|Thi[èe]s|Saint-Louis|Ziguinchor|Abidjan|Bouak[ée]|Yamoussoukro|San[- ]P[ée]dro)", ligne, re.I)
+                lieu = mv.group(1) if mv else ""
             m = re.search(r"\b(\d{1,2})/(\d{1,2})/(\d{4})\b", ligne)  # colonne « date limite » J/M/AAAA
             expire = "%s-%02d-%02d" % (m.group(3), int(m.group(2)), int(m.group(1))) if m else ""
             desc = ("Offre publiée sur le portail officiel de recrutement de %s. "
