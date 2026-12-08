@@ -233,7 +233,7 @@
     },
     {
       "id": "worldvision_workday",
-      "actif": true,
+      "actif": false,
       "type": "workday_api",
       "domaine": "worldvision.wd1.myworkdayjobs.com",
       "libelle": "World Vision International — portail officiel Workday",
@@ -244,7 +244,7 @@
       "pays": "Sénégal",
       "fenetre_jours": 21,
       "limite": 20,
-      "_note": "API JSON publique des sites carrières Workday (recherche filtrée Sénégal — seul pays cible où WV opère)."
+      "_note": "API JSON publique des sites carrières Workday (recherche filtrée Sénégal — seul pays cible où WV opère). | 08/12/2026 : DÉSACTIVÉ — Workday répond 429 à toutes les requêtes venant des serveurs GitHub (depuis au moins le 3/12, World Vision compris). À lire depuis le Mac (ratissage usine, adresse résidentielle)."
     },
     {
       "id": "plan_international",
@@ -664,7 +664,7 @@
     },
     {
       "id": "wfp_workday",
-      "actif": true,
+      "actif": false,
       "type": "workday_api",
       "domaine": "wfp.wd3.myworkdayjobs.com",
       "libelle": "PAM / WFP — portail officiel Workday",
@@ -678,12 +678,12 @@
       ],
       "fenetre_jours": 21,
       "limite": 30,
-      "_note": "Ajouté le 08/12/2026. Une recherche par pays/capitale ; le pays est relu dans le lieu.",
+      "_note": "Ajouté le 08/12/2026. Une recherche par pays/capitale ; le pays est relu dans le lieu. | 08/12/2026 : DÉSACTIVÉ — Workday répond 429 à toutes les requêtes venant des serveurs GitHub (depuis au moins le 3/12, World Vision compris). À lire depuis le Mac (ratissage usine, adresse résidentielle).",
       "limite_totale": 40
     },
     {
       "id": "unhcr_workday",
-      "actif": true,
+      "actif": false,
       "type": "workday_api",
       "domaine": "unhcr.wd3.myworkdayjobs.com",
       "libelle": "HCR / UNHCR — portail officiel Workday",
@@ -697,7 +697,7 @@
       ],
       "fenetre_jours": 21,
       "limite": 30,
-      "_note": "Ajouté le 08/12/2026. Une recherche par pays/capitale ; le pays est relu dans le lieu.",
+      "_note": "Ajouté le 08/12/2026. Une recherche par pays/capitale ; le pays est relu dans le lieu. | 08/12/2026 : DÉSACTIVÉ — Workday répond 429 à toutes les requêtes venant des serveurs GitHub (depuis au moins le 3/12, World Vision compris). À lire depuis le Mac (ratissage usine, adresse résidentielle).",
       "limite_totale": 40
     }
   ]
