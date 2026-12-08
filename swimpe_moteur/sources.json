@@ -263,7 +263,7 @@
     },
     {
       "id": "cicr_careers",
-      "actif": false,
+      "actif": true,
       "type": "successfactors",
       "domaine": "careers.icrc.org",
       "libelle": "CICR — portail officiel (postes résidents, peu présents sur ReliefWeb)",
@@ -271,10 +271,11 @@
       "fenetre_jours": 21,
       "limite": 30,
       "timeout": 45,
-      "_note": "CICR — postes résidents (Yaoundé, Abidjan, Dakar), peu présents sur ReliefWeb. | 08/12/2026 : connecteur SuccessFactors (liste /search/ paginée + JSON-LD de la page offre). | 08/12/2026 : DÉSACTIVÉ — careers.icrc.org n’est plus un tableau SuccessFactors classique (page construite en JavaScript) ; à brancher via son API ou le ratissage Mac.",
+      "_note": "CICR — postes résidents (Yaoundé, Abidjan, Dakar). | 08/12/2026 : lu via sitemap.xml (la page de recherche est en JavaScript) ; ville dans l’adresse, dates et description dans la page.",
       "pages_max": 4,
-      "details_max": 20,
-      "organisation_defaut": "CICR"
+      "details_max": 15,
+      "organisation_defaut": "CICR",
+      "sitemap": true
     },
     {
       "id": "enabel_jobs",

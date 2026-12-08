@@ -1474,6 +1474,12 @@ def fetch_successfactors(source, _mock=None):
     if requests is None:
         raise RuntimeError("Le module 'requests' est requis.")
     base = source["url"].rstrip("/")
+    if source.get("sitemap"):
+        # Portail dont la page de recherche est construite en JavaScript (CICR) : on lit le
+        # sitemap.xml, qui liste toutes les offres /job/<Ville-(CODE)-Intitulé>/<id>/.
+        r = _get(base + "/sitemap.xml", source)
+        r.raise_for_status()
+        return {"sitemap": r.text}
     chemin = source.get("chemin_recherche", "/search/?q=&sortColumn=referencedate&sortDirection=desc&startrow=%d")
     pas = int(source.get("par_page", 25))
     pages = []
@@ -1548,7 +1554,71 @@ def _sf_detail(url, source):
     return desc, publie, expire, str(typ or "")
 
 
+def _sf_titre_page(html_src):
+    """Titre d'une page d'offre SuccessFactors : <h1 class=jobTitle>, sinon <title> sans « Job Details | X »."""
+    if BeautifulSoup is not None:
+        soup = BeautifulSoup(html_src, "html.parser")
+        h = soup.select_one("h1.jobTitle, .jobTitle h1, h1[itemprop='title'], span[itemprop='title']")
+        if h and h.get_text(strip=True):
+            return re.sub(r"\s+", " ", h.get_text(" ", strip=True))[:140]
+    m = re.search(r"<title>(.*?)</title>", html_src, re.S | re.I)
+    t = htmllib.unescape(m.group(1)).strip() if m else ""
+    t = re.sub(r"\s*(Job Details|Détails du poste|Détails de l'offre)\s*\|.*$", "", t, flags=re.I)
+    return re.sub(r"\s+", " ", t.split(" | ")[0])[:140]
+
+
+def map_successfactors_sitemap(xml_txt, source, pays_cibles=None):
+    """Offres SuccessFactors depuis le sitemap : ville lue dans l'adresse, le reste dans la page."""
+    from urllib.parse import unquote
+    fenetre = int(source.get("fenetre_jours", 21))
+    exp_def = (datetime.date.today() + datetime.timedelta(days=fenetre)).isoformat()
+    organisation = source.get("organisation_defaut", source.get("libelle", ""))
+    details_max = int(source.get("details_max", 20))
+    offres, lus = [], 0
+    for lien in sorted(set(re.findall(r"<loc>\s*(https?://[^<\s]+/job/[^<\s]+)\s*</loc>", xml_txt))):
+        slug = unquote(lien.split("/job/", 1)[1]).replace("-", " ")
+        pays = detecter_pays(slug, pays_cibles or [])
+        if not pays:
+            continue
+        if lus >= details_max:
+            break
+        lus += 1
+        try:
+            r = _get(lien, source)
+            r.raise_for_status()
+        except Exception:
+            continue
+        html_src = r.text
+        titre = _sf_titre_page(html_src)
+        if not titre:
+            continue
+        jp = _sf_jsonld(html_src) or _sf_microdonnees(html_src)
+        desc = nettoyer_html(jp.get("description", "")) if jp else ""
+        if not desc and BeautifulSoup is not None:
+            el = BeautifulSoup(html_src, "html.parser").select_one(".jobdescription, .job-description")
+            if el:
+                desc = nettoyer_html(str(el))
+        if not desc:
+            desc = ("Offre publiée sur le portail officiel de recrutement de %s. "
+                    "Détails et candidature sur la page officielle." % organisation)
+        desc = (desc[:3500] + "…") if len(desc) > 3500 else desc
+        publie = (_sf_date(jp.get("datePosted", "")) if jp else "") or today()
+        expire = (_sf_date(jp.get("validThrough", "")) if jp else "") or date_limite_texte(desc) or exp_def
+        if not non_expiree(expire):
+            continue
+        typ = str(jp.get("employmentType", "") if jp else "").lower()
+        type_o = "stage" if "intern" in typ else ("volontariat" if "volunt" in typ else detecter_type(titre, "emploi"))
+        ville = re.split(r"\s*\(", slug, 1)[0].strip()[:40]
+        offres.append(_offre(source, id_stable(source["id"], lien), type_o, titre, organisation,
+                             pays, ville, "", desc, lien, publie, expire))
+        if len(offres) >= int(source.get("limite", 30)):
+            break
+    return offres
+
+
 def map_successfactors(pages, source, pays_cibles=None):
+    if isinstance(pages, dict) and "sitemap" in pages:
+        return map_successfactors_sitemap(pages["sitemap"], source, pays_cibles)
     if BeautifulSoup is None:
         raise RuntimeError("Le module 'beautifulsoup4' est requis.")
     from urllib.parse import urljoin
