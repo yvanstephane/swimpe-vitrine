@@ -162,20 +162,32 @@
       "sujet": "Travailler au Luxembourg quand on vit en Afrique : ce qui est vraiment possible",
       "expediteur": "relais cameroondesks.com",
       "recu_le": "2026-12-08",
-      "liens": [],
+      "liens": [
+        {
+          "lien": "https://guichet.public.lu/fr/citoyens/immigration/vivre/non-luxembourg/immigration/pays-tiers/salarie/salarie-pays-tiers.html",
+          "domaine": "guichet.public.lu"
+        },
+        {
+          "lien": "https://cutt.ly/ryFKfcGc",
+          "domaine": "cutt.ly"
+        }
+      ],
       "emails": [],
       "pays": "Cameroun",
       "expire": "2026-12-22",
       "type": "emploi",
       "organisation": "",
       "lien_relais": "https://www.cameroondesks.com/2026/12/travailler-au-luxembourg-quand-on-vit-en-afrique-fre.html",
-      "etiquettes": [],
+      "etiquettes": [
+        "epreuves concours"
+      ],
       "id_origine": "cameroondesks_rss-56a04e7865",
       "texte_relais": "Chaque semaine, des abonnés nous écrivent en privé avec la même question : comment partir travailler au Luxembourg ? Nous avons vérifié les règles officielles et lu ce qui circule sur Facebook à ce sujet. Voici ce qui est vrai, sans rien enjoliver.\n\nLe Luxembourg paie bien, mais il laisse entrer peu de monde\n\nLe salaire minimum y est de 2 771,33 euros brut par mois. C'est ce chiffre qui fait rêver.\n\nVoici l'autre chiffre, dont personne ne parle : en 2024, le pays a délivré 9 251 premiers titres de séjour à des non-Européens. Ce total couvre le monde entier et tous les motifs : travail, études, famille. La porte existe, mais elle est étroite.\n\nSans contrat signé, il n'y a pas de visa\n\nSous les publications Facebook sur le Luxembourg, une question revient sans cesse : peut-on entrer avec un visa touriste, puis chercher du travail sur place ?\n\nLa réponse est non. Une demande déposée une fois sur le territoire est déclarée irrecevable. Il n'existe pas non plus de visa pour venir chercher un emploi.\n\nTout commence par un contrat de travail, signé par vous et par un employeur installé au Luxembourg, avant votre départ. Sans ce contrat, aucun dossier ne peut être déposé.\n\nPourquoi un patron luxembourgeois vous choisirait, vous\n\nC'est la question à vous poser avant de dépenser le moindre franc.\n\nAvant de recruter hors d'Europe, l'employeur doit déclarer son poste à l'ADEM, l'agence nationale pour l'emploi. Il doit ensuite chercher un candidat sur place pendant trois semaines. C'est seulement s'il ne trouve personne qu'il reçoit le certificat qui l'autorise à vous recruter.\n\nEt sur place, la concurrence est forte : plus de 210 000 travailleurs viennent chaque jour de France, de Belgique et d'Allemagne. Un patron ne fera donc cette démarche pour vous que si votre profil est difficile à trouver chez lui.\n\nLes profils qui ont une vraie chance\n\nChaque année, l'ADEM publie la liste des métiers « très en pénurie ». Celle de 2026 en compte 20. Pour ces métiers, l'employeur reçoit son certificat en cinq jours ouvrables. Sont concernés :\n• les infirmiers et les aides-soignants ;\n• les informaticiens : développement, administration des systèmes, support technique ;\n• les techniciens de maintenance industrielle, les mécaniciens industriels et les carrossiers ;\n• les couvreurs ;\n• les éducateurs de la petite enfance et les travailleurs sociaux ;\n• les profils de la banque et de la finance : analyse de crédit, comptabilité, audit ;\n• les ingénieurs en recherche et en qualité in…",
       "statut": "a_valider",
       "_rappel": "Offre lue sur un RELAIS. Règle : on publie uniquement depuis la page officielle de l'organisme. Si un domaine ci-dessus est bien officiel, l'ajouter à domaines_confiance.json : la suite devient automatique.",
       "diagnostic": [
-        "aucun lien exploitable"
+        "🟡 domaine inconnu : guichet.public.lu — à vérifier UNE fois puis ajouter à domaines_confiance.json",
+        "🟡 domaine inconnu : cutt.ly — à vérifier UNE fois puis ajouter à domaines_confiance.json"
       ]
     },
     {
@@ -1179,6 +1191,23 @@
       ]
     },
     {
+      "sujet": "Offre d'emploi mécanicien CDI à Abidjan avec 4 postes disponibles - Facebook",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-08",
+      "liens": [
+        {
+          "lien": "https://www.facebook.com/61561171958282/posts/mécaniciencatégorie-agent-de-maitrisecontrat-cdinombre-de-poste-04localisation-a/122289119894372398/",
+          "domaine": "facebook.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🔴 facebook.com ressemble au domaine officiel facebook.com/business/learn — sosie probable, NE PAS diffuser"
+      ],
+      "alerte_arnaque_probable": true
+    },
+    {
       "sujet": "Manchester United recrute chez un rival de Premier League un septième ancien de ... - Goal.com",
       "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
       "recu_le": "2026-12-08",
@@ -1325,6 +1354,22 @@
       ]
     },
     {
+      "sujet": "Offre d'emploi : Gestionnaire des ressources humaines – SANNZONE, Abidjan",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-08",
+      "liens": [
+        {
+          "lien": "https://sannzone.com/emploi.php?id=79",
+          "domaine": "sannzone.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : sannzone.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
       "sujet": "La banque Syz recrute Patrizia Colombini Schaad | agefi.com",
       "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
       "recu_le": "2026-12-08",
@@ -1370,38 +1415,6 @@
       "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
       "diagnostic": [
         "🟡 domaine inconnu : liberation.fr — à vérifier UNE fois puis ajouter à domaines_confiance.json"
-      ]
-    },
-    {
-      "sujet": "EmploisCI on X: \" OFFRE D'EMPLOI – ASSISTANTE PERSONNELLE (H/F) | ABIDJAN ...",
-      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
-      "recu_le": "2026-12-08",
-      "liens": [
-        {
-          "lien": "https://x.com/EmploisCi/status/2130226019856433587",
-          "domaine": "x.com"
-        }
-      ],
-      "statut": "a_valider",
-      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
-      "diagnostic": [
-        "🟡 domaine inconnu : x.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
-      ]
-    },
-    {
-      "sujet": "EmploisCI on X: \" GOLDEN ASSURANCES RECRUTE – GESTIONNAIRE SANTÉ (H/F)",
-      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
-      "recu_le": "2026-12-08",
-      "liens": [
-        {
-          "lien": "https://x.com/EmploisCi/status/2130232295193764281",
-          "domaine": "x.com"
-        }
-      ],
-      "statut": "a_valider",
-      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
-      "diagnostic": [
-        "🟡 domaine inconnu : x.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
       ]
     },
     {
@@ -1714,6 +1727,38 @@
       ]
     },
     {
+      "sujet": "COFINA Togo recrute - 08 décembre 2026 - YOP L-FRII",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-08",
+      "liens": [
+        {
+          "lien": "https://yop.l-frii.com/cofina-togo-recrute-08-decembre-2026/",
+          "domaine": "yop.l-frii.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : yop.l-frii.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Recrutement à l'ONG humanitaire World Vision international (WVI) – 08 décembre 2026",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-08",
+      "liens": [
+        {
+          "lien": "https://yop.l-frii.com/recrutement-a-long-humanitaire-world-vision-international-wvi-08-decembre-2026/",
+          "domaine": "yop.l-frii.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : yop.l-frii.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
       "sujet": "Recrutement des Volontaires dans les agences onusiennes PNUD et OIM - 08 Décembre 2026",
       "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
       "recu_le": "2026-12-08",
@@ -1794,6 +1839,22 @@
       ]
     },
     {
+      "sujet": "Bénin : 32 367 enseignants concernés par le recrutement sur titre - 24heureinfo",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-08",
+      "liens": [
+        {
+          "lien": "https://24heureinfo.com/afrique/benin-32367-ame-recrutement-sur-titre-2033/",
+          "domaine": "24heureinfo.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : 24heureinfo.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
       "sujet": "Dakar Dem Dikk annonce 17 promotions d'agents handicapés dès février 2027",
       "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
       "recu_le": "2026-12-08",
@@ -1807,6 +1868,22 @@
       "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
       "diagnostic": [
         "🟡 domaine inconnu : senego.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Le site du BLAYAIS choisi pour accueillir deux réacteurs EPR2 - 08/12/2026 | Groupe EDF",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-08",
+      "liens": [
+        {
+          "lien": "https://www.edf.fr/le-site-du-blayais-choisi-pour-accueillir-deux-reacteurs-epr2",
+          "domaine": "edf.fr"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : edf.fr — à vérifier UNE fois puis ajouter à domaines_confiance.json"
       ]
     },
     {
@@ -1970,68 +2047,19 @@
       ]
     },
     {
-      "sujet": "Téranga Semences recrute un Caissière - Emploi Dakar",
+      "sujet": "Mort au travail chez Paprec : peine de prison requise contre le directeur du centre de tri",
       "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
       "recu_le": "2026-12-08",
       "liens": [
         {
-          "lien": "https://www.emploidakar.com/offre-demploi/teranga-semences-thies-senegal-cdd-caissiere/",
-          "domaine": "emploidakar.com"
+          "lien": "https://information.tv5monde.com/societe/mort-au-travail-chez-paprec-peine-de-prison-requise-contre-le-directeur-du-centre-de-tri-2848288",
+          "domaine": "information.tv5monde.com"
         }
       ],
       "statut": "a_valider",
       "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
       "diagnostic": [
-        "🟡 domaine inconnu : emploidakar.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
-      ]
-    },
-    {
-      "sujet": "ITM Sénégal recrute – Disponibilité immédiate Dans le cadre d'une mission de ... - Facebook",
-      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
-      "recu_le": "2026-12-08",
-      "liens": [
-        {
-          "lien": "https://www.facebook.com/groups/afterpro/posts/29943668728561791/",
-          "domaine": "facebook.com"
-        }
-      ],
-      "statut": "a_valider",
-      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
-      "diagnostic": [
-        "🔴 facebook.com ressemble au domaine officiel facebook.com/business/learn — sosie probable, NE PAS diffuser"
-      ],
-      "alerte_arnaque_probable": true
-    },
-    {
-      "sujet": "Employé.e polyvalent.e en pizzeria cfa15937 - Saint-Louis - Offre d'emploi Décembre 2026",
-      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
-      "recu_le": "2026-12-08",
-      "liens": [
-        {
-          "lien": "https://www.jobijoba.com/fr/annonce/54/386896c2d81ae40d14d45f4e9cc887f9",
-          "domaine": "jobijoba.com"
-        }
-      ],
-      "statut": "a_valider",
-      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
-      "diagnostic": [
-        "🟡 domaine inconnu : jobijoba.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
-      ]
-    },
-    {
-      "sujet": "Réinstallation et résilience urbaine : les équipes du PRUBA et du PILIER en voyage d ...",
-      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
-      "recu_le": "2026-12-08",
-      "liens": [
-        {
-          "lien": "https://www.seneweb.com/fr/news/Actualites/reinstallation-et-resilience-urbaine-les-equipes-du-pruba-et-du-pilier-en-voyage-detudes-au-senegal_n_999005882.html",
-          "domaine": "seneweb.com"
-        }
-      ],
-      "statut": "a_valider",
-      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
-      "diagnostic": [
-        "🟡 domaine inconnu : seneweb.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+        "🟡 domaine inconnu : information.tv5monde.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
       ]
     },
     {
@@ -2048,6 +2076,22 @@
       "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
       "diagnostic": [
         "🟡 domaine inconnu : x.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Communication et audiovisuel au service de la Grande Côte d'Ivoire - RTI info",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-08",
+      "liens": [
+        {
+          "lien": "https://rti.info/article-avec-video/communication-et-audiovisuel-au-service-de-la-grande-cote-divoire/",
+          "domaine": "rti.info"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : rti.info — à vérifier UNE fois puis ajouter à domaines_confiance.json"
       ]
     },
     {
@@ -2293,51 +2337,19 @@
       ]
     },
     {
-      "sujet": "In 2026, Francophone African startups embraced debt - TechCabal",
+      "sujet": "94 partis politiques enregistrés pour les municipales, 84 pour les législatives de février 2027",
       "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
       "recu_le": "2026-12-08",
       "liens": [
         {
-          "lien": "https://techcabal.com/2026/12/08/african-startup-funding-2026-francophone-africa/",
-          "domaine": "techcabal.com"
+          "lien": "https://fr.news.yahoo.com/cameroun-94-partis-politiques-enregistrés-203142765.html",
+          "domaine": "fr.news.yahoo.com"
         }
       ],
       "statut": "a_valider",
       "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
       "diagnostic": [
-        "🟡 domaine inconnu : techcabal.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
-      ]
-    },
-    {
-      "sujet": "STAGE - Assistant chargé des essais en matière organique et biostimulation (H/F)",
-      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
-      "recu_le": "2026-12-08",
-      "liens": [
-        {
-          "lien": "https://www.jobteaser.com/fr/job-offers/c29ea431-5a00-4934-874d-87300cde9267-gbh-stage-assistant-charge-des-essais-en-matiere-organique-et-biostimulation-h-f",
-          "domaine": "jobteaser.com"
-        }
-      ],
-      "statut": "a_valider",
-      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
-      "diagnostic": [
-        "🟡 domaine inconnu : jobteaser.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
-      ]
-    },
-    {
-      "sujet": "Transport aérien : résultats mitigés pour le marché africain en 2027 - Africanews",
-      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
-      "recu_le": "2026-12-08",
-      "liens": [
-        {
-          "lien": "https://fr.africanews.com/2026/12/08/transport-aerien-resultats-mitiges-pour-le-marche-africain-en-2027/",
-          "domaine": "fr.africanews.com"
-        }
-      ],
-      "statut": "a_valider",
-      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
-      "diagnostic": [
-        "🟡 domaine inconnu : fr.africanews.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+        "🟡 domaine inconnu : fr.news.yahoo.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
       ]
     },
     {
@@ -2582,22 +2594,6 @@
       ]
     },
     {
-      "sujet": "Cameroun : Double scrutin du 7 février, ELECAM publie les listes officielles, 77 listes ... - Koaci",
-      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
-      "recu_le": "2026-12-08",
-      "liens": [
-        {
-          "lien": "https://www.koaci.com/article/2026/12/08/afrique/politique/cameroun-double-scrutin-du-7-fevrier-elecam-publie-les-listes-officielles-77-listes-rejetees-aux-legislatives-216-aux-municipales-corps-electoral-81-millions-delecteurs_203460.html",
-          "domaine": "koaci.com"
-        }
-      ],
-      "statut": "a_valider",
-      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
-      "diagnostic": [
-        "🟡 domaine inconnu : koaci.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
-      ]
-    },
-    {
       "sujet": "Coopération militaire : Le Sénégal et le Maroc trouvent un terrain d'entente - SeneNews",
       "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
       "recu_le": "2026-12-08",
@@ -2627,6 +2623,22 @@
       "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
       "diagnostic": [
         "🟡 domaine inconnu : leconomiste.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Bawers Medical Technologies recrute un Offre de stage – Assistante administrative - Emploi Dakar",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-08",
+      "liens": [
+        {
+          "lien": "https://www.emploidakar.com/offre-demploi/bawers-medical-technologies-dakarsacre-coeur-3-stage-offre-de-stage-assistante-administrative/",
+          "domaine": "emploidakar.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : emploidakar.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
       ]
     },
     {
@@ -2806,23 +2818,6 @@
       ]
     },
     {
-      "sujet": "Sénégal : Propriété industrielle et intellectuelle - Un expert insiste sur la protection des inventions",
-      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
-      "recu_le": "2026-12-08",
-      "liens": [
-        {
-          "lien": "https://fr.allafrica.com/stories/202612080467.html",
-          "domaine": "fr.allafrica.com"
-        }
-      ],
-      "statut": "a_valider",
-      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
-      "diagnostic": [
-        "🔴 fr.allafrica.com ressemble au domaine officiel alxafrica.com — sosie probable, NE PAS diffuser"
-      ],
-      "alerte_arnaque_probable": true
-    },
-    {
       "sujet": "Recruter",
       "expediteur": "relais afriqueemplois.com",
       "recu_le": "2026-12-08",
@@ -2918,33 +2913,199 @@
       "sujet": "Travailler au Luxembourg quand on vit en Afrique : ce qui est vraiment possible",
       "expediteur": "relais cameroondesks.com",
       "recu_le": "2026-12-08",
-      "liens": [
-        {
-          "lien": "https://guichet.public.lu/fr/citoyens/immigration/vivre/non-luxembourg/immigration/pays-tiers/salarie/salarie-pays-tiers.html",
-          "domaine": "guichet.public.lu"
-        },
-        {
-          "lien": "https://cutt.ly/ryFKfcGc",
-          "domaine": "cutt.ly"
-        }
-      ],
+      "liens": [],
       "emails": [],
       "pays": "Cameroun",
       "expire": "2026-12-22",
       "type": "emploi",
       "organisation": "",
       "lien_relais": "https://www.cameroondesks.com/2026/12/travailler-au-luxembourg-quand-on-vit-en-afrique-fre.html",
-      "etiquettes": [
-        "epreuves concours"
-      ],
+      "etiquettes": [],
       "id_origine": "cameroondesks_rss-56a04e7865",
       "texte_relais": "Chaque semaine, des abonnés nous écrivent en privé avec la même question : comment partir travailler au Luxembourg ? Nous avons vérifié les règles officielles et lu ce qui circule sur Facebook à ce sujet. Voici ce qui est vrai, sans rien enjoliver.\n\nLe Luxembourg paie bien, mais il laisse entrer peu de monde\n\nLe salaire minimum y est de 2 771,33 euros brut par mois. C'est ce chiffre qui fait rêver.\n\nVoici l'autre chiffre, dont personne ne parle : en 2024, le pays a délivré 9 251 premiers titres de séjour à des non-Européens. Ce total couvre le monde entier et tous les motifs : travail, études, famille. La porte existe, mais elle est étroite.\n\nSans contrat signé, il n'y a pas de visa\n\nSous les publications Facebook sur le Luxembourg, une question revient sans cesse : peut-on entrer avec un visa touriste, puis chercher du travail sur place ?\n\nLa réponse est non. Une demande déposée une fois sur le territoire est déclarée irrecevable. Il n'existe pas non plus de visa pour venir chercher un emploi.\n\nTout commence par un contrat de travail, signé par vous et par un employeur installé au Luxembourg, avant votre départ. Sans ce contrat, aucun dossier ne peut être déposé.\n\nPourquoi un patron luxembourgeois vous choisirait, vous\n\nC'est la question à vous poser avant de dépenser le moindre franc.\n\nAvant de recruter hors d'Europe, l'employeur doit déclarer son poste à l'ADEM, l'agence nationale pour l'emploi. Il doit ensuite chercher un candidat sur place pendant trois semaines. C'est seulement s'il ne trouve personne qu'il reçoit le certificat qui l'autorise à vous recruter.\n\nEt sur place, la concurrence est forte : plus de 210 000 travailleurs viennent chaque jour de France, de Belgique et d'Allemagne. Un patron ne fera donc cette démarche pour vous que si votre profil est difficile à trouver chez lui.\n\nLes profils qui ont une vraie chance\n\nChaque année, l'ADEM publie la liste des métiers « très en pénurie ». Celle de 2026 en compte 20. Pour ces métiers, l'employeur reçoit son certificat en cinq jours ouvrables. Sont concernés :\n• les infirmiers et les aides-soignants ;\n• les informaticiens : développement, administration des systèmes, support technique ;\n• les techniciens de maintenance industrielle, les mécaniciens industriels et les carrossiers ;\n• les couvreurs ;\n• les éducateurs de la petite enfance et les travailleurs sociaux ;\n• les profils de la banque et de la finance : analyse de crédit, comptabilité, audit ;\n• les ingénieurs en recherche et en qualité in…",
       "statut": "a_valider",
       "_rappel": "Offre lue sur un RELAIS. Règle : on publie uniquement depuis la page officielle de l'organisme. Si un domaine ci-dessus est bien officiel, l'ajouter à domaines_confiance.json : la suite devient automatique.",
       "diagnostic": [
-        "🟡 domaine inconnu : guichet.public.lu — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-        "🟡 domaine inconnu : cutt.ly — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+        "aucun lien exploitable"
       ]
+    },
+    {
+      "sujet": "EmploisCI on X: \" OFFRE D'EMPLOI – ASSISTANTE PERSONNELLE (H/F) | ABIDJAN ...",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-08",
+      "liens": [
+        {
+          "lien": "https://x.com/EmploisCi/status/2130226019856433587",
+          "domaine": "x.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : x.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "EmploisCI on X: \" GOLDEN ASSURANCES RECRUTE – GESTIONNAIRE SANTÉ (H/F)",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-08",
+      "liens": [
+        {
+          "lien": "https://x.com/EmploisCi/status/2130232295193764281",
+          "domaine": "x.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : x.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Téranga Semences recrute un Caissière - Emploi Dakar",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-08",
+      "liens": [
+        {
+          "lien": "https://www.emploidakar.com/offre-demploi/teranga-semences-thies-senegal-cdd-caissiere/",
+          "domaine": "emploidakar.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : emploidakar.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "ITM Sénégal recrute – Disponibilité immédiate Dans le cadre d'une mission de ... - Facebook",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-08",
+      "liens": [
+        {
+          "lien": "https://www.facebook.com/groups/afterpro/posts/29943668728561791/",
+          "domaine": "facebook.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🔴 facebook.com ressemble au domaine officiel facebook.com/business/learn — sosie probable, NE PAS diffuser"
+      ],
+      "alerte_arnaque_probable": true
+    },
+    {
+      "sujet": "Employé.e polyvalent.e en pizzeria cfa15937 - Saint-Louis - Offre d'emploi Décembre 2026",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-08",
+      "liens": [
+        {
+          "lien": "https://www.jobijoba.com/fr/annonce/54/386896c2d81ae40d14d45f4e9cc887f9",
+          "domaine": "jobijoba.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : jobijoba.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Réinstallation et résilience urbaine : les équipes du PRUBA et du PILIER en voyage d ...",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-08",
+      "liens": [
+        {
+          "lien": "https://www.seneweb.com/fr/news/Actualites/reinstallation-et-resilience-urbaine-les-equipes-du-pruba-et-du-pilier-en-voyage-detudes-au-senegal_n_999005882.html",
+          "domaine": "seneweb.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : seneweb.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "In 2026, Francophone African startups embraced debt - TechCabal",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-08",
+      "liens": [
+        {
+          "lien": "https://techcabal.com/2026/12/08/african-startup-funding-2026-francophone-africa/",
+          "domaine": "techcabal.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : techcabal.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "STAGE - Assistant chargé des essais en matière organique et biostimulation (H/F)",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-08",
+      "liens": [
+        {
+          "lien": "https://www.jobteaser.com/fr/job-offers/c29ea431-5a00-4934-874d-87300cde9267-gbh-stage-assistant-charge-des-essais-en-matiere-organique-et-biostimulation-h-f",
+          "domaine": "jobteaser.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : jobteaser.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Transport aérien : résultats mitigés pour le marché africain en 2027 - Africanews",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-08",
+      "liens": [
+        {
+          "lien": "https://fr.africanews.com/2026/12/08/transport-aerien-resultats-mitiges-pour-le-marche-africain-en-2027/",
+          "domaine": "fr.africanews.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : fr.africanews.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Cameroun : Double scrutin du 7 février, ELECAM publie les listes officielles, 77 listes ... - Koaci",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-08",
+      "liens": [
+        {
+          "lien": "https://www.koaci.com/article/2026/12/08/afrique/politique/cameroun-double-scrutin-du-7-fevrier-elecam-publie-les-listes-officielles-77-listes-rejetees-aux-legislatives-216-aux-municipales-corps-electoral-81-millions-delecteurs_203460.html",
+          "domaine": "koaci.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : koaci.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Sénégal : Propriété industrielle et intellectuelle - Un expert insiste sur la protection des inventions",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-08",
+      "liens": [
+        {
+          "lien": "https://fr.allafrica.com/stories/202612080467.html",
+          "domaine": "fr.allafrica.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🔴 fr.allafrica.com ressemble au domaine officiel alxafrica.com — sosie probable, NE PAS diffuser"
+      ],
+      "alerte_arnaque_probable": true
     },
     {
       "sujet": "SOCIETE DE NETWORKING DE SALARIES (SNS) RECRUTE – TECHNICIEN GENIE CIVIL (H/F) - X",
