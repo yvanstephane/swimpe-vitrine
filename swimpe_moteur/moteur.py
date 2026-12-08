@@ -1408,20 +1408,25 @@ def fetch_workday(source, _mock=None):
     # Workday CXS : limite MAX 20 par requete -> on pagine jusqu'a limite_totale
     cap = min(int(source.get("limite_api", 20)), 20)
     total = int(source.get("limite_totale", 60))
-    posts, offset = [], 0
-    while offset < total:
-        corps = {"limit": cap, "offset": offset,
-                 "searchText": source.get("recherche", ""), "appliedFacets": {}}
-        r = requests.post(url, json=corps, timeout=int(source.get("timeout", 30)),
-                          headers={**UA, "Accept": "application/json",
-                                   "Content-Type": "application/json"},
-                          verify=source.get("verify_ssl", True))
-        r.raise_for_status()
-        lot = r.json().get("jobPostings", [])
-        posts += lot
-        if len(lot) < cap:
-            break
-        offset += cap
+    recherches = source.get("recherches") or [source.get("recherche", "")]
+    posts, vus = [], set()
+    for recherche in recherches:  # une recherche par pays pour les portails mondiaux (PAM, HCR…)
+        offset = 0
+        while offset < total:
+            corps = {"limit": cap, "offset": offset, "searchText": recherche, "appliedFacets": {}}
+            r = requests.post(url, json=corps, timeout=int(source.get("timeout", 30)),
+                              headers={**UA, "Accept": "application/json",
+                                       "Content-Type": "application/json"},
+                              verify=source.get("verify_ssl", True))
+            r.raise_for_status()
+            lot = r.json().get("jobPostings", [])
+            for p in lot:
+                if p.get("externalPath") not in vus:
+                    vus.add(p.get("externalPath"))
+                    posts.append(p)
+            if len(lot) < cap:
+                break
+            offset += cap
     return posts
 
 
@@ -1448,6 +1453,156 @@ def map_workday(posts, source, pays_cibles):
             lien, today(), exp))
         if len(offres) >= int(source.get("limite", 25)):
             break
+    return offres
+
+
+# ---------------------------------------------------------------------------
+# CONNECTEUR SuccessFactors (portails carrières « Career Site Builder » :
+# careers.unesco.org, careers.icrc.org, jobs.plan-international.org, jobs.enabel.be…)
+#   Liste : /search/?q=&sortColumn=referencedate&sortDirection=desc&startrow=N (25 par page),
+#   lignes <tr class="data-row"> avec a.jobTitle-link et span.jobLocation.
+#   Le PAYS se lit dans la colonne lieu (règle pays : jamais imposé par la source).
+#   Détail : la page /job/…/ porte un JSON-LD JobPosting (description HTML, datePosted,
+#   validThrough, employmentType) -> description structurée + vraie date limite.
+# ---------------------------------------------------------------------------
+def fetch_successfactors(source, _mock=None):
+    if _mock is not None:
+        return _mock
+    if requests is None:
+        raise RuntimeError("Le module 'requests' est requis.")
+    base = source["url"].rstrip("/")
+    chemin = source.get("chemin_recherche", "/search/?q=&sortColumn=referencedate&sortDirection=desc&startrow=%d")
+    pas = int(source.get("par_page", 25))
+    pages = []
+    for i in range(int(source.get("pages_max", 4))):
+        r = _get(base + (chemin % (i * pas)), source)
+        r.raise_for_status()
+        pages.append(r.text)
+        if ("startrow=%d" % ((i + 1) * pas)) not in r.text:
+            break
+    return pages
+
+
+def _sf_jsonld(html_src):
+    """Premier bloc JSON-LD de type JobPosting d'une page, ou {}."""
+    for m in re.finditer(r'<script[^>]+application/ld\+json[^>]*>(.*?)</script>', html_src, re.S | re.I):
+        try:
+            d = json.loads(htmllib.unescape(m.group(1).strip()))
+        except Exception:
+            continue
+        for it in (d if isinstance(d, list) else [d]):
+            if isinstance(it, dict) and str(it.get("@type", "")).lower() == "jobposting":
+                return it
+    return {}
+
+
+def _sf_date(v):
+    """Date SuccessFactors -> AAAA-MM-JJ : ISO, ou « Thu Dec 03 00:00:00 UTC 2026 » (microdonnées)."""
+    v = str(v or "").strip()
+    if not v:
+        return ""
+    d = jour(v)
+    if d:
+        return d
+    for fmt in ("%a %b %d %H:%M:%S %Z %Y", "%a %b %d %H:%M:%S %Y", "%d %b %Y", "%b %d, %Y"):
+        try:
+            return datetime.datetime.strptime(v, fmt).date().isoformat()
+        except ValueError:
+            continue
+    return ""
+
+
+def _sf_microdonnees(html_src):
+    """<meta itemprop="datePosted|validThrough|employmentType" content="…"> (pages sans JSON-LD)."""
+    out = {}
+    for m in re.finditer(r'<meta\s+itemprop="(datePosted|validThrough|employmentType)"\s+content="([^"]*)"', html_src, re.I):
+        out[m.group(1)] = htmllib.unescape(m.group(2))
+    return out
+
+
+def _sf_detail(url, source):
+    """Lit la page d'une offre SuccessFactors : (description structurée, publie_le, expire_le, type_emploi)."""
+    try:
+        r = _get(url, source)
+        r.raise_for_status()
+    except Exception:
+        return "", "", "", ""
+    html_src = r.text
+    jp = _sf_jsonld(html_src) or _sf_microdonnees(html_src)
+    desc = nettoyer_html(jp.get("description", "")) if jp else ""
+    if not desc and BeautifulSoup is not None:
+        soup = BeautifulSoup(html_src, "html.parser")
+        el = soup.select_one(".jobdescription, .job-description, #content .joblayouttoken")
+        if el:
+            desc = nettoyer_html(str(el))
+    publie = _sf_date(jp.get("datePosted", "")) if jp else ""
+    expire = _sf_date(jp.get("validThrough", "")) if jp else ""
+    if not expire:
+        expire = date_limite_texte(desc) or ""
+    typ = jp.get("employmentType", "") if jp else ""
+    if isinstance(typ, list):
+        typ = " ".join(str(x) for x in typ)
+    return desc, publie, expire, str(typ or "")
+
+
+def map_successfactors(pages, source, pays_cibles=None):
+    if BeautifulSoup is None:
+        raise RuntimeError("Le module 'beautifulsoup4' est requis.")
+    from urllib.parse import urljoin
+    if isinstance(pages, str):
+        pages = [pages]
+    base = source["url"].rstrip("/")
+    fenetre = int(source.get("fenetre_jours", 21))
+    exp_def = (datetime.date.today() + datetime.timedelta(days=fenetre)).isoformat()
+    details_max = int(source.get("details_max", 20))
+    organisation = source.get("organisation_defaut", source.get("libelle", ""))
+    vus, offres, lus = set(), [], 0
+    for html_src in pages:
+        soup = BeautifulSoup(html_src, "html.parser")
+        for tr in soup.select("tr.data-row"):
+            a = tr.select_one("a.jobTitle-link") or tr.select_one("a[href*='/job/']")
+            if a is None:
+                continue
+            titre = re.sub(r"\s+", " ", a.get_text(" ", strip=True)).strip()[:140]
+            href = a.get("href") or ""
+            if not titre or not href:
+                continue
+            lien = urljoin(base + "/", htmllib.unescape(href))
+            if lien in vus:
+                continue
+            vus.add(lien)
+            loc = tr.select_one(".jobLocation")
+            lieu = re.sub(r"\s+", " ", loc.get_text(" ", strip=True)).strip() if loc else ""
+            # Pays : lu dans le lieu (puis le titre). Rien de connu -> on passe.
+            pays = detecter_pays(lieu + " " + titre, pays_cibles or [])
+            if not pays:
+                continue
+            ligne = re.sub(r"\s+", " ", tr.get_text(" ", strip=True))
+            m = re.search(r"\b(\d{1,2})/(\d{1,2})/(\d{4})\b", ligne)  # colonne « date limite » J/M/AAAA
+            expire = "%s-%02d-%02d" % (m.group(3), int(m.group(2)), int(m.group(1))) if m else ""
+            desc = ("Offre publiée sur le portail officiel de recrutement de %s. "
+                    "Détails et candidature sur la page officielle." % organisation)
+            publie, typ_emploi = today(), ""
+            if lus < details_max:
+                lus += 1
+                d_desc, d_pub, d_exp, typ_emploi = _sf_detail(lien, source)
+                if d_desc:
+                    desc = (d_desc[:3500] + "…") if len(d_desc) > 3500 else d_desc
+                if d_pub:
+                    publie = d_pub
+                if not expire and d_exp:
+                    expire = d_exp
+            if not expire:
+                expire = exp_def
+            if not non_expiree(expire):
+                continue
+            t = typ_emploi.lower()
+            type_o = "stage" if "intern" in t else ("volontariat" if "volunt" in t else detecter_type(titre, "emploi"))
+            ville = lieu.split(",")[0].strip() if lieu else ""
+            offres.append(_offre(source, id_stable(source["id"], lien), type_o, titre, organisation,
+                                 pays, ville, "", desc, lien, publie, expire))
+            if len(offres) >= int(source.get("limite", 30)):
+                return offres
     return offres
 
 
@@ -2482,6 +2637,8 @@ def lire_source(src, pays_cibles, mock=None):
         return map_workday(fetch_workday(src, _mock=m), src, pays_cibles)
     if t == "wp_rest":
         return map_wp_rest(fetch_wp_rest(src, _mock=m), src)
+    if t == "successfactors":
+        return map_successfactors(fetch_successfactors(src, _mock=m), src, pays_cibles)
     raise RuntimeError("type de source inconnu : %s" % t)
 
 
