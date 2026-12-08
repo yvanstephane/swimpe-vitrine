@@ -1275,6 +1275,30 @@
       "profil_international": false
     },
     {
+      "id": "enabel_jobs-fab728dd3c",
+      "domaine_swimpe": "local",
+      "type": "emploi",
+      "titre": "Project and Event Officer Programme CALAO et Représentation Côte d'Ivoire",
+      "organisation": "Enabel",
+      "pays": "Côte d'Ivoire",
+      "ville": "Abidjan",
+      "domaine": "",
+      "description": "Categorie:\n\nNationaal",
+      "comment_postuler": {
+        "mode": "lien",
+        "valeur": "https://jobs.enabel.be/job/Abidjan-Project-and-Event-Officer-Programme-CALAO-et-Repr%C3%A9sentation-C%C3%B4te-d'Ivoire/1283415701/"
+      },
+      "publie_le": "2026-11-18",
+      "expire_le": "2026-12-08",
+      "verifie": true,
+      "source_url": "https://jobs.enabel.be/job/Abidjan-Project-and-Event-Officer-Programme-CALAO-et-Repr%C3%A9sentation-C%C3%B4te-d'Ivoire/1283415701/",
+      "source_domaine": "jobs.enabel.be",
+      "methode_verif": "auto",
+      "verifie_le": "2026-12-08",
+      "ajoute_par": "moteur",
+      "profil_international": false
+    },
+    {
       "id": "concours_minfopra-5ce417acda",
       "domaine_swimpe": "local",
       "type": "concours",
@@ -1461,6 +1485,103 @@
       "verifie": true,
       "source_url": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38258",
       "source_domaine": "estm.fa.em2.oraclecloud.com",
+      "methode_verif": "auto",
+      "verifie_le": "2026-12-08",
+      "ajoute_par": "moteur",
+      "profil_international": false
+    },
+    {
+      "id": "veille-39b7996554",
+      "domaine_swimpe": "local",
+      "type": "emploi",
+      "titre": "Assistant(e) Administratif(tive) de projets Culture Détails du poste | UNESCO",
+      "organisation": "UNESCO",
+      "pays": "Cameroun",
+      "ville": "",
+      "domaine": "",
+      "description": "•\n\n•\n\n•\n\nAssistant(e) Administratif(tive) de projets Culture Détails du poste | UNESCO\n\n•\n\n•\n\n•\n\n•\n\n•\n\n•\n\n•\n\nNous utilisons des cookies pour vous apporter la meilleure expérience possible sur notre site Web. Vos préférences des cookies seront enregistrées dans la mémoire locale de votre navigateur. Il s’agit notamment de cookies nécessaires au fonctionnement du site. En outre, vous pouvez décider librement d’accepter ou de refuser les cookies, et modifier ces critères à tout moment, pour améliorer la performance du site Web, ainsi que les cookies permettant d’afficher du contenu personnalisé en fonction de vos intérêts. Votre expérience du site et les services que nous sommes en mesure de proposer peuvent être impactés si vous n’acceptez pas tous les cookies.\n\nModifier les préférences des cookies\n\nRefuser tous les cookies\n\nAccepter tous les cookies\n\nPasser au contenu principal\n\nLangue\n\n•\nEnglish\n\n•\nEspañol\n\n•\nFrançais\n\nSe connecter / Voir le profil\n• Travailler à l'UNESCO\n• Voir tous les postes à pourvoir\n• Partenariats RH\n\nLangue\n\n•\nEnglish\n\n•\nEspañol\n\n•\nFrançais\n\nSe connecter / Voir le profil\n• Travailler à l'UNESCO\n• Voir tous les postes à pourvoir\n• Partenariats RH\n\nLangue\n\n•\nEnglish\n\n•\nEspañol\n\n•\nFrançais\n\nSe connecter / Voir le profil\n• Accueil\n\nRechercher par mot-clé\n\nAfficher plus d’options\n\nChargement...\n\nLieu\n\nTout\n\nType de contrat\n\nTout\n\nFamille d'emplois\n\nTout\n\nRéinitialiser\n\nSélectionnez la fréquence (en jours) de réception d’une alerte :\n\nCréer une alerte\n\n×\n\nSélectionnez la fréquence (en jours) de réception d’une alerte :\n\nPostuler »\n\nAssistant(e) Administratif(tive) de projets Culture\n\nDÉTAILS DU POSTE\n\nType de contrat : Contrat de service\n\nNiveau : SC4\n\nUnité : Secteur de la culture (CLT)\n\nLieu d'affectation : Yaoundé\n\nLieu du travail : Sur site\n\nDurée du contrat : 12 mois\n\nRecrutement ouvert à : Candidats externes\n\nDate limite de candidature (minuit, heure de UTC+1) : 18/12/2026\n\nValeurs fondamentales de l'UNESCO : Engagement envers L'Organisation, Integrité, Respect de la diversité et Professionnalisme\n\nCONTEXTE ORGANISATIONNEL\n\nLe Programme Natura Sud-Est Territoires Durables, financé par l’Union européenne, est un programme multisectoriel relevant du partenariat Cameroun-Union européenne. Son objectif est d’assurer le développement durable dans la Réserve de Faune du Dja, dans sa zone périphérique et dans le paysage autour du Parc National de Lobéké, en garantissant une croissance inclusive et une utilisation responsable des ressources…",
+      "comment_postuler": {
+        "mode": "lien",
+        "valeur": "https://careers.unesco.org/job/Yaound%C3%A9-Assistant%28e%29-Administratif%28tive%29-de-projets-Culture/1379191057/"
+      },
+      "publie_le": "2026-12-08",
+      "expire_le": "2026-12-18",
+      "verifie": true,
+      "source_url": "https://careers.unesco.org/job/Yaound%C3%A9-Assistant%28e%29-Administratif%28tive%29-de-projets-Culture/1379191057/",
+      "source_domaine": "careers.unesco.org",
+      "methode_verif": "auto",
+      "verifie_le": "2026-12-08",
+      "ajoute_par": "veille-auto",
+      "profil_international": false,
+      "lien_relais": "https://www.cameroondesks.com/2026/12/recrutement-unesco-yaounde-decembre-2026-job.html"
+    },
+    {
+      "id": "unesco_careers-1789fe4916",
+      "domaine_swimpe": "local",
+      "type": "emploi",
+      "titre": "Assistant(e ) administratif (ve) principal (e)",
+      "organisation": "UNESCO",
+      "pays": "Sénégal",
+      "ville": "Dakar",
+      "domaine": "",
+      "description": "Assistant(e ) administratif (ve) principal (e)",
+      "comment_postuler": {
+        "mode": "lien",
+        "valeur": "https://careers.unesco.org/job/Dakar-Assistant%28e-%29-administratif-%28ve%29-principal-%28e%29/1377416857/"
+      },
+      "publie_le": "2026-11-12",
+      "expire_le": "2026-12-14",
+      "verifie": true,
+      "source_url": "https://careers.unesco.org/job/Dakar-Assistant%28e-%29-administratif-%28ve%29-principal-%28e%29/1377416857/",
+      "source_domaine": "careers.unesco.org",
+      "methode_verif": "auto",
+      "verifie_le": "2026-12-08",
+      "ajoute_par": "moteur",
+      "profil_international": false
+    },
+    {
+      "id": "unesco_careers-b4931c6b8f",
+      "domaine_swimpe": "local",
+      "type": "emploi",
+      "titre": "Senior Administrative Assistant",
+      "organisation": "UNESCO",
+      "pays": "Sénégal",
+      "ville": "Dakar",
+      "domaine": "",
+      "description": "Senior Administrative Assistant",
+      "comment_postuler": {
+        "mode": "lien",
+        "valeur": "https://careers.unesco.org/job/Dakar-Senior-Administrative-Assistant/1377416957/"
+      },
+      "publie_le": "2026-11-12",
+      "expire_le": "2026-12-14",
+      "verifie": true,
+      "source_url": "https://careers.unesco.org/job/Dakar-Senior-Administrative-Assistant/1377416957/",
+      "source_domaine": "careers.unesco.org",
+      "methode_verif": "auto",
+      "verifie_le": "2026-12-08",
+      "ajoute_par": "moteur",
+      "profil_international": false
+    },
+    {
+      "id": "unesco_careers-bc520ed9aa",
+      "domaine_swimpe": "local",
+      "type": "emploi",
+      "titre": "Programme Specialist (Sciences)",
+      "organisation": "UNESCO",
+      "pays": "Sénégal",
+      "ville": "Dakar",
+      "domaine": "",
+      "description": "Programme Specialist (Sciences)",
+      "comment_postuler": {
+        "mode": "lien",
+        "valeur": "https://careers.unesco.org/job/Dakar-Programme-Specialist-%28Sciences%29/1377180457/"
+      },
+      "publie_le": "2026-11-10",
+      "expire_le": "2026-12-14",
+      "verifie": true,
+      "source_url": "https://careers.unesco.org/job/Dakar-Programme-Specialist-%28Sciences%29/1377180457/",
+      "source_domaine": "careers.unesco.org",
       "methode_verif": "auto",
       "verifie_le": "2026-12-08",
       "ajoute_par": "moteur",
@@ -1731,31 +1852,6 @@
       "profil_international": false
     },
     {
-      "id": "veille-39b7996554",
-      "domaine_swimpe": "local",
-      "type": "emploi",
-      "titre": "Assistant(e) Administratif(tive) de projets Culture Détails du poste | UNESCO",
-      "organisation": "UNESCO",
-      "pays": "Cameroun",
-      "ville": "",
-      "domaine": "",
-      "description": "•\n\n•\n\n•\n\nAssistant(e) Administratif(tive) de projets Culture Détails du poste | UNESCO\n\n•\n\n•\n\n•\n\n•\n\n•\n\n•\n\n•\n\nNous utilisons des cookies pour vous apporter la meilleure expérience possible sur notre site Web. Vos préférences des cookies seront enregistrées dans la mémoire locale de votre navigateur. Il s’agit notamment de cookies nécessaires au fonctionnement du site. En outre, vous pouvez décider librement d’accepter ou de refuser les cookies, et modifier ces critères à tout moment, pour améliorer la performance du site Web, ainsi que les cookies permettant d’afficher du contenu personnalisé en fonction de vos intérêts. Votre expérience du site et les services que nous sommes en mesure de proposer peuvent être impactés si vous n’acceptez pas tous les cookies.\n\nModifier les préférences des cookies\n\nRefuser tous les cookies\n\nAccepter tous les cookies\n\nPasser au contenu principal\n\nLangue\n\n•\nEnglish\n\n•\nEspañol\n\n•\nFrançais\n\nSe connecter / Voir le profil\n• Travailler à l'UNESCO\n• Voir tous les postes à pourvoir\n• Partenariats RH\n\nLangue\n\n•\nEnglish\n\n•\nEspañol\n\n•\nFrançais\n\nSe connecter / Voir le profil\n• Travailler à l'UNESCO\n• Voir tous les postes à pourvoir\n• Partenariats RH\n\nLangue\n\n•\nEnglish\n\n•\nEspañol\n\n•\nFrançais\n\nSe connecter / Voir le profil\n• Accueil\n\nRechercher par mot-clé\n\nAfficher plus d’options\n\nChargement...\n\nLieu\n\nTout\n\nType de contrat\n\nTout\n\nFamille d'emplois\n\nTout\n\nRéinitialiser\n\nSélectionnez la fréquence (en jours) de réception d’une alerte :\n\nCréer une alerte\n\n×\n\nSélectionnez la fréquence (en jours) de réception d’une alerte :\n\nPostuler »\n\nAssistant(e) Administratif(tive) de projets Culture\n\nDÉTAILS DU POSTE\n\nType de contrat : Contrat de service\n\nNiveau : SC4\n\nUnité : Secteur de la culture (CLT)\n\nLieu d'affectation : Yaoundé\n\nLieu du travail : Sur site\n\nDurée du contrat : 12 mois\n\nRecrutement ouvert à : Candidats externes\n\nDate limite de candidature (minuit, heure de UTC+1) : 18/12/2026\n\nValeurs fondamentales de l'UNESCO : Engagement envers L'Organisation, Integrité, Respect de la diversité et Professionnalisme\n\nCONTEXTE ORGANISATIONNEL\n\nLe Programme Natura Sud-Est Territoires Durables, financé par l’Union européenne, est un programme multisectoriel relevant du partenariat Cameroun-Union européenne. Son objectif est d’assurer le développement durable dans la Réserve de Faune du Dja, dans sa zone périphérique et dans le paysage autour du Parc National de Lobéké, en garantissant une croissance inclusive et une utilisation responsable des ressources…",
-      "comment_postuler": {
-        "mode": "lien",
-        "valeur": "https://careers.unesco.org/job/Yaound%C3%A9-Assistant%28e%29-Administratif%28tive%29-de-projets-Culture/1379191057/"
-      },
-      "publie_le": "2026-12-08",
-      "expire_le": "2026-12-18",
-      "verifie": true,
-      "source_url": "https://careers.unesco.org/job/Yaound%C3%A9-Assistant%28e%29-Administratif%28tive%29-de-projets-Culture/1379191057/",
-      "source_domaine": "careers.unesco.org",
-      "methode_verif": "auto",
-      "verifie_le": "2026-12-08",
-      "ajoute_par": "veille-auto",
-      "profil_international": false,
-      "lien_relais": "https://www.cameroondesks.com/2026/12/recrutement-unesco-yaounde-decembre-2026-job.html"
-    },
-    {
       "id": "veille-8002191982",
       "domaine_swimpe": "local",
       "type": "emploi",
@@ -1779,30 +1875,6 @@
       "ajoute_par": "veille-auto",
       "profil_international": false,
       "lien_relais": "https://concoursn.com/recrutement-alima-superviseur-de-suivi-evaluation-projet-ini-dakar-session-2026/"
-    },
-    {
-      "id": "veille-35e76c70c8",
-      "domaine_swimpe": "local",
-      "type": "emploi",
-      "titre": "Côte d'Ivoire: press point by High Representative/Vice-President Kaja Kallas | EEAS",
-      "organisation": "Délégation de l'Union européenne au Cameroun",
-      "pays": "Cameroun",
-      "ville": "",
-      "domaine": "",
-      "description": "•\n\n•\n\n•\n\n•\n\nCôte d'Ivoire: press point by High Representative/Vice-President Kaja Kallas | EEAS\n\n•\n\n•\n\n•\n\nSkip to main content\n\nThe Diplomatic Service of the European Union\n\n•\n\nAbout us\n\nThe European External Action Service (EEAS) is the European Union’s diplomatic service. Since 2011, the EEAS carries out the EU’s Common Foreign and Security Policy to promote peace, prosperity, security, and the interests of Europeans across the globe.\n\nAbout the European External Action Service\n\nSee also\n\nCreation of the EEAS\n\nAnnual reports\n\nStructure and Organisation\n\nHigh Representative / Vice President\n\nThe EU High Representative for Foreign Affairs shapes the standing of the European Union on the global stage.\n\nThe EU international roles\n\nAll over the world, the European External Action Service, in coordination with the European Union institutions, addresses EU foreign policy priorities, including civilian and military planning and crisis response.\n\nSee also\n\nConsular protection for EU citizens\n\nDiplomatic corps\n\nEU special representatives\n\nThe European Union has Special Representatives in different countries and regions of the world.\n\nGet in touch\n\nContact the European External Action Service, ask general questions on the European Union or get information on visiting the EEAS.\n\nSee also\n\nVisit the EEAS\n\n•\n\nEU in the World\n\nThe EU maintains diplomatic relations with nearly all countries in the world and undertakes a range of actions with strategic partners, key international players, and emerging and developing powers.\n\nEU Diplomatic Representations\n\nThe Diplomatic Representations play a vital role in representing the EU and its citizens around the globe and building networks and partnerships.\n\nSelect Diplomatic Representation\n\nSelect Diplomatic Representation\n\nAfghanistan\n\nAlbania\n\nAfrican Union\n\nAlgeria\n\nAngola\n\nArgentina\n\nArmenia\n\nASEAN\n\nAustralia\n\nAzerbaijan\n\nBangladesh\n\nBarbados, Eastern Caribbean States, OECS & CARICOM/CARIFORUM\n\nBelarus\n\nBenin\n\nBolivia\n\nBosnia and Herzegovina\n\nBotswana\n\nBrazil\n\nBurkina Faso\n\nBurundi\n\nCabo Verde\n\nCambodia\n\nCameroon\n\nCanada\n\nCentral African Republic\n\nChile\n\nChina\n\nColombia\n\nCongo (Brazzaville)\n\nCosta Rica\n\nCôte d'Ivoire\n\nCouncil of Europe\n\nCuba\n\nDjibouti\n\nDominican Republic\n\nDR Congo (Kinshasa)\n\nEcuador\n\nEgypt\n\nEl Salvador\n\nEritrea\n\nEswatini\n\nEthiopia\n\nFiji-Pacific\n\nGabon, Sao Tomé-and-Principe and ECCAS\n\nGambia\n\nGeorgia\n\nGhana\n\nGuatemala\n\nGuinea\n\nGuinea-Bissau\n\nGuyana, Suriname, & Aruba, Bonaire, Curacao, Saba, Saint Barthelem…",
-      "comment_postuler": {
-        "mode": "lien",
-        "valeur": "https://www.eeas.europa.eu/eeas/cote-divoire-press-point-high-representativevice-president-kaja-kallas_en"
-      },
-      "publie_le": "2026-12-08",
-      "expire_le": "2026-12-29",
-      "verifie": true,
-      "source_url": "https://www.eeas.europa.eu/eeas/cote-divoire-press-point-high-representativevice-president-kaja-kallas_en",
-      "source_domaine": "eeas.europa.eu",
-      "methode_verif": "auto",
-      "verifie_le": "2026-12-08",
-      "ajoute_par": "veille-auto",
-      "profil_international": false
     }
   ]
 }
