@@ -471,7 +471,7 @@
     {
       "id": "cameroondesks_rss",
       "relais": true,
-      "actif": true,
+      "actif": false,
       "type": "rss",
       "domaine": "cameroondesks.com",
       "libelle": "CameroonDesks — relais offres & concours (Cameroun)",
@@ -481,7 +481,7 @@
       "pays": "Cameroun",
       "fenetre_jours": 14,
       "limite": 20,
-      "_note": "RELAIS PRIVÉ cité par la presse locale comme site de référence. À confirmer à la main avant activation. | 16/11/2026 : adresse corrigée (flux Blogger ; l'ancien /feed/ donnait 404)."
+      "_note": "DÉSACTIVÉ le 09/12/2026 : le flux renvoyait surtout des articles de blog et des guides (pas des offres), et le lien pour postuler pointait vers cameroondesks.com au lieu de la source officielle. Relais à ne pas réactiver sans filtrage strict."
     },
     {
       "id": "concoursn_rss",
