@@ -442,7 +442,7 @@
     {
       "id": "kamerpower_rss",
       "relais": true,
-      "actif": false,
+      "actif": true,
       "type": "rss",
       "domaine": "kamerpower.com",
       "libelle": "KamerPower — relais concours & emplois (CM, CI, SN) — site privé très suivi",
@@ -452,7 +452,7 @@
       ],
       "fenetre_jours": 21,
       "limite": 25,
-      "_note": "RELAIS PRIVÉ (pas une source officielle) : republie les avis officiels des 3 pays. Pays détecté automatiquement dans le titre/texte. À confirmer à la main avant activation ; chaque fiche renvoie vers l'article source. | 16/11/2026 : DÉSACTIVÉE — le site refuse les robots (réponse non-XML au SwimpeBot). À réactiver seulement avec l'accord du site (demande de partenariat à envoyer)."
+      "_note": "RELAIS PRIVÉ (pas une source officielle) : republie les avis officiels des 3 pays. Pays détecté automatiquement dans le titre/texte. À confirmer à la main avant activation ; chaque fiche renvoie vers l'article source. | 16/11/2026 : DÉSACTIVÉE — le site refuse les robots (réponse non-XML au SwimpeBot). À réactiver seulement avec l'accord du site (demande de partenariat à envoyer). | 09/12/2026 : réactivé (branchement de tous les relais, niveau non vérifié)."
     },
     {
       "id": "lesopportunites_rss",
