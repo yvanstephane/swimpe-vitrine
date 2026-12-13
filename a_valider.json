@@ -231,6 +231,290 @@
       ]
     },
     {
+      "sujet": "Bourses d’Études du Gouvernement Chinois 2026/2027 : 60 Bourses Complètes (Licence, Master, Doctorat – MESRI Sénégal)",
+      "expediteur": "relais concoursn.com",
+      "recu_le": "2026-12-11",
+      "liens": [
+        {
+          "lien": "https://campuschina.org",
+          "domaine": "campuschina.org"
+        },
+        {
+          "lien": "https://csa.cn",
+          "domaine": "csa.cn"
+        },
+        {
+          "lien": "https://recherche.gouv.sn",
+          "domaine": "recherche.gouv.sn"
+        }
+      ],
+      "emails": [],
+      "pays": "Sénégal",
+      "expire": "2027-01-03",
+      "type": "emploi",
+      "organisation": "",
+      "lien_relais": "https://concoursn.com/bourses-detudes-du-gouvernement-chinois-2026-2027-60-bourses-completes-licence-master-doctorat-mesri-senegal/",
+      "etiquettes": [
+        "Bourses",
+        "concours au senegal",
+        "epreuves",
+        "recrutement senegal",
+        "stages senegal",
+        "concours au senegal",
+        "epreuves"
+      ],
+      "id_origine": "concoursn_rss-773fc66875",
+      "texte_relais": "Le Ministre de l’Enseignement Supérieur, de la Recherche et de l’Innovation (MESRI) informe la communauté estudiantine qu’en vertu de la coopération académique entre le Sénégal et la République Populaire de Chine, le Gouvernement chinois offre soixante (60) bourses d’études complètes pour l’année universitaire 2026/2027. Ces bourses d’excellence couvrent tous les cycles universitaires (Licence, Master et Doctorat) dans l’ensemble des filières […]\n\nL’article Bourses d’Études du Gouvernement Chinois 2026/2027 : 60 Bourses Complètes (Licence, Master, Doctorat – MESRI Sénégal) est apparu en premier sur Concoursn.com .",
+      "statut": "a_valider",
+      "_rappel": "Offre lue sur un RELAIS. Règle : on publie uniquement depuis la page officielle de l'organisme. Si un domaine ci-dessus est bien officiel, l'ajouter à domaines_confiance.json : la suite devient automatique.",
+      "diagnostic": [
+        "🟡 campuschina.org est officiel mais la page n'a pas répondu (412 Client Error: Precondition Failed for url: https://campuschina.org/)",
+        "🟡 domaine inconnu : csa.cn — à vérifier UNE fois puis ajouter à domaines_confiance.json",
+        "🔴 recherche.gouv.sn ressemble au domaine officiel asp.gouv.sn — sosie probable, NE PAS diffuser"
+      ],
+      "alerte_arnaque_probable": true
+    },
+    {
+      "sujet": "Offre d emploi du jour : operateur pont roulant. Le site pour postuler... - TikTok",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://www.tiktok.com/@akenewaroot/video/7718465565509061908",
+          "domaine": "tiktok.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : tiktok.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Man City : le club mis en minorité - Maxifoot",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://m.maxifoot.fr/man-city/le-club-mis-en-minorite-foot-469551.htm",
+          "domaine": "m.maxifoot.fr"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : m.maxifoot.fr — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "KPMG recrute pour 06 postes – 13 décembre 2026 - YOP L-FRII",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://yop.l-frii.com/kpmg-recrute-pour-06-postes-13-decembre-2026/",
+          "domaine": "yop.l-frii.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : yop.l-frii.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "L'énigme de Noël des espions britanniques, ou comment on recrute un casseur de codes ...",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://www.rtbf.be/article/l-enigme-de-noel-des-espions-britanniques-ou-comment-on-recrute-un-casseur-de-codes-depuis-1942-11828873",
+          "domaine": "rtbf.be"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : rtbf.be — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Le Celta recrute Mahmadou Kanté pour renforcer ses U19 A ou Celta Fortuna | OneFootball",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://onefootball.com/fr/news/le-celta-recrute-mahmadou-kante-pour-renforcer-ses-u19-a-ou-celta-fortuna-43953877",
+          "domaine": "onefootball.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : onefootball.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Man City : l'affaire embarrasse Downing Street - Maxifoot",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://m.maxifoot.fr/man-city/l-affaire-embarrasse-downing-street-foot-469542.htm",
+          "domaine": "m.maxifoot.fr"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : m.maxifoot.fr — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "La Compagnie Financière Africaine (COFINA) recrute pour ces 03 postes - 13 décembre 2026",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://yop.l-frii.com/la-compagnie-financiere-africaine-cofina-recrute-pour-ces-03-postes-13-decembre-2026/",
+          "domaine": "yop.l-frii.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : yop.l-frii.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Côte d'Ivoire : Il poignarde sa compagne enceinte de 8 mois avec un tournevis - Seneweb",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://www.seneweb.com/fr/news/Afrique/cote-divoire-il-poignarde-sa-compagne-enceinte-de-8-mois-avec-un-tournevis_n_999006301.html",
+          "domaine": "seneweb.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : seneweb.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Mission humanitaire : l'ONG CRS recrute - 13 Décembre 2026 - YOP L-FRII",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://yop.l-frii.com/mission-humanitaire-long-crs-recrute-13-decembre-2026/",
+          "domaine": "yop.l-frii.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : yop.l-frii.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Le Programme des Nations Unies pour le Développement (PNUD) recrute – 13 décembre 2026",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://yop.l-frii.com/le-programme-des-nations-unies-pour-le-developpement-pnud-recrute-13-decembre-2026/",
+          "domaine": "yop.l-frii.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : yop.l-frii.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Postulez pour une carrière aux Grands Moulins d' Abidjan (GMA) - 13 décembre 2026",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://yop.l-frii.com/postulez-pour-une-carriere-aux-grands-moulins-dabidjan-gma-13-decembre-2026/",
+          "domaine": "yop.l-frii.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : yop.l-frii.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "SUCRIVOIRE, filiale du Groupe SIFCA recrute - 13 décembre 2026 - YOP L-FRII",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://yop.l-frii.com/sucrivoire-filiale-du-groupe-sifca-recrute-13-decembre-2026/",
+          "domaine": "yop.l-frii.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : yop.l-frii.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Offre d'emploi : Téléconseillers ENR (H/F) - CDD - Abidjan - Mon Job",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://job-abidjan.com/offre.php?id=997",
+          "domaine": "job-abidjan.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : job-abidjan.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "ECOBANK ouvre des candidatures pour plusieurs postes - 13 Décembre 2026 - YOP L-FRII",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://yop.l-frii.com/ecobank-ouvre-des-candidatures-pour-plusieurs-postes-13-decembre-2026/",
+          "domaine": "yop.l-frii.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : yop.l-frii.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Pochettino rencontre Ratcliffe pour préparer le mercato hivernal de Man United",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://tribuna.com/fr/news/2026-12-12-pochettino-rencontre-ratcliffe-pour-preparer-le-mercato-hivernal-de-man-united/",
+          "domaine": "tribuna.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : tribuna.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
       "sujet": "L'Atlético de Madrid prêt à laisser partir Alexander Sørloth à la Juventus s'il recrute un ...",
       "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
       "recu_le": "2026-12-13",
@@ -244,6 +528,22 @@
       "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
       "diagnostic": [
         "🟡 domaine inconnu : tribuna.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "L'Ambassade des États-Unis recrute un Spécialiste en santé publique (liaison laboratoire) à Abidjan",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://jobsenegal.com/emplois-afrique/lambassade-des-etats-unis-recrute-un-specialiste-en-sante-publique-liaison-laboratoire-a",
+          "domaine": "jobsenegal.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : jobsenegal.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
       ]
     },
     {
@@ -263,6 +563,22 @@
       ]
     },
     {
+      "sujet": "Moov Africa recrute 04 postes - Emplois Côte d'Ivoire",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-12",
+      "liens": [
+        {
+          "lien": "https://emploiivoire.ci/post/44924",
+          "domaine": "emploiivoire.ci"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : emploiivoire.ci — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
       "sujet": "Offre d'emploi : Bridge Bank Group recrute pour plusieurs postes - 12 Décembre 2026",
       "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
       "recu_le": "2026-12-12",
@@ -277,6 +593,1608 @@
       "diagnostic": [
         "🟡 domaine inconnu : yop.l-frii.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
       ]
+    },
+    {
+      "sujet": "Emploi au Cameroun et en Côte d'Ivoire : conseils - Jumli.africa",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://jumli.africa/blogs/category/emploi",
+          "domaine": "jumli.africa"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : jumli.africa — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Nestlé recrute à ce poste - 13 décembre 2026 - YOP L-FRII",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://yop.l-frii.com/nestle-recrute-a-ce-poste-13-decembre-2026/",
+          "domaine": "yop.l-frii.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : yop.l-frii.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Poste vacant au CFAO Mobility – 13 Décembre 2026 - YOP L-FRII",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://yop.l-frii.com/poste-vacant-au-cfao-mobility-13-decembre-2026/",
+          "domaine": "yop.l-frii.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : yop.l-frii.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Maviance recrute un Strategy Execution Professional Intern à Douala . Apprenez à piloter la ...",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://www.instagram.com/p/Dg47V4bipXN/",
+          "domaine": "instagram.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : instagram.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Stage/ Offre d'emploi à Yaoundé - Facebook",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://www.facebook.com/groups/999573241224774/posts/1915063576342398/",
+          "domaine": "facebook.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🔴 facebook.com ressemble au domaine officiel facebook.com/business/learn — sosie probable, NE PAS diffuser"
+      ],
+      "alerte_arnaque_probable": true
+    },
+    {
+      "sujet": "COMMERCE, OFFRE D'EMPLOI , FORMATION AU CAMEROUN ET GABON - Facebook",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://www.facebook.com/groups/1328661637543593/posts/2494941467582265/",
+          "domaine": "facebook.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🔴 facebook.com ressemble au domaine officiel facebook.com/business/learn — sosie probable, NE PAS diffuser"
+      ],
+      "alerte_arnaque_probable": true
+    },
+    {
+      "sujet": "Offre d'emploi responsable d'exploitation snack lounge et restaurant à Douala - Facebook",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://www.facebook.com/100067123277426/posts/urgent-offre-demploi-douala-nous-recherchons-pour-le-compte-dun-de-nos-clients-u/1466588905588538/",
+          "domaine": "facebook.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🔴 facebook.com ressemble au domaine officiel facebook.com/business/learn — sosie probable, NE PAS diffuser"
+      ],
+      "alerte_arnaque_probable": true
+    },
+    {
+      "sujet": "BeLife Insurance Recrute 01 Chargé(e) Recrutement et Formation RH (H/F) Cliquez ici pour ...",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://www.facebook.com/61580312801294/posts/belife-insurance-recrute-01-chargée-recrutement-et-formation-rh-hf-cliquez-ici-p/122150309403010426/",
+          "domaine": "facebook.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🔴 facebook.com ressemble au domaine officiel facebook.com/business/learn — sosie probable, NE PAS diffuser"
+      ],
+      "alerte_arnaque_probable": true
+    },
+    {
+      "sujet": "Association JFN Hightech recrute 4 consultants en entrepreneuriat et économie verte à ...",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://www.facebook.com/61580312801294/posts/association-jfn-hightech-recrute-04-consultant-individuel-expert-court-terme-en/122150308995010426/",
+          "domaine": "facebook.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🔴 facebook.com ressemble au domaine officiel facebook.com/business/learn — sosie probable, NE PAS diffuser"
+      ],
+      "alerte_arnaque_probable": true
+    },
+    {
+      "sujet": "Go To Digital recrute formateur et gestionnaire support logiciel à Douala - Facebook",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://www.facebook.com/61580312801294/posts/go-to-digital-g2d-recrute-01-formateurtrice-gestionnaire-du-support-logiciel-hf/122150292135010426/",
+          "domaine": "facebook.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🔴 facebook.com ressemble au domaine officiel facebook.com/business/learn — sosie probable, NE PAS diffuser"
+      ],
+      "alerte_arnaque_probable": true
+    },
+    {
+      "sujet": "Offres d'emploi : Chargé de Suivi à Douala - Optioncarriere.cm",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://www.optioncarriere.cm/emploi-charge-de-suivi/Douala",
+          "domaine": "optioncarriere.cm"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : optioncarriere.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "OPPORTUNITÉ D'EMPLOI – COVAGRO RECRUTE ! Dans le cadre du développement et de ...",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://www.facebook.com/100067123277426/posts/opportunité-demploi-covagro-recrute-dans-le-cadre-du-développement-et-de-la-mode/1466142738966488/",
+          "domaine": "facebook.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🔴 facebook.com ressemble au domaine officiel facebook.com/business/learn — sosie probable, NE PAS diffuser"
+      ],
+      "alerte_arnaque_probable": true
+    },
+    {
+      "sujet": "OPPORTUNITÉ D'EMPLOI AU CAMEROUN : L'AMBASSADE DE FRANCE RECRUTE ...",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://www.instagram.com/p/Dg3pkFzDVGs/",
+          "domaine": "instagram.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : instagram.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Offre d'emploi comptable à Douala Brazzaville avec salaire 100 000 FCFA - Facebook",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://www.facebook.com/100067123277426/posts/offre-demploi-recrutement-dune-comptable-dans-le-cadre-du-renforcement-de-ses-ac/1465980678982694/",
+          "domaine": "facebook.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🔴 facebook.com ressemble au domaine officiel facebook.com/business/learn — sosie probable, NE PAS diffuser"
+      ],
+      "alerte_arnaque_probable": true
+    },
+    {
+      "sujet": "COMMERCE, OFFRE D'EMPLOI , FORMATION AU CAMEROUN ET GABON - Facebook",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://www.facebook.com/groups/1328661637543593/posts/2494475974295481/",
+          "domaine": "facebook.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🔴 facebook.com ressemble au domaine officiel facebook.com/business/learn — sosie probable, NE PAS diffuser"
+      ],
+      "alerte_arnaque_probable": true
+    },
+    {
+      "sujet": "L'institut de recherche indépendant World Resources Institute (WRI) recrute - 12 décembre 2026",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-12",
+      "liens": [
+        {
+          "lien": "https://yop.l-frii.com/linstitut-de-recherche-independant-world-resources-institute-wri-recrute-12-decembre-2026/",
+          "domaine": "yop.l-frii.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : yop.l-frii.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Le CICR recrute pour ces 03 postes - 12 décembre 2026 - YOP L-FRII",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-12",
+      "liens": [
+        {
+          "lien": "https://yop.l-frii.com/le-cicr-recrute-pour-ces-03-postes-12-decembre-2026/",
+          "domaine": "yop.l-frii.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : yop.l-frii.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Yas Sénégal recrute son/sa prochain Head of Strategy Transformation - 12 Décembre 2026",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-12",
+      "liens": [
+        {
+          "lien": "https://yop.l-frii.com/yas-senegal-recrute-son-sa-prochain-head-of-strategy-transformation-12-decembre-2026/",
+          "domaine": "yop.l-frii.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : yop.l-frii.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "L'ONG internationale de développement FHI 360 recrute – 12 décembre 2026 - YOP L-FRII",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-12",
+      "liens": [
+        {
+          "lien": "https://yop.l-frii.com/long-internationale-de-developpement-fhi-360-recrute-12-decembre-2026/",
+          "domaine": "yop.l-frii.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : yop.l-frii.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Sébastien Haller : \"En Premier League, un attaquant a plus de liberté…\" - Africa Top Sports",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://africatopsports.com/football/sebastien-haller-en-premier-league-un-attaquant-a-plus-de-liberte/",
+          "domaine": "africatopsports.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : africatopsports.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Sénégal : la CAN, Thiaw ne regrette rien - Maxifoot",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://m.maxifoot.fr/senegal/la-can-thiaw-ne-regrette-rien-foot-469579.htm",
+          "domaine": "m.maxifoot.fr"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : m.maxifoot.fr — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Sénégal / Concours d'entrée à l'ENA - session 2026 : les résultats des tests ... - YOP L-FRII",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://yop.l-frii.com/senegal-concours-dentree-a-lena-session-2026-les-resultats-des-tests-psychotechniques-du-cycle-b-direct-sont-disponibles/",
+          "domaine": "yop.l-frii.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : yop.l-frii.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Concours Nafar Qurân à Dakar Arena : embouteillages monstres, fermeture de la sortie 11 ...",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://www.seneweb.com/fr/news/Religion/concours-nafar-quran-a-dakar-arena-embouteillages-monstres-fermeture-de-la-sortie-11-de-diamniadio_n_999006310.html",
+          "domaine": "seneweb.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : seneweb.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Ziguinchor : Les personnes à mobilité réduite chargent les autorités locales - Seneweb",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://www.seneweb.com/fr/news/Societe/ziguinchor-les-personnes-a-mobilite-reduite-chargent-les-autorites-locales-les-premieres-a-bafouer-leurs-droits_n_999006329.html",
+          "domaine": "seneweb.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : seneweb.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Offre d'emploi à mbour saly ngaparou somone - Facebook",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://www.facebook.com/groups/2767116616757898/posts/4233569393445939/",
+          "domaine": "facebook.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🔴 facebook.com ressemble au domaine officiel facebook.com/business/learn — sosie probable, NE PAS diffuser"
+      ],
+      "alerte_arnaque_probable": true
+    },
+    {
+      "sujet": "Concours Nafar Al Quran à Dakar Arena : ce qui s'est réellement passé autour du décès d ...",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://www.seneweb.com/fr/news/Actualites/concours-nafar-al-quran-a-dakar-arena-ce-qui-sest-reellement-passe-autour-du-deces-dun-jeune-homme-a-diamniadio_n_999006322.html",
+          "domaine": "seneweb.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : seneweb.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Sénégal : la CAN, Niakhaté assume tout - Maxifoot",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://m.maxifoot.fr/senegal/la-can-niakhate-assume-tout-foot-469561.htm",
+          "domaine": "m.maxifoot.fr"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : m.maxifoot.fr — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Profil SN recrute un Ingénieur Etude et Développement Core Banking System. - Facebook",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://www.facebook.com/groups/offredemploidakar/posts/4309491609341985/",
+          "domaine": "facebook.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🔴 facebook.com ressemble au domaine officiel facebook.com/business/learn — sosie probable, NE PAS diffuser"
+      ],
+      "alerte_arnaque_probable": true
+    },
+    {
+      "sujet": "African American Homes recrute des interprètes téléphoniques multiling... | TikTok",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://www.tiktok.com/@lambassadeurdelunchk/video/7718790800053701927",
+          "domaine": "tiktok.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : tiktok.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Dakar Aréna : face à l'affluence, Al Badri reporte le concours « Nafar Al Xuran - Seneweb",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://www.seneweb.com/fr/news/Religion/dakar-arena-face-a-laffluence-al-badri-reporte-le-concours-nafar-al-xuran_n_999006307.html",
+          "domaine": "seneweb.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : seneweb.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Kiiraay Ziguinchor : une guerre des clans ouverte entre fondateurs et partisans de Yankhoba Diémé",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://www.seneweb.com/fr/news/Politique/kiiraay-ziguinchor-une-guerre-des-clans-ouverte-entre-fondateurs-et-partisans-de-yankhoba-dieme_n_999006299.html",
+          "domaine": "seneweb.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : seneweb.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Directeur(trice) de projet FCI Sénégal - World Vision",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://jobcornerr.com/offers/eb56aaa3-52ef-4b95-a835-435151283e66",
+          "domaine": "jobcornerr.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : jobcornerr.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Sénégal Recrutement GALAM SA : Technicien Métallurgiste (Ngary, Kédougou - Instagram",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://www.instagram.com/p/Dg4WHVilQ6S/",
+          "domaine": "instagram.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : instagram.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Offres d'emploi : Agent Commercial à Mbour - Optioncarriere.sn",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://www.optioncarriere.sn/emploi-agent-commercial/Mbour",
+          "domaine": "optioncarriere.sn"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : optioncarriere.sn — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "BAD Côte d'Ivoire : 78,5 milliards pour rogner les exonérations - Afrique-sur7",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://www.afrique-sur7.fr/bad-cote-divoire-pret-78-milliards-pategi-reformes",
+          "domaine": "afrique-sur7.fr"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : afrique-sur7.fr — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "DYLA Lionel, Consultant en Droit et justice, Formation professionnelle, Gestion de projet ...",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://consult.africa/consultant/djoro-yoboukoua-lionel-arnaud/",
+          "domaine": "consult.africa"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : consult.africa — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Côte d'Ivoire : La sécurité au cœur et partenariats de raison - Timbuktu Institute",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://timbuktu-institute.org/index.php/toutes-l-actualites/item/1911-cote-d-ivoire-la-securite-au-coeur-et-partenariats-de-raison",
+          "domaine": "timbuktu-institute.org"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : timbuktu-institute.org — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Le financement des PME au cœur du défi de l'emploi en Afrique - AGENCE ECOFIN",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://www.agenceecofin.com/actualites-industries/1312-144376-le-financement-des-pme-au-c-ur-du-defi-de-l-emploi-en-afrique",
+          "domaine": "agenceecofin.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : agenceecofin.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Burkina Faso : des missiles contre qui, pour quelle guerre ? - LSi Africa",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://www.lsi-africa.com/fr/chroniques/burkina-faso-milles-ibrahim-traore-cote-d-ivoire-france-souverainete.html",
+          "domaine": "lsi-africa.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : lsi-africa.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Côte d'Ivoire : à Yopougon, Boyo-Boya mobilise la solidarité autour des mosquées et ... - Koaci",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://www.koaci.com/article/2026/12/13/cote-divoire/politique/cote-divoire-a-yopougon-boyo-boya-mobilise-la-solidarite-autour-des-mosquees-et-reaffirme-son-attachement-au-ministre-adama-kamara_203632.html",
+          "domaine": "koaci.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : koaci.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Fistule obstétricale : le Bénin représenté à la conférence mondiale de Dakar",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://beninwebtv.bj/benin-fistule-obstetricale-conference-dakar-decembre-2026/",
+          "domaine": "beninwebtv.bj"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : beninwebtv.bj — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Côte d'Ivoire : Ariel Sheney marks his return to a major Abidjan stage - Bénin Web TV",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://beninwebtv.bj/en/cote-divoire-ariel-sheney-marks-his-return-to-a-major-abidjan-stage/",
+          "domaine": "beninwebtv.bj"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : beninwebtv.bj — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Coalition SECTEUR éducation formation de Côte d'Ivoire - Facebook",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://www.facebook.com/groups/979149855601907/posts/3497819693734898/",
+          "domaine": "facebook.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🔴 facebook.com ressemble au domaine officiel facebook.com/business/learn — sosie probable, NE PAS diffuser"
+      ],
+      "alerte_arnaque_probable": true
+    },
+    {
+      "sujet": "L'UE mobilise plus de 211 millions $ pour accélérer l'intégration et la croissance ...",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://www.agenceecofin.com/actualites/1312-144374-lue-mobilise-plus-de-211-millions-pour-accelerer-lintegration-et-la-croissance-economique-en-afrique-australe",
+          "domaine": "agenceecofin.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : agenceecofin.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "L'importance de la valorisation du patrimoine commun pour renforcer la coopération et l ...",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://www.aps.dz/fr/algerie/actualite-nationale/mxm3br0k-l-importance-de-la-valorisation-du-patrimoine-commun-pour-renforcer-la-cooperation-et-l-integration-africaines-soulignee",
+          "domaine": "aps.dz"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : aps.dz — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "L'Interview – Diaka Sidibé, Conseillère en charge de l'Éducation à la présidence de ... - Africa24 TV",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://africa24tv.com/linterview-diaka-sidibe-conseillere-en-charge-de-leducation-a-la-presidence-de-la-republique-de-guinee-notre-ambition-est-de-former-une-elite-guineenne-capable-de-repondre-aux-besoins/",
+          "domaine": "africa24tv.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : africa24tv.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Basketball/WBLA : «On a vu ce qui n'a pas marché lors de notre premier match et on va se ...",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://actualite.cd/index.php/2026/12/13/basketballwbla-vu-ce-qui-na-pas-marche-lors-de-notre-premier-match-et-va-se-battre",
+          "domaine": "actualite.cd"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : actualite.cd — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Afrique : 294 accords pour décloisonner le ciel africain - Africa24 TV",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://africa24tv.com/afrique-294-accords-pour-decloisonner-le-ciel-africain/",
+          "domaine": "africa24tv.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : africa24tv.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "CAN 2025: \"Je le referais\", Niakhaté ne regrette pas d'avoir quitté le terrain avec le Sénégal ...",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://rmcsport.bfmtv.com/football/coupe-d-afrique-des-nations/can-2025-je-le-referais-niakhate-ne-regrette-pas-d-avoir-quitte-le-terrain-avec-le-senegal-lors-de-la-finale-face-au-maroc_AV-202612130346.html",
+          "domaine": "rmcsport.bfmtv.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : rmcsport.bfmtv.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Côte d'Ivoire : Songon-Dagbé, à l'initiative de la chefferie, 200 enfants bénéficient de cartes ...",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://www.koaci.com/article/2026/12/13/cote-divoire/societe/cote-divoire-songon-dagbe-a-linitiative-de-la-chefferie-200-enfants-beneficient-de-cartes-dassurance-maladie_203626.html",
+          "domaine": "koaci.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : koaci.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Afrique : Namira Negm, directrice de l'Observatoire africain des migrations - Africa24 TV",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://africa24tv.com/afrique-namira-negm-directrice-de-lobservatoire-africain-des-migrations/",
+          "domaine": "africa24tv.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : africa24tv.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Formation innovante pour futurs conducteurs de poids lourds en Jamaïque - MAXImini.com",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://www.maximini.com/jamaique/formation-innovante-pour-futurs-conducteurs-de-poids-lourds-en-jamaique-65003",
+          "domaine": "maximini.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : maximini.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "« Quelle déception » : Nourane Foster réagit aux recours du MRC et d'Elimbi Lobé contre son parti",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://actucameroun.com/2026/12/13/quelle-deception-nourane-foster-reagit-aux-recours-du-mrc-et-delimbi-lobe-contre-son-parti/",
+          "domaine": "actucameroun.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : actucameroun.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Sélection de 288 jeunes pour une formation gratuite - Jobs à Yaoundé, Douala | HireMe",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://hireme237.com/jobs/selection-de-288-jeunes-pour-une-formation-gratuite-yaounde-cameroun",
+          "domaine": "hireme237.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : hireme237.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "ELECAM : le cadre du RDPC qui accuse l'institution de « piocher » des pièces - Camer.be",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://www.camer.be/presse/media/cameroun-elecam-le-cadre-du-rdpc-qui-accuse-linstitution-de-piocher-des-pieces",
+          "domaine": "camer.be"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : camer.be — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Recrutement Cameroun : Gestion, comptabilité, finance - Profil CV N° 1279388 - Emploi.cm",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://www.emploi.cm/recrutement-cameroun-cv/1279388",
+          "domaine": "emploi.cm"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : emploi.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Revue de presse économique de la semaine du 7 au 13 décembre 2026 au Cameroun",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://actucameroun.com/2026/12/13/revue-de-presse-economique-de-la-semaine-du-7-au-13-decembre-2026-au-cameroun/",
+          "domaine": "actucameroun.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : actucameroun.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Examen National DQP 2023 au Cameroun | PDF - Scribd",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://de.scribd.com/document/725447939/EXAMEN-NATIONAL-DQP",
+          "domaine": "de.scribd.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : de.scribd.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "3 choses à savoir sur Kaïl Boudache, la pépite algérienne de l'OL - AfricaFoot",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://africafoot.com/3-choses-a-savoir-sur-kail-boudache-la-pepite-algerienne-de-lol/",
+          "domaine": "africafoot.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : africafoot.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Le Gouvernement camerounais offre 288 bourses de formation gratuite à des jeunes ... - Facebook",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://www.facebook.com/61556699934772/posts/le-gouvernement-camerounais-offre-288-bourses-de-formation-gratuite-à-des-jeunes/122438221964223331/",
+          "domaine": "facebook.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🔴 facebook.com ressemble au domaine officiel facebook.com/business/learn — sosie probable, NE PAS diffuser"
+      ],
+      "alerte_arnaque_probable": true
+    },
+    {
+      "sujet": "Recrutement Cameroun : Métiers du BTP - Profil CV N° 1279375 - Bac - Emploi.cm",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://www.emploi.cm/recrutement-cameroun-cv/1279375",
+          "domaine": "emploi.cm"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : emploi.cm — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Stage FPGA: Développement d'une IP FPGA CAN BUS (H/F) - Aérocontact",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://www.aerocontact.com/stage-aeronautique/stage-fpga-developpement-d-une-ip-fpga-can-bus-fh~1215426.html",
+          "domaine": "aerocontact.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : aerocontact.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "centre de formation BEAUTÉ - DoualaTour",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://doualatour.net/index.php?id=sicest&pageur=3&region=Littoral&pays=Cameroun&categorie=Beaute&secteur=centre de formation",
+          "domaine": "doualatour.net"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : doualatour.net — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Fiche Technique : formation bilan carbone Cameroun - cabinet environnement",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://cabinet-environnement.com/wp-content/uploads/2026/12/formation-bilan-carbone-cameroun.pdf",
+          "domaine": "cabinet-environnement.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : cabinet-environnement.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Stage de technicien marketing — Entreprise privée (offre diffusée par le FNE) | JoobAf",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://www.joobaf.com/offre/stage-de-technicien-marketing-entreprise-privee-offre-diffusee-par-le-fne-a9c9db",
+          "domaine": "joobaf.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : joobaf.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Stage de vacances en Informatique et Comptabilité de Gestion au Cabinet EPEE & BELL",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://cm.afribaba.com/yaounde/stage-de-vacances-en-informatique-et-comptabilite-de-gestion-au-cabinet-epee-bell-135079.html",
+          "domaine": "cm.afribaba.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : cm.afribaba.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "OPPORTUNITÉ D'EMPLOI AU CAMEROUN : L'AMBASSADE DE FRANCE RECRUTE ...",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://www.facebook.com/macdonaldkom/posts/opportunité-demploi-au-cameroun-lambassade-de-france-recrute-vous-rêvez-de-trava/41103858509205046/",
+          "domaine": "facebook.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🔴 facebook.com ressemble au domaine officiel facebook.com/business/learn — sosie probable, NE PAS diffuser"
+      ],
+      "alerte_arnaque_probable": true
+    },
+    {
+      "sujet": "Ouest : Le contentieux des municipales s'emballe à Bafoussam - Actu Cameroun",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-12",
+      "liens": [
+        {
+          "lien": "https://actucameroun.com/2026/12/13/ouest-le-contentieux-des-municipales-semballe-a-bafoussam/",
+          "domaine": "actucameroun.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : actucameroun.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Lave ʻaʻā à surface scoriacée — Formation · Mont Cameroun - Read the Landscape",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-12",
+      "liens": [
+        {
+          "lien": "https://www.readthelandscape.com/fr/landforms/aa-lava/",
+          "domaine": "readthelandscape.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : readthelandscape.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Sénégal : la Fondation Konrad Adenauer célèbre un demi-siècle de partenariat - DAKARACTU.COM",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://www.dakaractu.com/Senegal-la-Fondation-Konrad-Adenauer-celebre-un-demi-siecle-de-partenariat_a279160.html",
+          "domaine": "dakaractu.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : dakaractu.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Riolo Club : \"Je ne REGRETTE RIEN \" Thiaw assume d'avoir quitté le terrain lors de Maroc",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://rmcsport.bfmtv.com/football/video-riolo-club-je-ne-regrette-rien-thiaw-assume-d-avoir-quitte-le-terrain-lors-de-maroc-senegal_VN-202612130394.html",
+          "domaine": "rmcsport.bfmtv.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : rmcsport.bfmtv.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "\"Les gens n'ont pas vu ce qu'il s'est passé\": les vérités de Pape Thiaw sur la finale de la ...",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://rmcsport.bfmtv.com/football/coupe-d-afrique-des-nations/les-gens-n-ont-pas-vu-ce-qu-il-s-est-passe-les-verites-de-pape-thiaw-sur-la-finale-de-la-can-maroc-senegal_AN-202612130391.html",
+          "domaine": "rmcsport.bfmtv.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : rmcsport.bfmtv.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Mondial U17 : le Sénégal s'offre le bronze mondial et prend sa revanche sur la France",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://xalimasn.com/2026/12/13/mondial-u17-le-senegal-soffre-le-bronze-mondial-et-prend-sa-revanche-sur-la-france/",
+          "domaine": "xalimasn.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🔴 xalimasn.com ressemble au domaine officiel alima.ngo — sosie probable, NE PAS diffuser"
+      ],
+      "alerte_arnaque_probable": true
+    },
+    {
+      "sujet": "Fonction publique : 26 894 nouveaux recrutements en 2027 - La Presse de Tunisie",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://www.lapresse.tn/2026/12/13/fonction-publique-26-894-nouveaux-recrutements-en-2027/",
+          "domaine": "lapresse.tn"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : lapresse.tn — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Démarchage, attractivité, accueil des supporters: comment Pape Thiaw explique la hausse ...",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://rmcsport.bfmtv.com/football/equipe-senegal/demarchage-attractivite-accueil-des-supporters-comment-pape-thiaw-explique-la-hausse-du-recrutement-de-binationaux-en-equipe-du-senegal_AV-202612130410.html",
+          "domaine": "rmcsport.bfmtv.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : rmcsport.bfmtv.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Sénégal : Entre naufrages migratoires et vents géopolitiques russes - Timbuktu Institute",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://timbuktu-institute.org/index.php/toutes-l-actualites/item/1907-senegal-entre-naufrages-migratoires-et-vents-geopolitiques-russes",
+          "domaine": "timbuktu-institute.org"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : timbuktu-institute.org — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Thiès : un don de 400 culottes menstruelles réutilisables aux pensionnaires de l'INEFJA",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://aps.sn/thies-don-de-400-culottes-menstruelles-reutilisables-aux-pensionnaires-de-linefja/",
+          "domaine": "aps.sn"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : aps.sn — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Beach soccer : Octavio, la CAN, la formation … Les confidences de M'hamed Manar",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://snrtnews.com/fr/article/beach-soccer-octavio-la-can-la-formation-les-confidences-de-mhamed-manar-164078",
+          "domaine": "snrtnews.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : snrtnews.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Économie sociale et solidaire: Dr Alioune Dione mise sur les partenariats pour renforcer l ...",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://www.leral.net/Economie-sociale-et-solidaire-Dr-Alioune-Dione-mise-sur-les-partenariats-pour-renforcer-l-emploi-et-le-developpement_a413158.html",
+          "domaine": "leral.net"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : leral.net — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Coupe du monde U17 2026: l'Italie bat l'Espagne en finale et s'offre la Coupe du monde ...",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://www.lavenir.net/sports/football/2026/12/13/coupe-du-monde-u17-2026-litalie-bat-lespagne-en-finale-et-soffre-la-coupe-du-monde-apres-leuro-le-senegal-3e-CWS4UKMB6ZG33BDW6NAS5LDAXI/",
+          "domaine": "lavenir.net"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : lavenir.net — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Kolda : Abdourahamane Baldé dévoile les 12 projets de son programme - Senego.com",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://senego.com/kolda-abdourahamane-balde-devoile-les-12-projets-de-son-programme-12-12_2034525.html",
+          "domaine": "senego.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : senego.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Drones civils : les ambitions du premier fabricant algérien agréé - Twala",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://twala.info/fr/fil-actualite/drones-civils-algerie-crti-sky-tec-fabrication-agrement/",
+          "domaine": "twala.info"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : twala.info — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Mondial U17 : Lamine Sané, le bâtisseur des Lionceaux, savoure le bronze et rêve d'une ...",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://www.seneplus.com/article/mondial-u17-lamine-sane-le-batisseur-des-lionceaux-savoure-le-bronze-et-reve-dune-releve",
+          "domaine": "seneplus.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : seneplus.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "\"Si c'était à refaire...\" : face au Maroc, Moussa Niakhaté ne regrette pas d'avoir quitté le terrain",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://www.afrik-foot.com/si-cetait-a-refaire-face-au-maroc-moussa-niakhate-ne-regrette-pas-davoir-quitte-le-terrain",
+          "domaine": "afrik-foot.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : afrik-foot.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Pape Thiaw fait de nouvelles déclarations sur la finale Maroc- Sénégal - Yahoo! Actualités",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://fr.news.yahoo.com/sport/tenté-salir-image-noublieront-nom-155509998.html",
+          "domaine": "fr.news.yahoo.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : fr.news.yahoo.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Coupe du monde U17: pas de médaille de bronze pour l'équipe de France, battue par le Sénégal",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://rmcsport.bfmtv.com/football/equipe-de-france/coupe-du-monde-u17-pas-de-medaille-de-bronze-pour-l-equipe-de-france-battue-par-le-senegal_AN-202612130302.html",
+          "domaine": "rmcsport.bfmtv.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : rmcsport.bfmtv.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Le « Creative Camp », un espace de formation à Constantine - L'Expression: Culture",
+      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://www.lexpressiondz.com/culture/le-creative-camp-un-espace-de-formation-a-constantine-412213",
+          "domaine": "lexpressiondz.com"
+        }
+      ],
+      "statut": "a_valider",
+      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
+      "diagnostic": [
+        "🟡 domaine inconnu : lexpressiondz.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
+      ]
+    },
+    {
+      "sujet": "Recruter",
+      "expediteur": "relais afriqueemplois.com",
+      "recu_le": "2026-12-13",
+      "liens": [],
+      "emails": [],
+      "pays": "Cameroun",
+      "expire": "2026-12-27",
+      "type": "emploi",
+      "organisation": "afriqueemplois.com",
+      "lien_relais": "https://afriqueemplois.com/recruteur/decouvrir",
+      "etiquettes": [],
+      "id_origine": "afriqueemplois-51bb5b2854",
+      "texte_relais": "Offre publiée sur le site officiel. Détails et candidature sur la page officielle.",
+      "statut": "a_valider",
+      "_rappel": "Offre lue sur un RELAIS. Règle : on publie uniquement depuis la page officielle de l'organisme. Si un domaine ci-dessus est bien officiel, l'ajouter à domaines_confiance.json : la suite devient automatique.",
+      "diagnostic": [
+        "aucun lien exploitable"
+      ]
+    },
+    {
+      "sujet": "Niveau BEPC SUPERVISEURS POUR ENTREPRISE DE SECURITE Entreprise : DREAM JOB EXPESSLieu : ABIDJANType de contrat : CDDDate limite : 15/12/202",
+      "expediteur": "relais afriqueemplois.com",
+      "recu_le": "2026-12-13",
+      "liens": [],
+      "emails": [],
+      "pays": "Cameroun",
+      "expire": "2026-12-27",
+      "type": "formation",
+      "organisation": "afriqueemplois.com",
+      "lien_relais": "https://afriqueemplois.com/post/44397",
+      "etiquettes": [
+        "burkina faso",
+        "burkina faso"
+      ],
+      "id_origine": "afriqueemplois-fef9131064",
+      "texte_relais": "Offre publiée sur le site officiel. Détails et candidature sur la page officielle.",
+      "statut": "a_valider",
+      "_rappel": "Offre lue sur un RELAIS. Règle : on publie uniquement depuis la page officielle de l'organisme. Si un domaine ci-dessus est bien officiel, l'ajouter à domaines_confiance.json : la suite devient automatique.",
+      "diagnostic": [
+        "⛔ étiquette « burkina faso » sur l'article du relais : hors pays cible"
+      ],
+      "hors_cible": true
+    },
+    {
+      "sujet": "Non Précisé SOPAMIB BOUBOULOU SA recrute 08 agents polyvalents de base-vie et 10 opérateurs de benne SOPAMIB BOUBOULOU SA recrute : Huit (08",
+      "expediteur": "relais afriqueemplois.com",
+      "recu_le": "2026-12-13",
+      "liens": [],
+      "emails": [],
+      "pays": "Cameroun",
+      "expire": "2026-12-27",
+      "type": "formation",
+      "organisation": "afriqueemplois.com",
+      "lien_relais": "https://afriqueemplois.com/post/44959",
+      "etiquettes": [
+        "burkina faso",
+        "burkina faso"
+      ],
+      "id_origine": "afriqueemplois-7cf6498672",
+      "texte_relais": "Offre publiée sur le site officiel. Détails et candidature sur la page officielle.",
+      "statut": "a_valider",
+      "_rappel": "Offre lue sur un RELAIS. Règle : on publie uniquement depuis la page officielle de l'organisme. Si un domaine ci-dessus est bien officiel, l'ajouter à domaines_confiance.json : la suite devient automatique.",
+      "diagnostic": [
+        "⛔ étiquette « burkina faso » sur l'article du relais : hors pays cible"
+      ],
+      "hors_cible": true
+    },
+    {
+      "sujet": "EXCLUSIF Niveau BAC+2 AMREF Health Africa recrute un(e) Comptable principal et un(e) Logisticien.ne Amref Health Africa est la plus grande o",
+      "expediteur": "relais afriqueemplois.com",
+      "recu_le": "2026-12-13",
+      "liens": [],
+      "emails": [],
+      "pays": "Cameroun",
+      "expire": "2026-12-27",
+      "type": "stage",
+      "organisation": "afriqueemplois.com",
+      "lien_relais": "https://afriqueemplois.com/post/44958",
+      "etiquettes": [
+        "burkina faso",
+        "burkina faso"
+      ],
+      "id_origine": "afriqueemplois-faddecf914",
+      "texte_relais": "Offre publiée sur le site officiel. Détails et candidature sur la page officielle.",
+      "statut": "a_valider",
+      "_rappel": "Offre lue sur un RELAIS. Règle : on publie uniquement depuis la page officielle de l'organisme. Si un domaine ci-dessus est bien officiel, l'ajouter à domaines_confiance.json : la suite devient automatique.",
+      "diagnostic": [
+        "⛔ étiquette « burkina faso » sur l'article du relais : hors pays cible"
+      ],
+      "hors_cible": true
+    },
+    {
+      "sujet": "Multiple Bielmera Mining recrute 02 Superviseurs HSE et 01 Ingénieur de procédé d'usine Bielmera MiningUne exploitation minière par nous, et",
+      "expediteur": "relais afriqueemplois.com",
+      "recu_le": "2026-12-13",
+      "liens": [
+        {
+          "lien": "https://bielmeramining.bf",
+          "domaine": "bielmeramining.bf"
+        }
+      ],
+      "emails": [
+        "recrutement@bielmeramining.bf"
+      ],
+      "pays": "Cameroun",
+      "expire": "2026-12-27",
+      "type": "formation",
+      "organisation": "afriqueemplois.com",
+      "lien_relais": "https://afriqueemplois.com/post/44948",
+      "etiquettes": [
+        "burkina faso",
+        "burkina faso"
+      ],
+      "id_origine": "afriqueemplois-275b8d3bb7",
+      "texte_relais": "Offre publiée sur le site officiel. Détails et candidature sur la page officielle.",
+      "statut": "a_valider",
+      "_rappel": "Offre lue sur un RELAIS. Règle : on publie uniquement depuis la page officielle de l'organisme. Si un domaine ci-dessus est bien officiel, l'ajouter à domaines_confiance.json : la suite devient automatique.",
+      "diagnostic": [
+        "⛔ étiquette « burkina faso » sur l'article du relais : hors pays cible"
+      ],
+      "hors_cible": true
+    },
+    {
+      "sujet": "Multiple ECCA recrute un (01) chauffeur EmbaucheLe Cabinet Expertise Comptable Compaoré et Associés (ECCA), recrute UN (01) CHAUFFEUR pour l",
+      "expediteur": "relais afriqueemplois.com",
+      "recu_le": "2026-12-13",
+      "liens": [],
+      "emails": [],
+      "pays": "Cameroun",
+      "expire": "2026-12-27",
+      "type": "formation",
+      "organisation": "afriqueemplois.com",
+      "lien_relais": "https://afriqueemplois.com/post/44925",
+      "etiquettes": [
+        "burkina faso",
+        "burkina faso"
+      ],
+      "id_origine": "afriqueemplois-54a68bdeed",
+      "texte_relais": "Offre publiée sur le site officiel. Détails et candidature sur la page officielle.",
+      "statut": "a_valider",
+      "_rappel": "Offre lue sur un RELAIS. Règle : on publie uniquement depuis la page officielle de l'organisme. Si un domaine ci-dessus est bien officiel, l'ajouter à domaines_confiance.json : la suite devient automatique.",
+      "diagnostic": [
+        "⛔ étiquette « burkina faso » sur l'article du relais : hors pays cible"
+      ],
+      "hors_cible": true
+    },
+    {
+      "sujet": "EXCLUSIF Niveau BAC+3 HUMAN PROJECT recrute 25 caissiers/ères VINGT-CINQ (25) CAISSIERS/ERES AVIS DE RECRUTEMENT 050-2026/HPG Le cabinet con",
+      "expediteur": "relais afriqueemplois.com",
+      "recu_le": "2026-12-13",
+      "liens": [],
+      "emails": [],
+      "pays": "Cameroun",
+      "expire": "2026-12-27",
+      "type": "emploi",
+      "organisation": "afriqueemplois.com",
+      "lien_relais": "https://afriqueemplois.com/post/44922",
+      "etiquettes": [
+        "burkina faso",
+        "burkina faso"
+      ],
+      "id_origine": "afriqueemplois-a875cd36e0",
+      "texte_relais": "Offre publiée sur le site officiel. Détails et candidature sur la page officielle.",
+      "statut": "a_valider",
+      "_rappel": "Offre lue sur un RELAIS. Règle : on publie uniquement depuis la page officielle de l'organisme. Si un domaine ci-dessus est bien officiel, l'ajouter à domaines_confiance.json : la suite devient automatique.",
+      "diagnostic": [
+        "⛔ étiquette « burkina faso » sur l'article du relais : hors pays cible"
+      ],
+      "hors_cible": true
+    },
+    {
+      "sujet": "EXCLUSIF Niveau BAC+2 Amref Health Africa recrute un(e) Comptable principal Comptable principalOuagadougou, Burkina Faso — Temps completOppo",
+      "expediteur": "relais afriqueemplois.com",
+      "recu_le": "2026-12-13",
+      "liens": [],
+      "emails": [],
+      "pays": "Cameroun",
+      "expire": "2026-12-27",
+      "type": "stage",
+      "organisation": "afriqueemplois.com",
+      "lien_relais": "https://afriqueemplois.com/post/44910",
+      "etiquettes": [
+        "burkina faso",
+        "burkina faso"
+      ],
+      "id_origine": "afriqueemplois-1b54b9cd6d",
+      "texte_relais": "Offre publiée sur le site officiel. Détails et candidature sur la page officielle.",
+      "statut": "a_valider",
+      "_rappel": "Offre lue sur un RELAIS. Règle : on publie uniquement depuis la page officielle de l'organisme. Si un domaine ci-dessus est bien officiel, l'ajouter à domaines_confiance.json : la suite devient automatique.",
+      "diagnostic": [
+        "⛔ étiquette « burkina faso » sur l'article du relais : hors pays cible"
+      ],
+      "hors_cible": true
     },
     {
       "sujet": "L'IRC recrute à nouveau - 12 décembre 2026 - YOP L-FRII",
@@ -549,70 +2467,6 @@
       "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
       "diagnostic": [
         "🟡 domaine inconnu : fr.linkedin.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
-      ]
-    },
-    {
-      "sujet": "Le CICR recrute pour ces 03 postes - 12 décembre 2026 - YOP L-FRII",
-      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
-      "recu_le": "2026-12-12",
-      "liens": [
-        {
-          "lien": "https://yop.l-frii.com/le-cicr-recrute-pour-ces-03-postes-12-decembre-2026/",
-          "domaine": "yop.l-frii.com"
-        }
-      ],
-      "statut": "a_valider",
-      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
-      "diagnostic": [
-        "🟡 domaine inconnu : yop.l-frii.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
-      ]
-    },
-    {
-      "sujet": "L'institut de recherche indépendant World Resources Institute (WRI) recrute - 12 décembre 2026",
-      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
-      "recu_le": "2026-12-12",
-      "liens": [
-        {
-          "lien": "https://yop.l-frii.com/linstitut-de-recherche-independant-world-resources-institute-wri-recrute-12-decembre-2026/",
-          "domaine": "yop.l-frii.com"
-        }
-      ],
-      "statut": "a_valider",
-      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
-      "diagnostic": [
-        "🟡 domaine inconnu : yop.l-frii.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
-      ]
-    },
-    {
-      "sujet": "L'ONG internationale de développement FHI 360 recrute – 12 décembre 2026 - YOP L-FRII",
-      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
-      "recu_le": "2026-12-12",
-      "liens": [
-        {
-          "lien": "https://yop.l-frii.com/long-internationale-de-developpement-fhi-360-recrute-12-decembre-2026/",
-          "domaine": "yop.l-frii.com"
-        }
-      ],
-      "statut": "a_valider",
-      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
-      "diagnostic": [
-        "🟡 domaine inconnu : yop.l-frii.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
-      ]
-    },
-    {
-      "sujet": "Yas Sénégal recrute son/sa prochain Head of Strategy Transformation - 12 Décembre 2026",
-      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
-      "recu_le": "2026-12-12",
-      "liens": [
-        {
-          "lien": "https://yop.l-frii.com/yas-senegal-recrute-son-sa-prochain-head-of-strategy-transformation-12-decembre-2026/",
-          "domaine": "yop.l-frii.com"
-        }
-      ],
-      "statut": "a_valider",
-      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
-      "diagnostic": [
-        "🟡 domaine inconnu : yop.l-frii.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
       ]
     },
     {
@@ -1102,22 +2956,6 @@
       ]
     },
     {
-      "sujet": "3 choses à savoir sur Kaïl Boudache, la pépite algérienne de l'OL - AfricaFoot",
-      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
-      "recu_le": "2026-12-13",
-      "liens": [
-        {
-          "lien": "https://africafoot.com/3-choses-a-savoir-sur-kail-boudache-la-pepite-algerienne-de-lol/",
-          "domaine": "africafoot.com"
-        }
-      ],
-      "statut": "a_valider",
-      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
-      "diagnostic": [
-        "🟡 domaine inconnu : africafoot.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
-      ]
-    },
-    {
       "sujet": "Insertion professionnelle en Côte d'Ivoire : 19 « Reines de Mon Refuge » prêtes à prendre leur envol",
       "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
       "recu_le": "2026-12-12",
@@ -1419,55 +3257,6 @@
       "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
       "diagnostic": [
         "🟡 domaine inconnu : rti.info — à vérifier UNE fois puis ajouter à domaines_confiance.json"
-      ]
-    },
-    {
-      "sujet": "Stage de vacances en Informatique et Comptabilité de Gestion au Cabinet EPEE & BELL",
-      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
-      "recu_le": "2026-12-13",
-      "liens": [
-        {
-          "lien": "https://cm.afribaba.com/yaounde/stage-de-vacances-en-informatique-et-comptabilite-de-gestion-au-cabinet-epee-bell-135079.html",
-          "domaine": "cm.afribaba.com"
-        }
-      ],
-      "statut": "a_valider",
-      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
-      "diagnostic": [
-        "🟡 domaine inconnu : cm.afribaba.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
-      ]
-    },
-    {
-      "sujet": "OPPORTUNITÉ D'EMPLOI AU CAMEROUN : L'AMBASSADE DE FRANCE RECRUTE ...",
-      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
-      "recu_le": "2026-12-13",
-      "liens": [
-        {
-          "lien": "https://www.facebook.com/macdonaldkom/posts/opportunité-demploi-au-cameroun-lambassade-de-france-recrute-vous-rêvez-de-trava/41103858509205046/",
-          "domaine": "facebook.com"
-        }
-      ],
-      "statut": "a_valider",
-      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
-      "diagnostic": [
-        "🔴 facebook.com ressemble au domaine officiel facebook.com/business/learn — sosie probable, NE PAS diffuser"
-      ],
-      "alerte_arnaque_probable": true
-    },
-    {
-      "sujet": "Ouest : Le contentieux des municipales s'emballe à Bafoussam - Actu Cameroun",
-      "expediteur": "Google Alertes — Veille Google Alertes — emploi/stage/concours, Cameroun · Côte d'Ivoire · Sénégal (toutes villes)",
-      "recu_le": "2026-12-12",
-      "liens": [
-        {
-          "lien": "https://actucameroun.com/2026/12/13/ouest-le-contentieux-des-municipales-semballe-a-bafoussam/",
-          "domaine": "actucameroun.com"
-        }
-      ],
-      "statut": "a_valider",
-      "_rappel": "Lien remonté par Google Alertes : vérifier sur le site OFFICIEL de l'organisme avant toute diffusion (jamais de publication automatique hors domaine de confiance).",
-      "diagnostic": [
-        "🟡 domaine inconnu : actucameroun.com — à vérifier UNE fois puis ajouter à domaines_confiance.json"
       ]
     },
     {
@@ -1953,122 +3742,6 @@
       ]
     },
     {
-      "sujet": "Recruter",
-      "expediteur": "relais afriqueemplois.com",
-      "recu_le": "2026-12-13",
-      "liens": [],
-      "emails": [],
-      "pays": "Cameroun",
-      "expire": "2026-12-27",
-      "type": "emploi",
-      "organisation": "afriqueemplois.com",
-      "lien_relais": "https://afriqueemplois.com/recruteur/decouvrir",
-      "etiquettes": [],
-      "id_origine": "afriqueemplois-51bb5b2854",
-      "texte_relais": "Offre publiée sur le site officiel. Détails et candidature sur la page officielle.",
-      "statut": "a_valider",
-      "_rappel": "Offre lue sur un RELAIS. Règle : on publie uniquement depuis la page officielle de l'organisme. Si un domaine ci-dessus est bien officiel, l'ajouter à domaines_confiance.json : la suite devient automatique.",
-      "diagnostic": [
-        "aucun lien exploitable"
-      ]
-    },
-    {
-      "sujet": "Niveau BEPC SUPERVISEURS POUR ENTREPRISE DE SECURITE Entreprise : DREAM JOB EXPESSLieu : ABIDJANType de contrat : CDDDate limite : 15/12/202",
-      "expediteur": "relais afriqueemplois.com",
-      "recu_le": "2026-12-13",
-      "liens": [],
-      "emails": [],
-      "pays": "Cameroun",
-      "expire": "2026-12-27",
-      "type": "formation",
-      "organisation": "afriqueemplois.com",
-      "lien_relais": "https://afriqueemplois.com/post/44397",
-      "etiquettes": [
-        "burkina faso",
-        "burkina faso"
-      ],
-      "id_origine": "afriqueemplois-fef9131064",
-      "texte_relais": "Offre publiée sur le site officiel. Détails et candidature sur la page officielle.",
-      "statut": "a_valider",
-      "_rappel": "Offre lue sur un RELAIS. Règle : on publie uniquement depuis la page officielle de l'organisme. Si un domaine ci-dessus est bien officiel, l'ajouter à domaines_confiance.json : la suite devient automatique.",
-      "diagnostic": [
-        "⛔ étiquette « burkina faso » sur l'article du relais : hors pays cible"
-      ],
-      "hors_cible": true
-    },
-    {
-      "sujet": "Multiple ECCA recrute un (01) chauffeur EmbaucheLe Cabinet Expertise Comptable Compaoré et Associés (ECCA), recrute UN (01) CHAUFFEUR pour l",
-      "expediteur": "relais afriqueemplois.com",
-      "recu_le": "2026-12-13",
-      "liens": [],
-      "emails": [],
-      "pays": "Cameroun",
-      "expire": "2026-12-27",
-      "type": "formation",
-      "organisation": "afriqueemplois.com",
-      "lien_relais": "https://afriqueemplois.com/post/44925",
-      "etiquettes": [
-        "burkina faso",
-        "burkina faso"
-      ],
-      "id_origine": "afriqueemplois-54a68bdeed",
-      "texte_relais": "Offre publiée sur le site officiel. Détails et candidature sur la page officielle.",
-      "statut": "a_valider",
-      "_rappel": "Offre lue sur un RELAIS. Règle : on publie uniquement depuis la page officielle de l'organisme. Si un domaine ci-dessus est bien officiel, l'ajouter à domaines_confiance.json : la suite devient automatique.",
-      "diagnostic": [
-        "⛔ étiquette « burkina faso » sur l'article du relais : hors pays cible"
-      ],
-      "hors_cible": true
-    },
-    {
-      "sujet": "EXCLUSIF Niveau BAC+3 HUMAN PROJECT recrute 25 caissiers/ères VINGT-CINQ (25) CAISSIERS/ERES AVIS DE RECRUTEMENT 050-2026/HPG Le cabinet con",
-      "expediteur": "relais afriqueemplois.com",
-      "recu_le": "2026-12-13",
-      "liens": [],
-      "emails": [],
-      "pays": "Cameroun",
-      "expire": "2026-12-27",
-      "type": "emploi",
-      "organisation": "afriqueemplois.com",
-      "lien_relais": "https://afriqueemplois.com/post/44922",
-      "etiquettes": [
-        "burkina faso",
-        "burkina faso"
-      ],
-      "id_origine": "afriqueemplois-a875cd36e0",
-      "texte_relais": "Offre publiée sur le site officiel. Détails et candidature sur la page officielle.",
-      "statut": "a_valider",
-      "_rappel": "Offre lue sur un RELAIS. Règle : on publie uniquement depuis la page officielle de l'organisme. Si un domaine ci-dessus est bien officiel, l'ajouter à domaines_confiance.json : la suite devient automatique.",
-      "diagnostic": [
-        "⛔ étiquette « burkina faso » sur l'article du relais : hors pays cible"
-      ],
-      "hors_cible": true
-    },
-    {
-      "sujet": "EXCLUSIF Niveau BAC+2 Amref Health Africa recrute un(e) Comptable principal Comptable principalOuagadougou, Burkina Faso — Temps completOppo",
-      "expediteur": "relais afriqueemplois.com",
-      "recu_le": "2026-12-13",
-      "liens": [],
-      "emails": [],
-      "pays": "Cameroun",
-      "expire": "2026-12-27",
-      "type": "stage",
-      "organisation": "afriqueemplois.com",
-      "lien_relais": "https://afriqueemplois.com/post/44910",
-      "etiquettes": [
-        "burkina faso",
-        "burkina faso"
-      ],
-      "id_origine": "afriqueemplois-1b54b9cd6d",
-      "texte_relais": "Offre publiée sur le site officiel. Détails et candidature sur la page officielle.",
-      "statut": "a_valider",
-      "_rappel": "Offre lue sur un RELAIS. Règle : on publie uniquement depuis la page officielle de l'organisme. Si un domaine ci-dessus est bien officiel, l'ajouter à domaines_confiance.json : la suite devient automatique.",
-      "diagnostic": [
-        "⛔ étiquette « burkina faso » sur l'article du relais : hors pays cible"
-      ],
-      "hors_cible": true
-    },
-    {
       "sujet": "Niveau BAC+5 UEMOA recrute un Professionnel chargé des Transports Terrestres Professionnel chargé des Transports TerrestresDate limite : 29/",
       "expediteur": "relais afriqueemplois.com",
       "recu_le": "2026-12-13",
@@ -2173,50 +3846,6 @@
         "⛔ étiquette « burkina faso » sur l'article du relais : hors pays cible"
       ],
       "hors_cible": true
-    },
-    {
-      "sujet": "Bourses d’Études du Gouvernement Chinois 2026/2027 : 60 Bourses Complètes (Licence, Master, Doctorat – MESRI Sénégal)",
-      "expediteur": "relais concoursn.com",
-      "recu_le": "2026-12-11",
-      "liens": [
-        {
-          "lien": "https://campuschina.org",
-          "domaine": "campuschina.org"
-        },
-        {
-          "lien": "https://csa.cn",
-          "domaine": "csa.cn"
-        },
-        {
-          "lien": "https://recherche.gouv.sn",
-          "domaine": "recherche.gouv.sn"
-        }
-      ],
-      "emails": [],
-      "pays": "Sénégal",
-      "expire": "2027-01-02",
-      "type": "emploi",
-      "organisation": "",
-      "lien_relais": "https://concoursn.com/bourses-detudes-du-gouvernement-chinois-2026-2027-60-bourses-completes-licence-master-doctorat-mesri-senegal/",
-      "etiquettes": [
-        "Bourses",
-        "concours au senegal",
-        "epreuves",
-        "recrutement senegal",
-        "stages senegal",
-        "concours au senegal",
-        "epreuves"
-      ],
-      "id_origine": "concoursn_rss-773fc66875",
-      "texte_relais": "Le Ministre de l’Enseignement Supérieur, de la Recherche et de l’Innovation (MESRI) informe la communauté estudiantine qu’en vertu de la coopération académique entre le Sénégal et la République Populaire de Chine, le Gouvernement chinois offre soixante (60) bourses d’études complètes pour l’année universitaire 2026/2027. Ces bourses d’excellence couvrent tous les cycles universitaires (Licence, Master et Doctorat) dans l’ensemble des filières […]\n\nL’article Bourses d’Études du Gouvernement Chinois 2026/2027 : 60 Bourses Complètes (Licence, Master, Doctorat – MESRI Sénégal) est apparu en premier sur Concoursn.com .",
-      "statut": "a_valider",
-      "_rappel": "Offre lue sur un RELAIS. Règle : on publie uniquement depuis la page officielle de l'organisme. Si un domaine ci-dessus est bien officiel, l'ajouter à domaines_confiance.json : la suite devient automatique.",
-      "diagnostic": [
-        "🟡 campuschina.org est officiel mais la page n'a pas répondu (412 Client Error: Precondition Failed for url: https://campuschina.org/)",
-        "🟡 domaine inconnu : csa.cn — à vérifier UNE fois puis ajouter à domaines_confiance.json",
-        "🔴 recherche.gouv.sn ressemble au domaine officiel asp.gouv.sn — sosie probable, NE PAS diffuser"
-      ],
-      "alerte_arnaque_probable": true
     },
     {
       "sujet": "Recrutement au Sénégal : Le Grand Récapitulatif du 11 Décembre 2026 (Les candidatures sont ouvertes)",
