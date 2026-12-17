@@ -1,17 +1,19 @@
 name: Relais locaux (offres non vérifiées)
 
-# Va chercher chaque jour les offres d'emploi locales sur des sites relais LISIBLES
-# (louma-jobs.com, jobinfocamer.com) — les mêmes que celles visibles sur Google —
-# et les publie en « non vérifié » via l'edge function creer_offre (doublons refusés).
-# emploi.cm est exclu (protection anti-robots Cloudflare).
+# PROGRAMME QUOTIDIEN des offres locales — tourne sur GitHub, jamais sur le Mac.
+# Toutes les 6 heures : louma-jobs.com, jobinfocamer.com, offre-emploi.cm (flux RSS).
+# Une fois par jour (passage de 06h UTC) : emploi.cm / emploi.ci / emploisenegal.com via
+# l'index Google (API Serper) — ces sites refusent les robots, on ne force rien.
+# Publication en « non vérifié » via l'edge function creer_offre (doublons refusés).
+# Le passage finit EN ERREUR (rouge) si une source ne renvoie plus rien : rien ne s'éteint en silence.
 
 on:
   schedule:
-    - cron: "33 5 * * *"   # tous les jours ~06h33 au Cameroun
+    - cron: "33 */6 * * *"   # 00h33, 06h33, 12h33, 18h33 UTC
   workflow_dispatch:
     inputs:
       debug:
-        description: "Afficher le diagnostic des flux"
+        description: "Afficher le diagnostic des sources"
         type: boolean
         default: false
 
@@ -36,9 +38,13 @@ jobs:
 
       - name: Publier les offres relais locales
         env:
-          # URL et clé publique en clair (publiques). Seule la clé d'import est un secret.
+          # URL et clé publique en clair (publiques). Les clés d'import et Serper sont des secrets.
           SWIMPE_USINE_URL: https://nwvcsqqukgygudbjnryk.supabase.co/functions/v1/usine-fiches
           SWIMPE_ANON_KEY: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im53dmNzcXF1a2d5Z3VkYmpucnlrIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODYyOTAxNDUsImV4cCI6MjEwMTg2NjE0NX0.NRMeYaAkubvk97eRxoSz_2-9p7OdrvIeJG7Juv2VWp8
           SWIMPE_IMPORT_KEY: ${{ secrets.SWIMPE_IMPORT_KEY }}
+          # Facultatif : sans ce secret, la partie « emploi.cm via Google » est simplement signalée « pas encore branchée ».
+          SERPER_API_KEY: ${{ secrets.SERPER_API_KEY }}
           RELAIS_DEBUG: ${{ inputs.debug && '1' || '' }}
+          # Un lancement à la main interroge aussi Google (pour tester) ; sinon seulement le passage de 06h UTC.
+          RELAIS_GOOGLE: ${{ github.event_name == 'workflow_dispatch' && '1' || '' }}
         run: python3 swimpe_moteur/relais_locaux.py
