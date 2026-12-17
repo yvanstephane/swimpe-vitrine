@@ -25,6 +25,10 @@ on:
         description: "Google : rattraper toute la semaine écoulée (plus de crédits)"
         type: boolean
         default: false
+      fraicheur:
+        description: "Google : filtre de date à essayer (laisser vide)"
+        type: string
+        default: ""
 
 permissions:
   contents: read
@@ -56,6 +60,7 @@ jobs:
           RELAIS_DEBUG: ${{ inputs.debug && '1' || '' }}
           RELAIS_SONDE: ${{ inputs.sonde && '1' || '' }}
           RELAIS_RATTRAPAGE: ${{ inputs.rattrapage && '1' || '' }}
+          RELAIS_FRAICHEUR: ${{ inputs.fraicheur }}
           # Un lancement à la main interroge aussi Google (pour tester) ; sinon seulement le passage de 06h UTC.
           RELAIS_GOOGLE: ${{ github.event_name == 'workflow_dispatch' && '1' || '' }}
         run: python3 swimpe_moteur/relais_locaux.py

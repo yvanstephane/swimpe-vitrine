@@ -46,7 +46,7 @@ DEBUG = bool(os.environ.get("RELAIS_DEBUG"))
 FORCER_GOOGLE = bool(os.environ.get("RELAIS_GOOGLE"))
 SONDE = bool(os.environ.get("RELAIS_SONDE"))                 # diagnostic Google, sans dépôt
 RATTRAPAGE = bool(os.environ.get("RELAIS_RATTRAPAGE"))       # Google : toute la semaine écoulée, deux fois plus de pages
-LIMITE = int(os.environ.get("RELAIS_LIMITE", "30") or 30)     # max offres par source et par passage
+LIMITE = int(os.environ.get("RELAIS_LIMITE", "40") or 40)     # max offres par source et par passage
 if RATTRAPAGE:
     LIMITE = max(LIMITE, 70)
 HEURE_GOOGLE = 6                                               # passage (UTC) qui interroge Google
@@ -298,7 +298,7 @@ def offres_offre_emploi_cm():
 #      secondes après la recherche. Une adresse restée masquée n'est JAMAIS publiée.
 #   3. Seuls les liens qui sont de vraies annonces du site (filtre `motif`) sont retenus.
 SITES_GOOGLE = {
-    "emploi.cm": {"pays": "Cameroun", "gl": "cm", "pages": 3,
+    "emploi.cm": {"pays": "Cameroun", "gl": "cm", "pages": 4,
                   "formes": ["site:emploi.cm/offre-emploi-cameroun", "site:emploi.cm offre emploi"],
                   "motif": r"https?://(?:www\.)?emploi\.cm/offre-emploi-cameroun/[^/?#]+"},
     "emploi.ci": {"pays": "Côte d'Ivoire", "gl": "ci", "pages": 2,
@@ -310,7 +310,7 @@ SITES_GOOGLE = {
 }
 # Passage quotidien : annonces des 2 derniers jours (chacune a donc deux chances d'être vue).
 # Rattrapage (lancement à la main) : la semaine entière, deux fois plus de pages.
-FRAICHEUR = "qdr:w" if RATTRAPAGE else "qdr:d2"
+FRAICHEUR = os.environ.get("RELAIS_FRAICHEUR") or ("qdr:w" if RATTRAPAGE else "qdr:d2")
 SOURCE_CREDITS = "Crédits Google (Serper)"
 
 GOTO = re.compile(r"https?://(?:www\.)?google\.[a-z.]+/goto\?", re.I)
