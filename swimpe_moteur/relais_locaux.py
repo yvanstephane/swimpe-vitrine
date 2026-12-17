@@ -23,7 +23,15 @@ Principes :
   - CONTRÔLE DU SITE : à chaque passage, la page publique d'une offre récente est ouverte ; si elle
     répond en erreur, le passage est rouge et le bandeau le dit.
 
-Lancement : python3 swimpe_moteur/relais_locaux.py   (workflow « Relais locaux », toutes les 6 h).
+  - AUTOMATIQUE SANS HORLOGE : GitHub lance ses passages planifiés avec des heures de retard, ou les saute.
+    Le programme relit donc sa MÉMOIRE (edge `relais-journal`, action « etat ») et décide seul : un site
+    lisible est relu au plus toutes les 5 h, la recherche Google payante (Serper) au plus une fois par
+    20 h — quel que soit le nombre de lancements. On peut le lancer aussi souvent qu'on veut.
+  - GRATUIT D'ABORD : les ALERTES GOOGLE (google.com/alerts, livraison « Flux RSS ») signalent les
+    nouvelles annonces sans clé ni crédit. Leurs adresses sont rangées dans la table relais_config
+    (jamais dans ce dépôt, qui est public).
+
+Lancement : python3 swimpe_moteur/relais_locaux.py   (workflows « Relais locaux » et « moteur »).
 No-op si SWIMPE_IMPORT_KEY est absent (exécution locale / tests).
 """
 import datetime
@@ -35,6 +43,7 @@ import re
 import sys
 import time
 import unicodedata
+import urllib.parse
 import xml.etree.ElementTree as ET
 
 import requests
@@ -51,7 +60,12 @@ RATTRAPAGE = bool(os.environ.get("RELAIS_RATTRAPAGE"))       # Google : toute la
 LIMITE = int(os.environ.get("RELAIS_LIMITE", "40") or 40)     # max offres par source et par passage
 if RATTRAPAGE:
     LIMITE = max(LIMITE, 70)
-HEURE_GOOGLE = 6                                               # passage (UTC) qui interroge Google
+TOUT_RELIRE = DEBUG or bool(os.environ.get("RELAIS_TOUT"))     # relire les sites gratuits même s'ils viennent de l'être
+ESSAIS_URL = [u.strip() for u in (os.environ.get("RELAIS_ESSAI_URL") or "").split(",") if u.strip()]
+DELAI_GRATUIT = 5      # heures minimum entre deux lectures réussies d'un site lisible
+DELAI_ALERTES = 2      # heures minimum entre deux lectures d'un flux d'alertes Google (gratuit)
+DELAI_SERPER = 20      # heures minimum entre deux recherches Google payantes pour un même site
+ETAT = {}              # mémoire du programme : dernier passage de chaque source + réglages (voir charger_etat)
 
 UA = {"User-Agent": "SwimpeBot/1.0 (+https://swimpe.com)", "Accept-Language": "fr,en;q=0.8"}
 SITE = (os.environ.get("SWIMPE_SITE") or "https://app.swimpe.com").rstrip("/")
@@ -70,6 +84,31 @@ VILLES = {
 
 def log(*a):
     print(*a, file=sys.stderr)
+
+
+def heures_depuis(source, reussi=False):
+    """Heures écoulées depuis le dernier passage (ou le dernier passage RÉUSSI) de `source` ; None si jamais vu."""
+    s_ = (ETAT.get("sources") or {}).get(source) or {}
+    quand = s_.get("dernier_ok") if reussi else s_.get("dernier")
+    if not quand or not ETAT.get("maintenant"):
+        return None
+    try:
+        a = datetime.datetime.fromisoformat(str(quand).replace("Z", "+00:00"))
+        b = datetime.datetime.fromisoformat(str(ETAT["maintenant"]).replace("Z", "+00:00"))
+        return max(0.0, (b - a).total_seconds() / 3600)
+    except Exception:
+        return None
+
+
+def trop_tot(source, delai):
+    """Vrai si `source` a été lue AVEC SUCCÈS il y a moins de `delai` heures : inutile de la relire."""
+    h = heures_depuis(source, reussi=True)
+    return h is not None and h < delai
+
+
+def reglage(cle, defaut=None):
+    v = (ETAT.get("config") or {}).get(cle)
+    return defaut if v is None else v
 
 
 def get(url, essais=2):
@@ -303,7 +342,8 @@ def offres_offre_emploi_cm():
 #   3. Seuls les liens qui sont de vraies annonces du site (filtre `motif`) sont retenus.
 #   4. Google ne donne pas plus d'une trentaine de résultats pour 2 jours d'annonces d'un site (vérifié :
 #      une 4e page revient vide et coûte un crédit), et le tri par date (sbd:1) n'est pas appliqué.
-#   Coût : 7 crédits par jour (3 + 2 + 2 pages).
+#   Coût : 4 crédits par jour en régime normal (annonces des dernières 24 h : 2 + 1 + 1 pages) ; davantage
+#   seulement pour rattraper des jours manqués (voir plan_serper).
 SITES_GOOGLE = {
     "emploi.cm": {"pays": "Cameroun", "gl": "cm", "pages": 3,
                   "formes": ["site:emploi.cm/offre-emploi-cameroun", "site:emploi.cm offre emploi"],
@@ -317,7 +357,7 @@ SITES_GOOGLE = {
 }
 # Passage quotidien : annonces des 2 derniers jours (chacune a donc deux chances d'être vue).
 # Rattrapage (lancement à la main) : la semaine entière, deux fois plus de pages.
-FRAICHEUR = os.environ.get("RELAIS_FRAICHEUR") or ("qdr:w" if RATTRAPAGE else "qdr:d2")
+FRAICHEUR = "qdr:d"            # période par défaut ; la vraie période est choisie par plan_serper()
 SOURCE_CREDITS = "Crédits Google (Serper)"
 
 GOTO = re.compile(r"https?://(?:www\.)?google\.[a-z.]+/goto\?", re.I)
@@ -337,10 +377,30 @@ class Lot(list):
     note = ""
 
 
-def c_est_l_heure_google():
-    """Une fois par jour : le passage planifié du matin (06 h 33 UTC). La fenêtre est large exprès,
-    car GitHub démarre parfois ses passages planifiés avec beaucoup de retard."""
-    return FORCER_GOOGLE or HEURE_GOOGLE <= datetime.datetime.utcnow().hour < HEURE_GOOGLE + 6
+def plan_serper(domaine):
+    """Faut-il lancer la recherche Google PAYANTE pour ce site, et sur quelle période ?
+    Renvoie None (pas maintenant) ou (filtre de date, nombre de pages)."""
+    nom = "%s (via Google)" % domaine
+    pages = SITES_GOOGLE[domaine]["pages"]
+    if not (FORCER_GOOGLE or RATTRAPAGE or SONDE):
+        if not ETAT:                                   # mémoire illisible : on ne dépense pas de crédits à l'aveugle
+            return None
+        h = heures_depuis(nom)
+        if h is not None and h < DELAI_SERPER:         # déjà faite (ou tentée) il y a moins de 20 h
+            return None
+        mode = reglage("mode_google", "les_deux")
+        if mode == "sans_serper":
+            return None
+        if mode == "alertes" and trop_tot("%s (alertes Google)" % domaine, 36):
+            return None                                # les alertes gratuites font le travail : Serper en secours
+    if os.environ.get("RELAIS_FRAICHEUR"):
+        return os.environ["RELAIS_FRAICHEUR"], pages
+    depuis = heures_depuis(nom, reussi=True)           # la période couvre tout ce qui a pu paraître depuis
+    if RATTRAPAGE or depuis is None or depuis > 54:
+        return "qdr:w", pages + 1
+    if depuis > 30:
+        return "qdr:d2", pages
+    return "qdr:d", max(1, pages - 1)
 
 
 def serper(q, gl, page=1, num=10, fraicheur=None):
@@ -517,7 +577,7 @@ def annonce_google(it, lien, domaine, cfg):
     return {"url": m.group(0), "titre": poste[:300], "type": type_de(poste),
             "organisation": employeur_annonce("", extrait)[:200],
             "ville": ville[:120], "pays": pays,
-            "expire_le": dans(VALIDITE_DEFAUT, date_google(it.get("date"))),
+            "expire_le": dans(VALIDITE_DEFAUT, it.get("jour") or date_google(it.get("date"))),
             "description": (extrait + " — Annonce publiée sur %s." % domaine) if extrait else "",
             "source_domaine": domaine}
 
@@ -525,17 +585,18 @@ def annonce_google(it, lien, domaine, cfg):
 def offres_google(domaine):
     """Offres du site `domaine` telles que Google les a indexées ces derniers jours.
     None = pas à ce passage ; 'non_configure' = secret SERPER_API_KEY absent."""
-    if not c_est_l_heure_google():
+    plan = plan_serper(domaine)
+    if plan is None:
         return None
     if not SERPER:
         return "non_configure"
+    fraicheur, pages = plan
     cfg = SITES_GOOGLE[domaine]
-    pages = cfg["pages"] * (2 if RATTRAPAGE else 1)
     bruts, acceptee = [], False
     for forme in cfg["formes"]:
         bruts = []
         for page in range(1, pages + 1):
-            organiques = serper(forme, cfg["gl"], page=page)
+            organiques = serper(forme, cfg["gl"], page=page, fraicheur=fraicheur)
             if organiques is None:             # forme refusée au compte gratuit : on passe à la suivante
                 break
             acceptee = True
@@ -561,12 +622,79 @@ def offres_google(domaine):
             vus.add(o["url"])
             out.append(o)
     if DEBUG or SONDE:
-        log("### GOOGLE %s : %d résultat(s), %d adresse(s) masquée(s) dont %d non dévoilée(s), %d annonce(s) retenue(s)" % (
-            domaine, len(bruts), len(masques), perdus, len(out)))
+        log("### GOOGLE %s (%s, %d page(s)) : %d résultat(s), %d adresse(s) masquée(s) dont %d non dévoilée(s), %d annonce(s) retenue(s)" % (
+            domaine, fraicheur, pages, len(bruts), len(masques), perdus, len(out)))
     if perdus:
         log("  (%s : %d annonce(s) sur %d dont Google n'a pas dévoilé l'adresse)" % (domaine, perdus, len(bruts)))
     if perdus >= 3 and perdus * 4 >= len(bruts):       # un quart ou plus de perdu : on le signale au journal
         out.note = "partiel : %d annonce(s) sur %d dont Google n'a pas dévoilé l'adresse" % (perdus, len(bruts))
+    del out[LIMITE:]
+    return out
+
+
+# ───────────────────────── 5. Alertes Google (gratuit, officiel, sans clé) ─────────────────────────
+# google.com/alerts : une alerte « site:emploi.cm/offre-emploi-cameroun », livraison « Flux RSS », donne une
+# adresse de flux que Google alimente quand il trouve de nouvelles pages. Aucun crédit, aucune clé. Les
+# adresses sont dans relais_config (clé « alertes » : { "emploi.cm": ["https://www.google.com/alerts/feeds/…"] }).
+ATOM = "{http://www.w3.org/2005/Atom}"
+
+
+def vraie_adresse(lien):
+    """Lien d'un flux d'alertes (google.com/url?…&url=<vraie adresse>&…) -> la vraie adresse."""
+    try:
+        u = urllib.parse.urlparse(lien or "")
+        if re.search(r"(^|\.)google\.[a-z.]+$", u.netloc, re.I) and u.path == "/url":
+            q = urllib.parse.parse_qs(u.query)
+            return (q.get("url") or q.get("q") or [lien])[0]
+    except Exception:
+        pass
+    return lien or ""
+
+
+def flux_alertes(domaine):
+    f = (reglage("alertes", {}) or {}).get(domaine) or []
+    f = [f] if isinstance(f, str) else f
+    return [u for u in f if isinstance(u, str) and u.startswith("https://www.google.com/alerts/feeds/")]
+
+
+def offres_alertes(domaine):
+    """Offres du site `domaine` signalées par ses alertes Google. None = pas de flux configuré, ou flux lu
+    il y a moins de 2 h. Un flux encore vide n'est pas une panne (Google le remplit au fil des jours)."""
+    urls = flux_alertes(domaine)
+    if not urls or (not TOUT_RELIRE and trop_tot("%s (alertes Google)" % domaine, DELAI_ALERTES)):
+        return None
+    cfg = SITES_GOOGLE[domaine]
+    entrees = []
+    for u in urls:
+        r = get(u)
+        if not r.ok:
+            raise RuntimeError("flux d'alertes HTTP %s" % r.status_code)
+        for e in ET.fromstring(r.content).iter(ATOM + "entry"):
+            lien = ""
+            for l in e.findall(ATOM + "link"):
+                lien = l.get("href") or lien
+            jour = None
+            try:
+                jour = datetime.datetime.fromisoformat((e.findtext(ATOM + "published") or "").replace("Z", "+00:00")).date()
+            except Exception:
+                pass
+            entrees.append({"title": sans_balises(e.findtext(ATOM + "title") or "", 300),
+                            "snippet": sans_balises(e.findtext(ATOM + "content") or "", 400),
+                            "jour": jour, "link": vraie_adresse(lien)})
+    masques = [it["link"] for it in entrees if GOTO.match(it["link"])]
+    reels = devoiler(masques, attente=3) if masques and SERPER else {}    # /resolve de Serper : 0 crédit
+    out, vus = Lot(), set()
+    for it in entrees:
+        lien = reels.get(it["link"], "") if GOTO.match(it["link"]) else it["link"]
+        o = annonce_google(it, lien, domaine, cfg)
+        if o and o["url"] not in vus:
+            vus.add(o["url"])
+            out.append(o)
+    if DEBUG:
+        log("### ALERTES %s : %d entrée(s) dans le flux, %d adresse(s) masquée(s), %d annonce(s) retenue(s)" % (
+            domaine, len(entrees), len(masques), len(out)))
+    if not out:
+        out.note = "attente : flux d'alertes sans annonce pour l'instant (%d entrée(s))" % len(entrees)
     del out[LIMITE:]
     return out
 
@@ -577,7 +705,7 @@ def sonde_google():
     if not SERPER:
         log("### SONDE : secret SERPER_API_KEY absent")
         return
-    log("### SONDE crédits avant : %s | fraîcheur %s" % (credits_serper(), FRAICHEUR))
+    log("### SONDE crédits avant : %s" % credits_serper())
     for domaine in SITES_GOOGLE:
         try:
             lot = offres_google(domaine)
@@ -591,14 +719,15 @@ def sonde_google():
     log("### SONDE crédits après : %s" % credits_serper())
 
 
+# (nom au journal, fonction de lecture, délai minimum en heures entre deux lectures réussies — None : la
+#  fonction décide elle-même). Les alertes gratuites passent avant la recherche payante.
 SOURCES = [
-    ("louma-jobs.com", offres_louma),
-    ("jobinfocamer.com", offres_jobinfocamer),
-    ("offre-emploi.cm", offres_offre_emploi_cm),
-    ("emploi.cm (via Google)", lambda: offres_google("emploi.cm")),
-    ("emploi.ci (via Google)", lambda: offres_google("emploi.ci")),
-    ("emploisenegal.com (via Google)", lambda: offres_google("emploisenegal.com")),
+    ("louma-jobs.com", offres_louma, DELAI_GRATUIT),
+    ("jobinfocamer.com", offres_jobinfocamer, DELAI_GRATUIT),
+    ("offre-emploi.cm", offres_offre_emploi_cm, DELAI_GRATUIT),
 ]
+SOURCES += [("%s (alertes Google)" % d, (lambda d=d: offres_alertes(d)), None) for d in SITES_GOOGLE]
+SOURCES += [("%s (via Google)" % d, (lambda d=d: offres_google(d)), None) for d in SITES_GOOGLE]
 
 
 # ───────────────────────── Diagnostic (workflow lancé à la main avec « debug ») ─────────────────────────
@@ -607,17 +736,26 @@ FLUX_CANDIDATS = ["https://emploi.cm/robots.txt", "https://www.offre-emploi.cm/f
 
 
 def diag_flux():
-    for u in FLUX_CANDIDATS:
+    for u in FLUX_CANDIDATS + ESSAIS_URL:
         try:
             r = requests.get(u, headers=UA, timeout=30)
             corps = r.text
-            log("### FLUX %s -> HTTP %s | type=%s | taille=%d | items=%d" % (
-                u, r.status_code, r.headers.get("content-type", ""), len(corps), corps.count("<item")))
+            pu = urllib.parse.urlparse(u)
+            nom = u if u in FLUX_CANDIDATS else "(adresse d'essai) %s%s…" % (pu.netloc, pu.path[:22])
+            log("### FLUX %s -> HTTP %s | type=%s | taille=%d | items=%d | entrées=%d" % (
+                nom, r.status_code, r.headers.get("content-type", ""), len(corps), corps.count("<item"), corps.count("<entry")))
             if u.endswith("robots.txt"):
                 log(corps[:3000])
+            if u in ESSAIS_URL:                       # forme des liens et des titres, sans recopier le contenu
+                liens = re.findall(r'<link[^>]*href="([^"]+)"', corps) + re.findall(r"<link>([^<]+)</link>", corps)
+                for l in liens[1:4]:
+                    l = htmllib.unescape(l)
+                    log("      lien : %s… -> vraie adresse : %s" % (l[:60], vraie_adresse(l)[:70]))
+                for t in re.findall(r"<title[^>]*>(.*?)</title>", corps, re.S)[1:4]:
+                    log("      titre : %s" % sans_balises(t, 110))
             log("### fin flux ###")
         except Exception as e:
-            log("### FLUX %s -> erreur %s" % (u, str(e)[:100]))
+            log("### FLUX -> erreur %s" % str(e)[:100])
 
 
 # ───────────────────────── Contrôle du site : une offre s'ouvre-t-elle vraiment ? ─────────────────────────
@@ -690,6 +828,22 @@ def deposer(o):
         return {"ok": False, "erreur": str(e)[:120]}
 
 
+def charger_etat():
+    """Relit la mémoire du programme : dernier passage de chaque source + réglages (flux d'alertes…)."""
+    global ETAT
+    ETAT = {}
+    try:
+        r = requests.post(BASE.replace("usine-fiches", "relais-journal"), headers=entetes(), timeout=20,
+                          data=json.dumps({"action": "etat"}))
+        d = r.json() if r.ok else {}
+        if d.get("ok"):
+            ETAT = d
+        else:
+            log("  (mémoire du programme illisible : HTTP %s)" % r.status_code)
+    except Exception as e:
+        log("  (mémoire du programme illisible : %s)" % str(e)[:80])
+
+
 def journaliser(bilan):
     """Inscrit le passage dans le journal (battement de cœur). Jamais bloquant."""
     if not bilan:
@@ -707,13 +861,22 @@ def main():
     if not BASE or not CLE:
         log("SWIMPE_IMPORT_KEY/URL absents : no-op (local).")
         return 0
+    charger_etat()
     if SONDE:
         sonde_google()
         return 0
     if DEBUG:
         diag_flux()
-    bilan, pannes = [], []
-    for nom, lire in SOURCES:
+        log("### MÉMOIRE : %s" % json.dumps({k: [round(heures_depuis(k) or 0, 1), str(v.get("etat", ""))[:30]]
+                                            for k, v in (ETAT.get("sources") or {}).items()}, ensure_ascii=False)[:1500])
+        log("### RÉGLAGES : mode_google=%s · flux d'alertes configurés : %s" % (
+            reglage("mode_google", "les_deux"), {d: len(flux_alertes(d)) for d in SITES_GOOGLE}))
+    bilan, pannes, sautees = [], [], []
+    for nom, lire, *reste in SOURCES:
+        delai = reste[0] if reste else None
+        if delai and not TOUT_RELIRE and trop_tot(nom, delai):
+            sautees.append(nom)                # lue avec succès il y a peu : rien à refaire
+            continue
         try:
             lot = lire()
         except Exception as e:
@@ -738,13 +901,16 @@ def main():
                 refus += 1
                 if not res.get("ecartee"):
                     log("  ! dépôt refusé : %s (%s)" % (res.get("erreur"), o["titre"][:40]))
-        if not lot:
-            pannes.append(nom)
         note = getattr(lot, "note", "")
+        en_attente = note.startswith("attente")
+        if not lot and not en_attente:
+            pannes.append(nom)
         bilan.append({"source": nom, "reperees": len(lot), "publiees": ok, "doublons": dup, "etat": note or "ok"})
         log("%s %s : %d repérée(s) · %d publiée(s) · %d déjà connue(s)%s%s" % (
-            "✓" if lot else "✗", nom, len(lot), ok, dup, (" · %d refusée(s)" % refus) if refus else "",
-            (" · " + note) if note else ""))
+            "✓" if lot else ("…" if en_attente else "✗"), nom, len(lot), ok, dup,
+            (" · %d refusée(s)" % refus) if refus else "", (" · " + note) if note else ""))
+    if sautees:
+        log("– déjà lues il y a moins de %d h : %s" % (DELAI_GRATUIT, ", ".join(sautees)))
     if SERPER and any("via Google" in b["source"] and b["etat"] != "non_configure" for b in bilan):
         solde = credits_serper()            # les crédits gratuits ne se rechargent pas : on surveille le solde
         if solde is not None:

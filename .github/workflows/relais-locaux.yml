@@ -1,37 +1,57 @@
 name: Relais locaux (offres non vérifiées)
 
 # PROGRAMME QUOTIDIEN des offres locales — tourne sur GitHub, jamais sur le Mac.
-# Toutes les 6 heures : louma-jobs.com, jobinfocamer.com, offre-emploi.cm (flux RSS).
-# Une fois par jour (passage de 06h UTC) : emploi.cm / emploi.ci / emploisenegal.com via
-# l'index Google (API Serper) — ces sites refusent les robots, on ne force rien.
-# Compte Serper gratuit : 10 résultats par recherche, crédits non rechargés (solde surveillé au journal).
+#
+# AUTOMATIQUE : GitHub ne respecte pas l'heure des passages planifiés (retards de plusieurs heures, passages
+# sautés : constaté sur ce dépôt en décembre 2026). On le sollicite donc souvent (deux fois par heure), et
+# c'est le programme qui décide quoi faire en relisant sa mémoire (journal dans Supabase) :
+#   - sites lisibles (louma-jobs.com, jobinfocamer.com, offre-emploi.cm) : au plus toutes les 5 h ;
+#   - alertes Google (gratuites) pour emploi.cm / emploi.ci / emploisenegal.com : au plus toutes les 2 h ;
+#   - recherche Google payante (Serper) pour ces mêmes sites : au plus une fois par 20 h (4 crédits) ;
+#   - contrôle du site (une offre s'ouvre-t-elle ?) : à chaque passage.
+# Un passage où il n'y a rien à faire dure quelques secondes. Le workflow « moteur » lance aussi ce
+# programme à la fin de chacun de ses passages (deuxième déclencheur, au cas où celui-ci serait en retard).
+#
 # Publication en « non vérifié » via l'edge function creer_offre (doublons refusés).
 # Le passage finit EN ERREUR (rouge) si une source ne renvoie plus rien : rien ne s'éteint en silence.
 
 on:
   schedule:
-    - cron: "33 */6 * * *"   # 00h33, 06h33, 12h33, 18h33 UTC
+    - cron: "13,43 * * * *"
   workflow_dispatch:
     inputs:
       debug:
-        description: "Afficher le diagnostic des sources"
+        description: "Diagnostic : tout relire et afficher les détails"
         type: boolean
         default: false
-      sonde:
-        description: "Diagnostic Google seul (ne publie rien)"
+      google:
+        description: "Forcer la recherche Google payante maintenant (crédits Serper)"
         type: boolean
         default: false
       rattrapage:
-        description: "Google : rattraper toute la semaine écoulée (plus de crédits)"
+        description: "Recherche Google payante sur toute la semaine écoulée (plus de crédits)"
+        type: boolean
+        default: false
+      sonde:
+        description: "Essai de la recherche Google payante sans rien publier"
         type: boolean
         default: false
       fraicheur:
         description: "Google : filtre de date à essayer (laisser vide)"
         type: string
         default: ""
+      essai_url:
+        description: "Diagnostic : adresses de flux à essayer, séparées par des virgules (laisser vide)"
+        type: string
+        default: ""
 
 permissions:
   contents: read
+
+# Un seul passage à la fois ; s'il y en a un en cours, le suivant attend (et remplace ceux qui attendaient déjà).
+concurrency:
+  group: relais-locaux
+  cancel-in-progress: false
 
 jobs:
   relais:
@@ -45,9 +65,11 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+          cache: pip
+          cache-dependency-path: swimpe_moteur/requirements.txt
 
       - name: Installer les dépendances
-        run: pip install -r swimpe_moteur/requirements.txt
+        run: pip install -q -r swimpe_moteur/requirements.txt
 
       - name: Publier les offres relais locales
         env:
@@ -55,12 +77,12 @@ jobs:
           SWIMPE_USINE_URL: https://nwvcsqqukgygudbjnryk.supabase.co/functions/v1/usine-fiches
           SWIMPE_ANON_KEY: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im53dmNzcXF1a2d5Z3VkYmpucnlrIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODYyOTAxNDUsImV4cCI6MjEwMTg2NjE0NX0.NRMeYaAkubvk97eRxoSz_2-9p7OdrvIeJG7Juv2VWp8
           SWIMPE_IMPORT_KEY: ${{ secrets.SWIMPE_IMPORT_KEY }}
-          # Facultatif : sans ce secret, la partie « emploi.cm via Google » est simplement signalée « pas encore branchée ».
+          # Facultatif : sans ce secret, la recherche Google payante est simplement signalée « pas encore branchée ».
           SERPER_API_KEY: ${{ secrets.SERPER_API_KEY }}
           RELAIS_DEBUG: ${{ inputs.debug && '1' || '' }}
+          RELAIS_GOOGLE: ${{ inputs.google && '1' || '' }}
           RELAIS_SONDE: ${{ inputs.sonde && '1' || '' }}
           RELAIS_RATTRAPAGE: ${{ inputs.rattrapage && '1' || '' }}
           RELAIS_FRAICHEUR: ${{ inputs.fraicheur }}
-          # Un lancement à la main interroge aussi Google (pour tester) ; sinon seulement le passage de 06h UTC.
-          RELAIS_GOOGLE: ${{ github.event_name == 'workflow_dispatch' && '1' || '' }}
+          RELAIS_ESSAI_URL: ${{ inputs.essai_url }}
         run: python3 swimpe_moteur/relais_locaux.py
