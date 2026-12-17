@@ -143,6 +143,22 @@ def main():
                 print("  ! %s : liste illisible (%s)" % (dom, str(e)[:80]), file=sys.stderr)
         liens = liens[:LIMITE]
         print("· %s : %d offre(s) repérée(s)" % (dom, len(liens)), file=sys.stderr)
+        if os.environ.get("RELAIS_DEBUG") and liens:
+            try:
+                hs = get(site["liste"][0]).text
+                mm = re.search(site["motif"], hs)
+                i = hs.find(mm.group(0)) if mm else -1
+                print("### %s LISTING ###\n%s\n### fin ###" % (dom, hs[max(0, i - 700):i + 200]), file=sys.stderr)
+                d0 = get(liens[0]).text
+                mt = re.search(r'<title[^>]*>(.*?)</title>', d0, re.S | re.I)
+                h1 = re.search(r'<h1[^>]*>(.*?)</h1>', d0, re.S | re.I)
+                og = re.search(r'<meta[^>]+property=["\']og:title["\'][^>]+content=["\'](.*?)["\']', d0, re.S | re.I)
+                print("### %s DETAIL title=%r | h1=%r | og=%r ###" % (
+                    dom, (mt.group(1).strip()[:140] if mt else None),
+                    (re.sub(r'<[^>]+>', ' ', h1.group(1)).strip()[:140] if h1 else None),
+                    (og.group(1).strip()[:140] if og else None)), file=sys.stderr)
+            except Exception as e:
+                print("debug err: %s" % e, file=sys.stderr)
         for n, lien in enumerate(liens):
             try:
                 rd = get(lien)
