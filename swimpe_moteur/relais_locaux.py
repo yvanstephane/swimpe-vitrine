@@ -177,6 +177,44 @@ def lire_rss(contenu):
     return items
 
 
+STOP_DEBUT = re.compile(r"^(dans|en|pour|afin|nous|vous|profil|notre|votre|missions?|main|description|contexte|poste|lieu|"
+                        r"pr[ée]sentation|i|ii|une?|des|ce|cette|il|elle|au|aux)\b", re.I)
+LIEU_OU_SERVICE = re.compile(r"(\bnord\b|\bsud\b|\best\b|\bouest\b|\bcentre\b|littoral|adamaoua|extr[êe]me|logone|"
+                             r"p[ôo]le|d[ée]partement|r[ée]gion|\bzone\b|h/f|homme|femme|,)", re.I)
+
+
+def employeur_annonce(suffixe_titre, desc):
+    """Nom de l'employeur d'une annonce offre-emploi.cm, ou '' si on n'est pas sûr
+    (mieux vaut pas d'employeur qu'un lieu ou un service pris pour un employeur)."""
+    d = desc or ""
+    m = re.search(r"Employeur\s*:\s*([^—–|]{2,60}?)\s*(?:[—–|]|Lieu\b|$)", d)
+    if m:
+        return net(m.group(1))
+    s = net(suffixe_titre)
+    if s and len(s) <= 60 and not LIEU_OU_SERVICE.search(s) and not re.search(VILLES["Cameroun"], s, re.I):
+        return s
+    d = re.sub(r"^Lieu du poste\s*:\s*[^,]{2,40},\s*Cameroun\s*", "", d)
+    d = re.sub(r"^Offre d[’']emploi\s*:\s*", "", d, flags=re.I)
+    m = re.match(r"(?:(?:le|la|les|the)\s+|l[’'])?([^,.:;!?]{2,70}?)\s*(?:\([A-Z0-9 &\-]{2,15}\))?\s*(?:,[^.]{0,90}?,)?"
+                 r"\s+(?:recrute|recherche|lance|is recruiting)\b", d, re.I)
+    if m and not STOP_DEBUT.match(m.group(1).strip()):
+        return net(m.group(1))
+    m = re.search(r"Pr[ée]sentation de l[’']entreprise\s+([^,.]{2,60})[,.]", d, re.I)
+    if m:
+        return net(m.group(1))
+    m = re.search(r"((?:[A-Z][\w&\-]*\s+){0,3}[A-Z][\w&\-]*)\s+est une? "
+                  r"(?:organisation|entreprise|soci[ée]t[ée]|ONG|association|structure|institution)", d)
+    if m:
+        mots = net(m.group(1)).split()
+        moitie = len(mots) // 2
+        if len(mots) % 2 == 0 and [x.lower() for x in mots[:moitie]] == [x.lower() for x in mots[moitie:]]:
+            mots = mots[moitie:]            # « EFA CAMEROON EFA Cameroon » -> « EFA Cameroon »
+        nom = " ".join(mots)
+        if not STOP_DEBUT.match(nom):
+            return nom
+    return ""
+
+
 def offres_offre_emploi_cm():
     out, vus = [], set()
     for page in (1, 2, 3):
@@ -205,9 +243,10 @@ def offres_offre_emploi_cm():
             t = re.sub(r"^\s*(?:Offres?|Avis)\s+d[’']\s*emploi\s*(?:\d{4})?\s*[:\-–]\s*", "", brut, flags=re.I)
             t = re.sub(r"^\s*(?:Offres?\s+de\s+stage|Recrutement)\s*(?:\d{4})?\s*[:\-–]\s*", "", t, flags=re.I)
             morceaux = re.split(r"\s+[–—]\s+", t)
-            poste, org = (" – ".join(morceaux[:-1]).strip(), morceaux[-1].strip()) if len(morceaux) >= 2 else (t, "")
+            poste, suffixe = (" – ".join(morceaux[:-1]).strip(), morceaux[-1].strip()) if len(morceaux) >= 2 else (t, "")
             cats = " | ".join(it["cats"])
             desc = re.sub(r"The post .*? appeared first on .*$", "", sans_balises(it["desc"]), flags=re.I).strip()
+            org = employeur_annonce(suffixe, desc)
             base = None
             try:
                 base = email.utils.parsedate_to_datetime(it["date"]).date()
