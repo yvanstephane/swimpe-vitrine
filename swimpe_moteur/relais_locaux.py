@@ -139,6 +139,31 @@ def offres_jobinfocamer():
     return out
 
 
+
+# ---- Diagnostic (RELAIS_DEBUG=1) : montre ce que répondent les flux RSS candidats
+FLUX_CANDIDATS = [
+    "https://emploi.cm/rss.xml",
+    "https://www.emploi.cm/rss.xml",
+    "https://emploi.cm/rss.xml?page=1",
+    "https://emploi.ci/rss.xml",
+    "https://www.emploi.cm/recherche-jobs-cameroun",
+]
+
+
+def diag_flux():
+    for u in FLUX_CANDIDATS:
+        try:
+            r = get(u)
+            corps = r.text
+            print("### FLUX %s -> HTTP %s | type=%s | taille=%d | items=%d" % (
+                u, r.status_code, r.headers.get("content-type", ""), len(corps), corps.count("<item")), file=sys.stderr)
+            i = corps.find("<item")
+            print((corps[i:i + 1800] if i >= 0 else corps[:400]).replace("\n", " "), file=sys.stderr)
+            print("### fin flux ###", file=sys.stderr)
+        except Exception as e:
+            print("### FLUX %s -> erreur %s" % (u, str(e)[:100]), file=sys.stderr)
+
+
 def deposer(offre):
     headers = {"x-import-key": CLE, "Content-Type": "application/json"}
     if ANON:
@@ -170,6 +195,8 @@ def main():
     if not BASE or not CLE:
         print("SWIMPE_IMPORT_KEY/URL absents : no-op (local).", file=sys.stderr)
         return
+    if os.environ.get("RELAIS_DEBUG"):
+        diag_flux()
     ok = dup = skip = 0
     for lot in (offres_louma(), offres_jobinfocamer()):
         dom = lot[0]["source_domaine"] if lot else "?"
