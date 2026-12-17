@@ -290,8 +290,9 @@ SITES_GOOGLE = {
                           "formes": ["site:emploisenegal.com/offre-emploi-senegal", "site:emploisenegal.com offre emploi"],
                           "motif": r"https?://(?:www\.)?emploisenegal\.com/offre-emploi-senegal/[^/?#]+"},
 }
-# Passage quotidien : annonces indexées depuis 3 jours (marge si un passage saute). Rattrapage : la semaine.
-FRAICHEUR = "qdr:w" if RATTRAPAGE else "qdr:d3"
+# Passage quotidien : annonces des 2 derniers jours (chacune a donc deux chances d'être vue).
+# Rattrapage (lancement à la main) : la semaine entière, deux fois plus de pages.
+FRAICHEUR = "qdr:w" if RATTRAPAGE else "qdr:d2"
 SOURCE_CREDITS = "Crédits Google (Serper)"
 
 GOTO = re.compile(r"https?://(?:www\.)?google\.[a-z.]+/goto\?", re.I)
@@ -411,34 +412,60 @@ def date_google(txt):
     return datetime.date.today() - datetime.timedelta(days=jours)
 
 
+PAS_UN_LIEU = re.compile(r"\d|\b(h/f|f/h|cdd|cdi|stage|stagiaire|direction|service|d[ée]partement|agence|si[èe]ge|groupe|soci[ée]t[ée]|"
+                         r"entreprise|association|startup|clients?|ventes?|commercial|marketing|finance|projets?|support|technique|"
+                         r"g[ée]n[ée]rale?|junior|senior|confirm[ée]e?|exp[ée]riment[ée]e?|bilingue|terrain|international|national|"
+                         r"r[ée]gional|freelance|urgent)\b", re.I)
+
+
+def poste_et_lieu(titre, pays):
+    """Titre Google d'une annonce (« Offre d'emploi Cameroun : Poste - Ville ») -> (poste, ville, pays),
+    ou None si le poste est à l'étranger. Dans le doute, on garde le titre entier et on laisse la ville vide."""
+    brut = net(titre)
+    tronque = bool(re.search(r"(?:\.\.\.|…)\s*$", brut))            # Google a coupé le titre
+    t = SUFFIXE_SITE.sub("", PREFIXE_TITRE.sub("", brut))
+    t = re.sub(r"\s*(?:\.\.\.|…)\s*$", "", t).strip(" -–|")
+    segs = [x.strip() for x in t.split(" - ") if x.strip()]
+    segs = [x for i, x in enumerate(segs) if i == 0 or x.lower() != segs[i - 1].lower()]   # « Ngor - Ngor »
+    lieux = []
+    while len(segs) > 1:
+        der = segs[-1]
+        ici = villes_de(der, pays)
+        if ici:                                        # ville(s) connue(s) : « Douala, Yaoundé, Kribi »
+            lieux = ici + lieux
+            segs.pop()
+            continue
+        if not lieux:                                  # seulement pour le tout dernier morceau
+            ailleurs = next(((p, villes_de(der, p)) for p in VILLES if p != pays and villes_de(der, p)), None)
+            if ailleurs:                               # annonce d'un pays voisin relayée sur ce site
+                pays, lieux = ailleurs
+                segs.pop()
+            elif HORS_PAYS.search(der):
+                return None                            # poste à l'étranger : hors sujet (et terrain d'arnaques)
+            elif TELETRAVAIL.search(der):
+                lieux = ["Télétravail"]
+                segs.pop()
+            elif (not tronque and len(der) <= 40 and len(der.split()) <= 3 and not PAS_UN_LIEU.search(der)
+                  and all(w[:1].isupper() for w in der.split())):
+                lieux = [der]                          # petite ville ou quartier absent de nos listes (« Bonoua »)
+                segs.pop()
+        break
+    return " - ".join(segs), ", ".join(dict.fromkeys(lieux)), pays
+
+
 def annonce_google(it, lien, domaine, cfg):
     """Un résultat Google (+ sa vraie adresse) -> une offre, ou None si ce n'est pas une annonce
     du site, ou si le poste est hors de nos pays."""
     m = re.match(cfg["motif"], lien or "")
     if not m:
         return None
-    t = SUFFIXE_SITE.sub("", PREFIXE_TITRE.sub("", net(it.get("title"))))
-    t = re.sub(r"\s*(?:\.\.\.|…)\s*$", "", t).strip(" -–|")
-    if len(t) < 3:
+    pl = poste_et_lieu(it.get("title"), cfg["pays"])
+    if not pl or len(pl[0]) < 3:
         return None
+    poste, ville, pays = pl
     extrait = net(it.get("snippet"))
-    pays, poste, ville = cfg["pays"], t, ""
-    if " - " in t:                                    # « Poste - Ville(s) » : le format de ces sites
-        avant, lieu = t.rsplit(" - ", 1)
-        ici = villes_de(lieu, pays)
-        ailleurs = next(((p, villes_de(lieu, p)) for p in VILLES if p != pays and villes_de(lieu, p)), None)
-        if ici:
-            poste, ville = avant.strip(), ", ".join(ici)
-        elif ailleurs:                                # annonce d'un pays voisin relayée sur ce site
-            pays, poste, ville = ailleurs[0], avant.strip(), ", ".join(ailleurs[1])
-        elif HORS_PAYS.search(lieu):
-            return None                               # poste à l'étranger : hors sujet (et terrain d'arnaques)
-        elif TELETRAVAIL.search(lieu):
-            poste, ville = avant.strip(), "Télétravail"
     if not ville:
         ville = ", ".join(villes_de(extrait, pays)[:3])
-    if len(poste) < 3:
-        return None
     return {"url": m.group(0), "titre": poste[:300], "type": type_de(poste),
             "organisation": employeur_annonce("", extrait)[:200],
             "ville": ville[:120], "pays": pays,
@@ -489,6 +516,8 @@ def offres_google(domaine):
         log("### GOOGLE %s : %d résultat(s), %d adresse(s) masquée(s) dont %d non dévoilée(s), %d annonce(s) retenue(s)" % (
             domaine, len(bruts), len(masques), perdus, len(out)))
     if perdus:
+        log("  (%s : %d annonce(s) sur %d dont Google n'a pas dévoilé l'adresse)" % (domaine, perdus, len(bruts)))
+    if perdus >= 3 and perdus * 4 >= len(bruts):       # un quart ou plus de perdu : on le signale au journal
         out.note = "partiel : %d annonce(s) sur %d dont Google n'a pas dévoilé l'adresse" % (perdus, len(bruts))
     del out[LIMITE:]
     return out
