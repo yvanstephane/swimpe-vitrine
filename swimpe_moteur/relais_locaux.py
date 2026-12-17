@@ -1,18 +1,19 @@
 # -*- coding: utf-8 -*-
 """
-Connecteur « relais locaux » — publie en NON VÉRIFIÉ les offres d'emploi du jour
+Connecteur « relais locaux » — publie en NON VÉRIFIÉ les offres d'emploi locales
 trouvées sur des sites relais LISIBLES (louma-jobs.com, jobinfocamer.com), c.-à-d.
-les mêmes offres locales que celles visibles sur Google. Chaque offre est lue via
-son JSON-LD JobPosting (le format même que Google lit), puis déposée par l'edge
-function `creer_offre` avec verifie=false. L'edge refuse les doublons.
+les mêmes offres que celles visibles sur Google. Dépôt via l'edge function
+`creer_offre` (verifie=false). L'edge refuse les doublons.
+
+Ces sites n'exposent pas de JSON-LD dans le HTML brut (injecté en JavaScript), donc
+on lit directement la page listing (titre, employeur, lien) avec BeautifulSoup.
 
 Règles :
-  - PAYS : Cameroun / Côte d'Ivoire / Sénégal (lu DANS l'offre, jamais imposé).
-  - emploi.cm est EXCLU volontairement (protection anti-robots Cloudflare : illisible).
-  - « non vérifié » => le badge anti-arnaque et le contact d'origine s'affichent côté site.
+  - PAYS : Cameroun par défaut (sites .cm). emploi.cm EXCLU (anti-robots Cloudflare).
+  - « non vérifié » => badge anti-arnaque + contact d'origine affichés côté site.
 
 Lancement : python3 swimpe_moteur/relais_locaux.py   (GitHub Actions « Relais locaux »).
-No-op si SWIMPE_IMPORT_KEY absent (exécution locale / tests).
+No-op si SWIMPE_IMPORT_KEY absent (local / tests).
 """
 import datetime
 import html as htmllib
@@ -22,90 +23,124 @@ import re
 import sys
 
 import requests
-
-ICI = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, ICI)
-import moteur as M  # réutilise _sf_jsonld, _sf_date
+from bs4 import BeautifulSoup
 
 BASE = os.environ.get("SWIMPE_USINE_URL")        # .../functions/v1/usine-fiches
 CLE = os.environ.get("SWIMPE_IMPORT_KEY")
 ANON = os.environ.get("SWIMPE_ANON_KEY")
-LIMITE = int(os.environ.get("RELAIS_LIMITE", "30") or 30)   # max offres lues par site
+LIMITE = int(os.environ.get("RELAIS_LIMITE", "30") or 30)   # max offres par site
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/126.0 Safari/537.36")
 
-PAYS_OK = {"CM": "Cameroun", "CMR": "Cameroun", "CAMEROON": "Cameroun", "CAMEROUN": "Cameroun",
-           "CI": "Côte d'Ivoire", "CIV": "Côte d'Ivoire", "COTE D'IVOIRE": "Côte d'Ivoire",
-           "SN": "Sénégal", "SEN": "Sénégal", "SENEGAL": "Sénégal"}
-
-SITES = [
-    {"domaine": "louma-jobs.com", "base": "https://louma-jobs.com",
-     "liste": ["https://louma-jobs.com/cameroun/"],
-     "motif": r'/cameroun/[\w\-/]*?louma-\d+[\w\-]*/'},
-    {"domaine": "jobinfocamer.com", "base": "https://www.jobinfocamer.com",
-     "liste": ["https://www.jobinfocamer.com/"],
-     "motif": r'/job/\d+/[\w\-]+'},
-]
+MOIS_DEFAUT = 30   # durée de validité par défaut (jours) si pas de date de clôture
 
 
 def get(url):
     return requests.get(url, headers={"User-Agent": UA, "Accept-Language": "fr,en;q=0.8"}, timeout=30)
 
 
-def jobposting(html_src):
-    """JSON-LD JobPosting d'une page (gère aussi @graph). {} sinon."""
-    jp = M._sf_jsonld(html_src)
-    if jp:
-        return jp
-    for m in re.finditer(r'<script[^>]+application/ld\+json[^>]*>(.*?)</script>', html_src, re.S | re.I):
+def net(s):
+    return re.sub(r"\s+", " ", htmllib.unescape(str(s or ""))).strip()
+
+
+def iso_date(txt, sep):
+    """'22/12/2026' (sep='/') ou '11-12-2026' (sep='-') -> AAAA-MM-JJ, ou ''."""
+    m = re.search(r"(\d{1,2})%s(\d{1,2})%s(\d{4})" % (re.escape(sep), re.escape(sep)), txt or "")
+    if not m:
+        return ""
+    j, mo, a = m.groups()
+    try:
+        return datetime.date(int(a), int(mo), int(j)).isoformat()
+    except ValueError:
+        return ""
+
+
+def defaut_expire():
+    return (datetime.date.today() + datetime.timedelta(days=MOIS_DEFAUT)).isoformat()
+
+
+# ---- louma-jobs.com : cartes listing <… data-href aria-label class>, employeur dans <title> détail
+def offres_louma():
+    out = []
+    try:
+        html_src = get("https://louma-jobs.com/cameroun/").text
+    except Exception as e:
+        print("  ! louma-jobs : listing illisible (%s)" % str(e)[:80], file=sys.stderr)
+        return out
+    soup = BeautifulSoup(html_src, "html.parser")
+    vus = set()
+    for c in soup.select("[data-href]"):
+        url = c.get("data-href", "")
+        if "/louma-" not in url or url in vus:
+            continue
+        vus.add(url)
+        titre = net(c.get("aria-label"))
+        cls = " ".join(c.get("class", []))
+        typ = "stage" if "stage" in cls.lower() else "emploi"
+        out.append({"url": url, "titre": titre, "type": typ, "organisation": "", "ville": "",
+                    "expire_le": "", "source_domaine": "louma-jobs.com", "_detail": True})
+        if len(out) >= LIMITE:
+            break
+    # employeur + date de clôture depuis la page détail
+    for o in out:
         try:
-            d = json.loads(htmllib.unescape(m.group(1).strip()))
+            d = get(o["url"]).text
         except Exception:
             continue
-        noeuds = d.get("@graph", []) if isinstance(d, dict) else (d if isinstance(d, list) else [])
-        for it in noeuds:
-            if isinstance(it, dict) and str(it.get("@type", "")).lower() == "jobposting":
-                return it
-    return {}
+        mt = re.search(r"<title[^>]*>(.*?)</title>", d, re.S | re.I)
+        titre_page = net(mt.group(1)) if mt else ""
+        gauche = titre_page.split("|")[0].strip()          # "EMPLOYEUR TITRE"
+        if o["titre"] and gauche.endswith(o["titre"]):
+            o["organisation"] = gauche[: -len(o["titre"])].strip()
+        mv = re.search(r"(?:Lieu|Ville|Région)\s*[:：]\s*([A-Za-zÀ-ÿ'’\- ]{3,40})", d)
+        if mv:
+            o["ville"] = net(mv.group(1))
+        o["expire_le"] = iso_date(d[:20000], "/") or ""
+    return out
 
 
-def texte_court(html_desc, n=1500):
-    t = re.sub(r'<[^>]+>', ' ', htmllib.unescape(str(html_desc or "")))
-    return re.sub(r'\s+', ' ', t).strip()[:n]
-
-
-def lieu_de(jp):
-    """(code_pays_brut, ville) depuis jobLocation."""
-    loc = jp.get("jobLocation")
-    if isinstance(loc, list):
-        loc = loc[0] if loc else {}
-    adr = (loc or {}).get("address", {}) if isinstance(loc, dict) else {}
-    pc = adr.get("addressCountry", "")
-    if isinstance(pc, dict):
-        pc = pc.get("name", "")
-    return str(pc or "").upper().strip(), str(adr.get("addressLocality", "") or "").strip()
-
-
-def type_de(jp, titre):
-    et = str(jp.get("employmentType", "") or "").upper()
-    t = titre.lower()
-    if "INTERN" in et or "stage" in t or "stagiaire" in t:
-        return "stage"
-    return "emploi"
-
-
-def expire_de(jp):
-    v = M._sf_date(jp.get("validThrough"))
-    if v:
-        return v
-    dp = M._sf_date(jp.get("datePosted"))
-    base = None
+# ---- jobinfocamer.com : listing <a href="/job/N/slug"><strong>titre</strong></a> + employeur voisin
+def offres_jobinfocamer():
+    out = []
+    racine = "https://www.jobinfocamer.com"
     try:
-        base = datetime.date.fromisoformat(dp) if dp else None
-    except Exception:
-        base = None
-    base = base or datetime.date.today()
-    return (base + datetime.timedelta(days=30)).isoformat()
+        html_src = get(racine + "/").text
+    except Exception as e:
+        print("  ! jobinfocamer : listing illisible (%s)" % str(e)[:80], file=sys.stderr)
+        return out
+    soup = BeautifulSoup(html_src, "html.parser")
+    vus = set()
+    for a in soup.select('a[href^="/job/"]'):
+        strong = a.find("strong")
+        if not strong:
+            continue
+        href = a.get("href", "")
+        if not re.match(r"^/job/\d+/", href) or href in vus:
+            continue
+        vus.add(href)
+        titre = net(strong.get_text())
+        if not titre:
+            continue
+        # employeur : texte du bloc parent, après le titre, avant la ville / le « · »
+        bloc = a.find_parent(["td", "li", "div"])
+        reste = ""
+        if bloc:
+            reste = net(bloc.get_text(" ")).replace(titre, " ", 1)
+        reste = re.sub(r"^\W+", "", reste)
+        org = re.split(r"\s+(?:·|\||Douala|Yaound|Bafoussam|Bamenda|Buéa|Garoua|Maroua|Bertoua|Publié|Postuler|CDI|CDD|Stage|STAGE)",
+                       reste, 1)[0].strip()
+        ville = ""
+        mv = re.search(r"(Douala|Yaound[ée]|Bafoussam|Bamenda|Buéa|Garoua|Maroua|Bertoua|Kribi|Limbe|Ebolowa|Ngaoundéré)", reste)
+        if mv:
+            ville = net(mv.group(1))
+        exp = iso_date(reste, "-")   # « Postuler avant le JJ-MM-AAAA »
+        typ = "stage" if re.search(r"stage|stagiaire", titre, re.I) else "emploi"
+        out.append({"url": racine + href, "titre": titre, "type": typ,
+                    "organisation": org[:200], "ville": ville, "expire_le": exp,
+                    "source_domaine": "jobinfocamer.com", "_detail": False})
+        if len(out) >= LIMITE:
+            break
+    return out
 
 
 def deposer(offre):
@@ -113,9 +148,23 @@ def deposer(offre):
     if ANON:
         headers["Authorization"] = "Bearer " + ANON
         headers["apikey"] = ANON
+    payload = {
+        "titre": offre["titre"][:300],
+        "organisation": (offre.get("organisation") or "")[:200],
+        "pays": "Cameroun",
+        "ville": (offre.get("ville") or "")[:120],
+        "type": offre.get("type", "emploi"),
+        "description": "Annonce relayée depuis %s — détails et candidature sur l'annonce d'origine."
+                       % offre["source_domaine"],
+        "canal": "lien",
+        "postuler_valeur": offre["url"],
+        "source_url": offre["url"],
+        "source_domaine": offre["source_domaine"],
+        "expire_le": offre.get("expire_le") or defaut_expire(),
+    }
     try:
         r = requests.post(BASE, headers=headers, timeout=25,
-                          data=json.dumps({"action": "creer_offre", "offre": offre, "verifie": False}))
+                          data=json.dumps({"action": "creer_offre", "offre": payload, "verifie": False}))
         return r.json()
     except Exception as e:
         return {"ok": False, "erreur": str(e)[:120]}
@@ -126,92 +175,23 @@ def main():
         print("SWIMPE_IMPORT_KEY/URL absents : no-op (local).", file=sys.stderr)
         return
     ok = dup = skip = 0
-    for site in SITES:
-        dom, racine = site["domaine"], site["base"]
-        liens = []
-        for url in site["liste"]:
-            try:
-                r = get(url)
-                if not r.ok:
-                    print("  ! %s : liste -> HTTP %s" % (dom, r.status_code), file=sys.stderr)
-                    continue
-                for chemin in re.findall(site["motif"], r.text):
-                    u = racine + chemin
-                    if u not in liens:
-                        liens.append(u)
-            except Exception as e:
-                print("  ! %s : liste illisible (%s)" % (dom, str(e)[:80]), file=sys.stderr)
-        liens = liens[:LIMITE]
-        print("· %s : %d offre(s) repérée(s)" % (dom, len(liens)), file=sys.stderr)
-        if os.environ.get("RELAIS_DEBUG") and liens:
-            try:
-                hs = get(site["liste"][0]).text
-                mm = re.search(site["motif"], hs)
-                i = hs.find(mm.group(0)) if mm else -1
-                print("### %s LISTING ###\n%s\n### fin ###" % (dom, hs[max(0, i - 700):i + 200]), file=sys.stderr)
-                d0 = get(liens[0]).text
-                mt = re.search(r'<title[^>]*>(.*?)</title>', d0, re.S | re.I)
-                h1 = re.search(r'<h1[^>]*>(.*?)</h1>', d0, re.S | re.I)
-                og = re.search(r'<meta[^>]+property=["\']og:title["\'][^>]+content=["\'](.*?)["\']', d0, re.S | re.I)
-                print("### %s DETAIL title=%r | h1=%r | og=%r ###" % (
-                    dom, (mt.group(1).strip()[:140] if mt else None),
-                    (re.sub(r'<[^>]+>', ' ', h1.group(1)).strip()[:140] if h1 else None),
-                    (og.group(1).strip()[:140] if og else None)), file=sys.stderr)
-            except Exception as e:
-                print("debug err: %s" % e, file=sys.stderr)
-        for n, lien in enumerate(liens):
-            try:
-                rd = get(lien)
-                if not rd.ok:
-                    skip += 1
-                    if n < 2:
-                        print("  ! %s : HTTP %s" % (dom, rd.status_code), file=sys.stderr)
-                    continue
-                jp = jobposting(rd.text)
-                titre = str(jp.get("title", "") or "").strip()
-                if not titre:
-                    skip += 1
-                    if n < 2:
-                        ld = re.search(r'<script[^>]+application/ld\+json[^>]*>(.*?)</script>', rd.text, re.S | re.I)
-                        print("  ! %s : sans titre JSON-LD (taille=%d, ld+json=%s) %s"
-                              % (dom, len(rd.text), bool(ld), (ld.group(1).strip()[:160] if ld else "")), file=sys.stderr)
-                    continue
-                code, ville = lieu_de(jp)
-                if code and code not in PAYS_OK:   # pays explicite hors cible -> on écarte
-                    skip += 1
-                    if n < 2:
-                        print("  ! %s : pays hors cible (%s)" % (dom, code), file=sys.stderr)
-                    continue
-                pays = PAYS_OK.get(code, "Cameroun")   # .cm : défaut Cameroun si lieu absent
-                org = jp.get("hiringOrganization", {})
-                org = (org.get("name", "") if isinstance(org, dict) else "") or ""
-                offre = {
-                    "titre": titre[:300],
-                    "organisation": str(org)[:200],
-                    "pays": pays,
-                    "ville": ville[:120],
-                    "type": type_de(jp, titre),
-                    "description": texte_court(jp.get("description")) or
-                                   ("Annonce relayée depuis %s — détails et candidature sur l'annonce d'origine." % dom),
-                    "canal": "lien",
-                    "postuler_valeur": lien,
-                    "source_url": lien,
-                    "source_domaine": dom,
-                    "expire_le": expire_de(jp),
-                }
-                res = deposer(offre)
-                if res.get("ecartee"):
-                    skip += 1
-                elif res.get("existante"):
-                    dup += 1
-                elif res.get("ok"):
-                    ok += 1
-                else:
-                    skip += 1
-                    print("  ! dépôt refusé: %s (%s)" % (res.get("erreur"), titre[:40]), file=sys.stderr)
-            except Exception as e:
+    for lot in (offres_louma(), offres_jobinfocamer()):
+        dom = lot[0]["source_domaine"] if lot else "?"
+        print("· %s : %d offre(s) repérée(s)" % (dom, len(lot)), file=sys.stderr)
+        for o in lot:
+            if not o.get("titre"):
                 skip += 1
-                print("  ! %s : offre illisible (%s)" % (dom, str(e)[:80]), file=sys.stderr)
+                continue
+            res = deposer(o)
+            if res.get("ecartee"):
+                skip += 1
+            elif res.get("existante"):
+                dup += 1
+            elif res.get("ok"):
+                ok += 1
+            else:
+                skip += 1
+                print("  ! dépôt refusé: %s (%s)" % (res.get("erreur"), o["titre"][:40]), file=sys.stderr)
     print("Relais locaux — publiées: %d · doublons: %d · ignorées: %d" % (ok, dup, skip), file=sys.stderr)
 
 
