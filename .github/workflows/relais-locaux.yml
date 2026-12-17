@@ -16,6 +16,10 @@ on:
         description: "Afficher le diagnostic des sources"
         type: boolean
         default: false
+      sonde:
+        description: "Diagnostic Google seul (ne publie rien)"
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -45,6 +49,7 @@ jobs:
           # Facultatif : sans ce secret, la partie « emploi.cm via Google » est simplement signalée « pas encore branchée ».
           SERPER_API_KEY: ${{ secrets.SERPER_API_KEY }}
           RELAIS_DEBUG: ${{ inputs.debug && '1' || '' }}
+          RELAIS_SONDE: ${{ inputs.sonde && '1' || '' }}
           # Un lancement à la main interroge aussi Google (pour tester) ; sinon seulement le passage de 06h UTC.
           RELAIS_GOOGLE: ${{ github.event_name == 'workflow_dispatch' && '1' || '' }}
         run: python3 swimpe_moteur/relais_locaux.py
