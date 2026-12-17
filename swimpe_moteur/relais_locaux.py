@@ -336,9 +336,8 @@ SOURCES = [
 
 
 # ───────────────────────── Diagnostic (workflow lancé à la main avec « debug ») ─────────────────────────
-FLUX_CANDIDATS = ["https://emploi.cm/robots.txt", "https://emploi.cm/rss.xml",
-                  "https://www.offre-emploi.cm/feed/", "https://louma-jobs.com/cameroun/",
-                  "https://www.jobinfocamer.com/"]
+FLUX_CANDIDATS = ["https://emploi.cm/robots.txt", "https://www.offre-emploi.cm/feed/",
+                  "https://louma-jobs.com/cameroun/", "https://www.jobinfocamer.com/"]
 
 
 def diag_flux():
