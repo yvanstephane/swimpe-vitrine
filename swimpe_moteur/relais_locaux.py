@@ -708,6 +708,9 @@ def lire_flux_alertes(u):
             jour = datetime.datetime.fromisoformat((e.findtext(ATOM + "published") or "").replace("Z", "+00:00")).date()
         except Exception:
             pass
+        auj = datetime.date.today()
+        if jour and not (auj - datetime.timedelta(days=45) <= jour <= auj + datetime.timedelta(days=1)):
+            jour = None    # date absurde : Google met 1970-01-01 sur les premières entrées d'une alerte neuve (vu le 17/12/2026)
         entrees.append({"title": sans_balises(e.findtext(ATOM + "title") or "", 300),
                         "snippet": sans_balises(e.findtext(ATOM + "content") or "", 400),
                         "jour": jour, "link": vraie_adresse(lien)})
