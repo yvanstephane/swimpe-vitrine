@@ -4,6 +4,7 @@ name: Relais locaux (offres non vérifiées)
 # Toutes les 6 heures : louma-jobs.com, jobinfocamer.com, offre-emploi.cm (flux RSS).
 # Une fois par jour (passage de 06h UTC) : emploi.cm / emploi.ci / emploisenegal.com via
 # l'index Google (API Serper) — ces sites refusent les robots, on ne force rien.
+# Compte Serper gratuit : 10 résultats par recherche, crédits non rechargés (solde surveillé au journal).
 # Publication en « non vérifié » via l'edge function creer_offre (doublons refusés).
 # Le passage finit EN ERREUR (rouge) si une source ne renvoie plus rien : rien ne s'éteint en silence.
 
@@ -18,6 +19,10 @@ on:
         default: false
       sonde:
         description: "Diagnostic Google seul (ne publie rien)"
+        type: boolean
+        default: false
+      rattrapage:
+        description: "Google : rattraper toute la semaine écoulée (plus de crédits)"
         type: boolean
         default: false
 
@@ -50,6 +55,7 @@ jobs:
           SERPER_API_KEY: ${{ secrets.SERPER_API_KEY }}
           RELAIS_DEBUG: ${{ inputs.debug && '1' || '' }}
           RELAIS_SONDE: ${{ inputs.sonde && '1' || '' }}
+          RELAIS_RATTRAPAGE: ${{ inputs.rattrapage && '1' || '' }}
           # Un lancement à la main interroge aussi Google (pour tester) ; sinon seulement le passage de 06h UTC.
           RELAIS_GOOGLE: ${{ github.event_name == 'workflow_dispatch' && '1' || '' }}
         run: python3 swimpe_moteur/relais_locaux.py

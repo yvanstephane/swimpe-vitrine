@@ -44,16 +44,22 @@ SERPER = os.environ.get("SERPER_API_KEY")
 DEBUG = bool(os.environ.get("RELAIS_DEBUG"))
 FORCER_GOOGLE = bool(os.environ.get("RELAIS_GOOGLE"))
 SONDE = bool(os.environ.get("RELAIS_SONDE"))                 # diagnostic Google, sans dépôt
+RATTRAPAGE = bool(os.environ.get("RELAIS_RATTRAPAGE"))       # Google : toute la semaine écoulée, deux fois plus de pages
 LIMITE = int(os.environ.get("RELAIS_LIMITE", "30") or 30)     # max offres par source et par passage
+if RATTRAPAGE:
+    LIMITE = max(LIMITE, 70)
 HEURE_GOOGLE = 6                                               # passage (UTC) qui interroge Google
 
 UA = {"User-Agent": "SwimpeBot/1.0 (+https://swimpe.com)", "Accept-Language": "fr,en;q=0.8"}
 VALIDITE_DEFAUT = 21   # jours de validité quand l'annonce ne donne pas de date de clôture
 
 VILLES = {
-    "Cameroun": r"(Douala|Yaound[ée]|Bafoussam|Bamenda|Bu[ée]a|Garoua|Maroua|Bertoua|Kribi|Limb[ée]|Ebolowa|Ngaound[ée]r[ée]|Ed[ée]a|Kouss[ée]ri|Nkongsamba|Dschang)",
-    "Côte d'Ivoire": r"(Abidjan|Yamoussoukro|Bouak[ée]|San[- ]P[ée]dro|Korhogo|Daloa|Grand[- ]Bassam)",
-    "Sénégal": r"(Dakar|Thi[èe]s|Saint[- ]Louis|Ziguinchor|Kaolack|Mbour|Touba|Rufisque|Diamniadio)",
+    "Cameroun": r"(Douala|Yaound[ée]|Bafoussam|Bamenda|Bu[ée]a|Garoua|Maroua|Bertoua|Kribi|Limb[ée]|Ebolowa|Ngaound[ée]r[ée]|Ed[ée]a|Kouss[ée]ri|Nkongsamba|Dschang"
+                r"|Kumba|Foumban|Sangm[ée]lima|Mbalmayo|Bangangt[ée]|Mbouda|Meiganga|Batouri|Yagoua|Mokolo|Guider|Kumbo|Bafang|Foumbot|Obala)",
+    "Côte d'Ivoire": r"(Abidjan|Yamoussoukro|Bouak[ée]|San[- ]P[ée]dro|Korhogo|Daloa|Grand[- ]Bassam"
+                     r"|Cocody|Yopougon|Marcory|Treichville|Abobo|Koumassi|Bingerville|Gagnoa|Abengourou|Soubr[ée]|Odienn[ée]|Bondoukou|Vridi|Angr[ée]|Anyama|Port[- ]Bou[ëe]t)",
+    "Sénégal": r"(Dakar|Thi[èe]s|Saint[- ]Louis|Ziguinchor|Kaolack|Mbour|Touba|Rufisque|Diamniadio"
+               r"|Pikine|Gu[ée]diawaye|Tambacounda|Kolda|Louga|Matam|Fatick|Diourbel|Richard[- ]Toll|K[ée]dougou|S[ée]dhiou|Tivaouane)",
 }
 
 
@@ -263,32 +269,42 @@ def offres_offre_emploi_cm():
 
 
 # ───────────────────────── 4. emploi.cm & co via l'index Google (Serper) ─────────────────────────
-# Compte Serper GRATUIT : 10 résultats par recherche au maximum, et certaines formes de requête sont
-# refusées (HTTP 400 « Query pattern not allowed for free accounts » — un refus ne coûte aucun
-# crédit). On essaie donc les formes de la plus précise à la plus simple et on garde la première
-# qui ramène de vraies annonces. Dans tous les cas, seuls les liens qui sont des annonces du site
-# (filtre `motif`) sont retenus.
+# Ces sites refusent les robots : on lit ce que GOOGLE a indexé, par l'API Serper.
+# Trois contraintes, vérifiées le 17 décembre 2026 sur le compte de Swimpe :
+#   1. Compte Serper GRATUIT : 10 résultats par recherche au maximum (en demander 20 = refus HTTP 400
+#      « Query pattern not allowed for free accounts » ; un refus ne coûte aucun crédit).
+#      1 recherche qui ramène des résultats = 1 crédit ; le compte gratuit n'est PAS rechargé chaque mois.
+#   2. Depuis fin octobre 2026, Google masque l'adresse de ses résultats : seules les 3 premières
+#      adresses arrivent en clair, les autres sous la forme « google.com/goto?url=… ». Serper fournit
+#      le service /resolve (0 crédit) pour obtenir la vraie adresse, utilisable une trentaine de
+#      secondes après la recherche. Une adresse restée masquée n'est JAMAIS publiée.
+#   3. Seuls les liens qui sont de vraies annonces du site (filtre `motif`) sont retenus.
 SITES_GOOGLE = {
     "emploi.cm": {"pays": "Cameroun", "gl": "cm", "pages": 3,
-                  "formes": ["site:emploi.cm inurl:offre-emploi-cameroun",
-                             "site:emploi.cm/offre-emploi-cameroun",
-                             "site:emploi.cm offre emploi",
-                             "emploi.cm offre emploi cameroun"],
+                  "formes": ["site:emploi.cm/offre-emploi-cameroun", "site:emploi.cm offre emploi"],
                   "motif": r"https?://(?:www\.)?emploi\.cm/offre-emploi-cameroun/[^/?#]+"},
     "emploi.ci": {"pays": "Côte d'Ivoire", "gl": "ci", "pages": 2,
-                  "formes": ["site:emploi.ci inurl:offre-emploi-cote-ivoire",
-                             "site:emploi.ci/offre-emploi-cote-ivoire",
-                             "site:emploi.ci offre emploi",
-                             "emploi.ci offre emploi cote d'ivoire"],
+                  "formes": ["site:emploi.ci/offre-emploi-cote-ivoire", "site:emploi.ci offre emploi"],
                   "motif": r"https?://(?:www\.)?emploi\.ci/offre-emploi-cote-ivoire/[^/?#]+"},
     "emploisenegal.com": {"pays": "Sénégal", "gl": "sn", "pages": 2,
-                          "formes": ["site:emploisenegal.com inurl:offre-emploi-senegal",
-                                     "site:emploisenegal.com/offre-emploi-senegal",
-                                     "site:emploisenegal.com offre emploi",
-                                     "emploisenegal.com offre emploi senegal"],
+                          "formes": ["site:emploisenegal.com/offre-emploi-senegal", "site:emploisenegal.com offre emploi"],
                           "motif": r"https?://(?:www\.)?emploisenegal\.com/offre-emploi-senegal/[^/?#]+"},
 }
-FRAICHEUR = "qdr:w"        # annonces indexées par Google depuis une semaine
+# Passage quotidien : annonces indexées depuis 3 jours (marge si un passage saute). Rattrapage : la semaine.
+FRAICHEUR = "qdr:w" if RATTRAPAGE else "qdr:d3"
+SOURCE_CREDITS = "Crédits Google (Serper)"
+
+GOTO = re.compile(r"https?://(?:www\.)?google\.[a-z.]+/goto\?", re.I)
+PREFIXE_TITRE = re.compile(r"^Offres?\s+d\W{0,2}emploi\s+(?:Cameroun|C[oô]te\s+d\W{0,2}ivoire|S[ée]n[ée]gal)\s*:\s*", re.I)
+SUFFIXE_SITE = re.compile(r"\s*[|\-–]\s*(?:Emploi\s*\.?\s*(?:cm|ci)|Emploi\s*S[ée]n[ée]gal|emploisenegal(?:\.com)?)\s*$", re.I)
+HORS_PAYS = re.compile(r"\b(Suisse|France|Canada|Belgique|Allemagne|Maroc|Tunisie|Alg[ée]rie|Duba[iï]|Qatar|Arabie|Europe|USA|"
+                       r"[ÉE]tats[- ]Unis|Luxembourg|Espagne|Italie|Chine|Turquie|Royaume[- ]Uni|Angleterre|Paris|Montr[ée]al)\b", re.I)
+TELETRAVAIL = re.compile(r"\b(full\s+remote|remote|t[ée]l[ée]travail|[àa]\s+distance)\b", re.I)
+
+
+class Lot(list):
+    """Liste d'offres + une remarque pour le journal (ex. « partiel : … »)."""
+    note = ""
 
 
 def c_est_l_heure_google():
@@ -297,15 +313,13 @@ def c_est_l_heure_google():
     return FORCER_GOOGLE or HEURE_GOOGLE <= datetime.datetime.utcnow().hour < HEURE_GOOGLE + 6
 
 
-def serper(q, gl, page=1, num=10, fraicheur=FRAICHEUR):
+def serper(q, gl, page=1, num=10, fraicheur=None):
     """Une recherche Google via Serper. Renvoie la liste des résultats, ou None si CETTE FORME de
     requête est refusée au compte gratuit (on essaiera la forme suivante)."""
-    corps = {"q": q, "gl": gl, "hl": "fr", "num": num}
-    if fraicheur:
-        corps["tbs"] = fraicheur
+    corps = {"q": q, "gl": gl, "hl": "fr", "num": num, "tbs": fraicheur or FRAICHEUR}
     if page > 1:
         corps["page"] = page
-    r = requests.post("https://google.serper.dev/search", timeout=30,
+    r = requests.post("https://google.serper.dev/search", timeout=40,
                       headers={"X-API-KEY": SERPER, "Content-Type": "application/json"},
                       data=json.dumps(corps))
     if r.status_code == 400 and "not allowed" in r.text.lower():
@@ -330,98 +344,173 @@ def credits_serper():
     return None
 
 
-def annonce_google(it, domaine, cfg):
-    """Un résultat Google -> une offre, ou None si le lien n'est pas une annonce du site."""
-    m = re.match(cfg["motif"], str(it.get("link") or ""))
+def devoiler(liens, attente=35):
+    """Vraies adresses des liens que Google masque (google.com/goto?…), par le service /resolve de
+    Serper (0 crédit). Renvoie {lien masqué: vraie adresse} ; un lien non dévoilé est absent."""
+    reels = {}
+    reste = list(dict.fromkeys(liens))
+    for essai in range(3):
+        if not reste:
+            break
+        time.sleep(attente)
+        suivant = 20
+        for i in range(0, len(reste), 10):
+            lot = reste[i:i + 10]
+            t0 = time.time()
+            try:
+                r = requests.post("https://google.serper.dev/resolve", timeout=75,
+                                  headers={"X-API-KEY": SERPER, "Content-Type": "application/json"},
+                                  data=json.dumps({"organic": [{"link": l} for l in lot]}))
+            except Exception as e:
+                log("  (adresses masquées : %s)" % str(e)[:80])
+                continue
+            if not r.ok:
+                log("  (adresses masquées : HTTP %s %s)" % (r.status_code, r.text[:120]))
+                if r.status_code in (401, 403, 404):
+                    return reels            # service indisponible pour ce compte : inutile d'insister
+                continue
+            try:
+                d = r.json() or {}
+            except Exception:
+                continue
+            recus = d.get("organic") or []
+            if len(recus) == len(lot):      # même ordre, une réponse par lien — sinon on ne devine pas
+                for avant, apres in zip(lot, recus):
+                    l = str((apres or {}).get("link") or "")
+                    if l.startswith("http") and not GOTO.match(l):
+                        reels[avant] = l
+            if DEBUG or SONDE:
+                log("### RESOLVE essai %d : %d lien(s) envoyé(s), %d dévoilé(s) en %.1f s ; clés=%s ; retryAfter=%s ; credits=%s" % (
+                    essai + 1, len(lot), sum(1 for l in lot if l in reels), time.time() - t0,
+                    sorted(d.keys()), d.get("retryAfter"), d.get("credits")))
+            try:
+                suivant = max(suivant, int(float(d.get("retryAfter") or 0)))
+            except Exception:
+                pass
+        reste = [l for l in reste if l not in reels]
+        attente = min(max(suivant, 10), 60)
+    return reels
+
+
+def villes_de(texte, pays):
+    trouvees = []
+    for m in re.finditer(VILLES[pays], texte or "", re.I):
+        v = net(m.group(1)).title()
+        if v not in trouvees:
+            trouvees.append(v)
+    return trouvees
+
+
+def date_google(txt):
+    """« il y a 2 jours » -> date de parution (ou None)."""
+    m = re.search(r"il y a\s+(\d+)\s+(minute|heure|jour|semaine)", txt or "", re.I)
     if not m:
         return None
-    titre = net(it.get("title"))
-    titre = re.sub(r"\s*[|\-–]\s*(?:Emploi\s*\.?\s*(?:cm|ci)|Emploi\s*S[ée]n[ée]gal|emploisenegal(?:\.com)?)\s*$", "", titre, flags=re.I)
-    titre = re.sub(r"\s*\.\.\.\s*$", "", titre).strip()
-    if len(titre) < 4:
+    n, u = int(m.group(1)), m.group(2).lower()
+    jours = n if u.startswith("jour") else n * 7 if u.startswith("semaine") else 0
+    return datetime.date.today() - datetime.timedelta(days=jours)
+
+
+def annonce_google(it, lien, domaine, cfg):
+    """Un résultat Google (+ sa vraie adresse) -> une offre, ou None si ce n'est pas une annonce
+    du site, ou si le poste est hors de nos pays."""
+    m = re.match(cfg["motif"], lien or "")
+    if not m:
+        return None
+    t = SUFFIXE_SITE.sub("", PREFIXE_TITRE.sub("", net(it.get("title"))))
+    t = re.sub(r"\s*(?:\.\.\.|…)\s*$", "", t).strip(" -–|")
+    if len(t) < 3:
         return None
     extrait = net(it.get("snippet"))
-    mo = re.search(r"(?:Entreprise|Soci[ée]t[ée]|Recruteur|Employeur)\s*:\s*([^.|·]{2,60})", extrait, re.I)
-    return {"url": m.group(0), "titre": titre[:300], "type": type_de(titre),
-            "organisation": net(mo.group(1)) if mo else "",
-            "ville": ville_de(titre + " " + extrait, cfg["pays"]), "pays": cfg["pays"],
-            "expire_le": dans(VALIDITE_DEFAUT),
+    pays, poste, ville = cfg["pays"], t, ""
+    if " - " in t:                                    # « Poste - Ville(s) » : le format de ces sites
+        avant, lieu = t.rsplit(" - ", 1)
+        ici = villes_de(lieu, pays)
+        ailleurs = next(((p, villes_de(lieu, p)) for p in VILLES if p != pays and villes_de(lieu, p)), None)
+        if ici:
+            poste, ville = avant.strip(), ", ".join(ici)
+        elif ailleurs:                                # annonce d'un pays voisin relayée sur ce site
+            pays, poste, ville = ailleurs[0], avant.strip(), ", ".join(ailleurs[1])
+        elif HORS_PAYS.search(lieu):
+            return None                               # poste à l'étranger : hors sujet (et terrain d'arnaques)
+        elif TELETRAVAIL.search(lieu):
+            poste, ville = avant.strip(), "Télétravail"
+    if not ville:
+        ville = ", ".join(villes_de(extrait, pays)[:3])
+    if len(poste) < 3:
+        return None
+    return {"url": m.group(0), "titre": poste[:300], "type": type_de(poste),
+            "organisation": employeur_annonce("", extrait)[:200],
+            "ville": ville[:120], "pays": pays,
+            "expire_le": dans(VALIDITE_DEFAUT, date_google(it.get("date"))),
             "description": (extrait + " — " if extrait else "") + "Annonce publiée sur %s." % domaine,
             "source_domaine": domaine}
 
 
 def offres_google(domaine):
-    """Offres du site `domaine` telles que Google les a indexées cette semaine.
+    """Offres du site `domaine` telles que Google les a indexées ces derniers jours.
     None = pas à ce passage ; 'non_configure' = secret SERPER_API_KEY absent."""
     if not c_est_l_heure_google():
         return None
     if not SERPER:
         return "non_configure"
     cfg = SITES_GOOGLE[domaine]
-    acceptee = False
+    pages = cfg["pages"] * (2 if RATTRAPAGE else 1)
+    bruts, acceptee = [], False
     for forme in cfg["formes"]:
-        out, vus = [], set()
-        for page in range(1, cfg["pages"] + 1):
+        bruts = []
+        for page in range(1, pages + 1):
             organiques = serper(forme, cfg["gl"], page=page)
             if organiques is None:             # forme refusée au compte gratuit : on passe à la suivante
                 break
             acceptee = True
-            if DEBUG and page == 1:
-                log("### GOOGLE %s « %s » : %d résultat(s) ; 3 premiers : %s" % (
-                    domaine, forme, len(organiques), json.dumps(organiques[:3], ensure_ascii=False)[:1200]))
-            for it in organiques:
-                o = annonce_google(it, domaine, cfg)
-                if o and o["url"] not in vus:
-                    vus.add(o["url"])
-                    out.append(o)
-            if len(organiques) < 10 or len(out) >= LIMITE:
+            bruts.extend(organiques)
+            if len(organiques) < 10:
                 break
-        if out:
-            log("  (%s : forme de recherche retenue « %s »)" % (domaine, forme))
-            return out[:LIMITE]
+        if bruts:
+            break
     if not acceptee:
         raise RuntimeError("Serper refuse toutes les formes de recherche (compte gratuit)")
-    return []
+    masques = [str(it.get("link")) for it in bruts if GOTO.match(str(it.get("link") or ""))]
+    reels = devoiler(masques) if masques else {}
+    out, vus, perdus = Lot(), set(), 0
+    for it in bruts:
+        lien = str(it.get("link") or "")
+        if GOTO.match(lien):
+            lien = reels.get(lien, "")
+            if not lien:
+                perdus += 1
+                continue
+        o = annonce_google(it, lien, domaine, cfg)
+        if o and o["url"] not in vus:
+            vus.add(o["url"])
+            out.append(o)
+    if DEBUG or SONDE:
+        log("### GOOGLE %s : %d résultat(s), %d adresse(s) masquée(s) dont %d non dévoilée(s), %d annonce(s) retenue(s)" % (
+            domaine, len(bruts), len(masques), perdus, len(out)))
+    if perdus:
+        out.note = "partiel : %d annonce(s) sur %d dont Google n'a pas dévoilé l'adresse" % (perdus, len(bruts))
+    del out[LIMITE:]
+    return out
 
 
 def sonde_google():
-    """Diagnostic (workflow lancé avec « sonde ») : montre ce que le compte Serper accepte et ce que
-    Google renvoie pour chaque site. Ne dépose rien dans Swimpe."""
+    """Diagnostic (workflow lancé avec « sonde ») : fait tout le travail Google pour chaque site et
+    montre les offres qui SERAIENT déposées. Ne dépose rien dans Swimpe."""
     if not SERPER:
         log("### SONDE : secret SERPER_API_KEY absent")
         return
-    log("### SONDE crédits avant : %s" % credits_serper())
-
-    def essai(domaine, cfg, forme, **kw):
+    log("### SONDE crédits avant : %s | fraîcheur %s" % (credits_serper(), FRAICHEUR))
+    for domaine in SITES_GOOGLE:
         try:
-            res = serper(forme, cfg["gl"], **kw)
+            lot = offres_google(domaine)
         except Exception as e:
-            log("### SONDE %s | « %s » %s -> ERREUR %s" % (domaine, forme, kw or "", str(e)[:120]))
-            return None
-        if res is None:
-            log("### SONDE %s | « %s » %s -> REFUSÉE (compte gratuit)" % (domaine, forme, kw or ""))
-            return None
-        bons = [it for it in res if re.match(cfg["motif"], str(it.get("link") or ""))]
-        log("### SONDE %s | « %s » %s -> %d résultat(s), dont %d annonce(s)" % (
-            domaine, forme, kw or "", len(res), len(bons)))
-        for it in res:
-            log("      %s %s | %s | %s | %s" % (
-                "✓" if it in bons else "·", str(it.get("link"))[:110], net(it.get("title"))[:90],
-                net(it.get("date"))[:20], net(it.get("snippet"))[:150]))
-        return bons
-
-    for domaine, cfg in SITES_GOOGLE.items():
-        premiere = None
-        for forme in cfg["formes"]:
-            bons = essai(domaine, cfg, forme)
-            if bons and premiere is None:
-                premiere = forme
-                if domaine != "emploi.cm":     # un seul site sondé à fond, pour économiser les crédits
-                    break
-        if domaine == "emploi.cm" and premiere:
-            essai(domaine, cfg, premiere, page=2)
-            essai(domaine, cfg, premiere, fraicheur="qdr:d2")
-            essai(domaine, cfg, premiere, num=20)
+            log("### SONDE %s -> ERREUR %s" % (domaine, str(e)[:160]))
+            continue
+        log("### SONDE %s -> %d offre(s) prête(s)%s" % (domaine, len(lot), (" | " + lot.note) if lot.note else ""))
+        for o in lot:
+            log("      %s | %s | %s | %s | expire %s | %s" % (
+                o["titre"][:60], o["ville"] or "—", o["organisation"] or "—", o["pays"], o["expire_le"], o["url"][-70:]))
     log("### SONDE crédits après : %s" % credits_serper())
 
 
@@ -536,12 +625,19 @@ def main():
                     log("  ! dépôt refusé : %s (%s)" % (res.get("erreur"), o["titre"][:40]))
         if not lot:
             pannes.append(nom)
-        bilan.append({"source": nom, "reperees": len(lot), "publiees": ok, "doublons": dup, "etat": "ok"})
-        log("%s %s : %d repérée(s) · %d publiée(s) · %d déjà connue(s)%s" % (
-            "✓" if lot else "✗", nom, len(lot), ok, dup, (" · %d refusée(s)" % refus) if refus else ""))
+        note = getattr(lot, "note", "")
+        bilan.append({"source": nom, "reperees": len(lot), "publiees": ok, "doublons": dup, "etat": note or "ok"})
+        log("%s %s : %d repérée(s) · %d publiée(s) · %d déjà connue(s)%s%s" % (
+            "✓" if lot else "✗", nom, len(lot), ok, dup, (" · %d refusée(s)" % refus) if refus else "",
+            (" · " + note) if note else ""))
+    if SERPER and any("via Google" in b["source"] and b["etat"] != "non_configure" for b in bilan):
+        solde = credits_serper()            # les crédits gratuits ne se rechargent pas : on surveille le solde
+        if solde is not None:
+            bilan.append({"source": SOURCE_CREDITS, "reperees": solde, "publiees": 0, "doublons": 0, "etat": "ok"})
+            log("  Crédits Google (Serper) restants : %d" % solde)
     journaliser(bilan)
     log("Relais locaux — publiées : %d · sources en panne : %s" % (
-        sum(b["publiees"] for b in bilan), ", ".join(pannes) or "aucune"))
+        sum(b["publiees"] for b in bilan if b["source"] != SOURCE_CREDITS), ", ".join(pannes) or "aucune"))
     return 1 if pannes else 0     # rouge dans GitHub si une source ne renvoie plus rien
 
 
