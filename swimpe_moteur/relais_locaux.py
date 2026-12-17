@@ -140,25 +140,30 @@ def offres_jobinfocamer():
 
 
 
-# ---- Diagnostic (RELAIS_DEBUG=1) : montre ce que répondent les flux RSS candidats
+# ---- Diagnostic (RELAIS_DEBUG=1) : ce que répondent les sources quand on s'identifie franchement
+UA_HONNETE = "SwimpeBot/1.0 (+https://swimpe.com)"
 FLUX_CANDIDATS = [
+    "https://emploi.cm/robots.txt",
     "https://emploi.cm/rss.xml",
     "https://www.emploi.cm/rss.xml",
-    "https://emploi.cm/rss.xml?page=1",
     "https://emploi.ci/rss.xml",
-    "https://www.emploi.cm/recherche-jobs-cameroun",
+    "https://emploi.sn/rss.xml",
+    "https://www.offre-emploi.cm/feed/",
+    "https://louma-jobs.com/cameroun/",
+    "https://www.jobinfocamer.com/",
 ]
 
 
 def diag_flux():
     for u in FLUX_CANDIDATS:
         try:
-            r = get(u)
+            r = requests.get(u, headers={"User-Agent": UA_HONNETE}, timeout=30)
             corps = r.text
             print("### FLUX %s -> HTTP %s | type=%s | taille=%d | items=%d" % (
                 u, r.status_code, r.headers.get("content-type", ""), len(corps), corps.count("<item")), file=sys.stderr)
             i = corps.find("<item")
-            print((corps[i:i + 1800] if i >= 0 else corps[:400]).replace("\n", " "), file=sys.stderr)
+            extrait = corps[i:i + 1500] if i >= 0 else corps[:500]
+            print(extrait.replace("\n", " ").replace("\r", " "), file=sys.stderr)
             print("### fin flux ###", file=sys.stderr)
         except Exception as e:
             print("### FLUX %s -> erreur %s" % (u, str(e)[:100]), file=sys.stderr)
