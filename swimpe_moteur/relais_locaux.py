@@ -297,8 +297,11 @@ def offres_offre_emploi_cm():
 #      le service /resolve (0 crédit) pour obtenir la vraie adresse, utilisable une trentaine de
 #      secondes après la recherche. Une adresse restée masquée n'est JAMAIS publiée.
 #   3. Seuls les liens qui sont de vraies annonces du site (filtre `motif`) sont retenus.
+#   4. Google ne donne pas plus d'une trentaine de résultats pour 2 jours d'annonces d'un site (vérifié :
+#      une 4e page revient vide et coûte un crédit), et le tri par date (sbd:1) n'est pas appliqué.
+#   Coût : 7 crédits par jour (3 + 2 + 2 pages).
 SITES_GOOGLE = {
-    "emploi.cm": {"pays": "Cameroun", "gl": "cm", "pages": 4,
+    "emploi.cm": {"pays": "Cameroun", "gl": "cm", "pages": 3,
                   "formes": ["site:emploi.cm/offre-emploi-cameroun", "site:emploi.cm offre emploi"],
                   "motif": r"https?://(?:www\.)?emploi\.cm/offre-emploi-cameroun/[^/?#]+"},
     "emploi.ci": {"pays": "Côte d'Ivoire", "gl": "ci", "pages": 2,
