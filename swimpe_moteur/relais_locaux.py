@@ -652,51 +652,112 @@ def vraie_adresse(lien):
 
 
 def flux_alertes(domaine):
+    """Flux d'alertes propres à ce site (table relais_config, clé « alertes »)."""
     f = (reglage("alertes", {}) or {}).get(domaine) or []
     f = [f] if isinstance(f, str) else f
     return [u for u in f if isinstance(u, str) and u.startswith("https://www.google.com/alerts/feeds/")]
 
 
+def flux_generaux():
+    """Flux d'alertes Google que le moteur lit déjà (sources.json, source de type « veille_alertes » :
+    « offre d'emploi … Cameroun », « avis de concours … »). Le moteur n'en garde que les liens officiels ;
+    ici on y reprend les annonces des sites relais, qu'il laisse de côté."""
+    try:
+        with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "sources.json"), encoding="utf-8") as f:
+            racine = json.load(f)
+    except Exception:
+        return []
+    urls = []
+
+    def parcours(o):
+        if isinstance(o, dict):
+            if o.get("type") == "veille_alertes" and o.get("actif") is not False:
+                urls.extend(u for u in (o.get("urls") or []) if isinstance(u, str))
+            for v in o.values():
+                parcours(v)
+        elif isinstance(o, list):
+            for v in o:
+                parcours(v)
+    parcours(racine)
+    return [u for u in dict.fromkeys(urls) if u.startswith("https://www.google.com/alerts/feeds/")]
+
+
+CACHE_FLUX = {}      # un flux n'est lu qu'une fois par passage, même s'il sert à plusieurs sites
+
+
+def lire_flux_alertes(u):
+    """Entrées d'un flux d'alertes Google : [{title, snippet, jour, link (vraie adresse)}]."""
+    if u in CACHE_FLUX:
+        return CACHE_FLUX[u]
+    r = get(u)
+    if not r.ok:
+        raise RuntimeError("flux d'alertes HTTP %s" % r.status_code)
+    entrees = []
+    for e in ET.fromstring(r.content).iter(ATOM + "entry"):
+        lien = ""
+        for l in e.findall(ATOM + "link"):
+            lien = l.get("href") or lien
+        jour = None
+        try:
+            jour = datetime.datetime.fromisoformat((e.findtext(ATOM + "published") or "").replace("Z", "+00:00")).date()
+        except Exception:
+            pass
+        entrees.append({"title": sans_balises(e.findtext(ATOM + "title") or "", 300),
+                        "snippet": sans_balises(e.findtext(ATOM + "content") or "", 400),
+                        "jour": jour, "link": vraie_adresse(lien)})
+    CACHE_FLUX[u] = entrees
+    return entrees
+
+
 def offres_alertes(domaine):
-    """Offres du site `domaine` signalées par ses alertes Google. None = pas de flux configuré, ou flux lu
-    il y a moins de 2 h. Un flux encore vide n'est pas une panne (Google le remplit au fil des jours)."""
-    urls = flux_alertes(domaine)
+    """Offres du site `domaine` signalées par les alertes Google (ses flux à lui + les flux généraux du
+    moteur). None = aucun flux, ou flux lus il y a moins de 2 h. Aucune annonce pour l'instant n'est pas
+    une panne (Google remplit les flux au fil des jours) ; aucun flux lisible en est une."""
+    urls = list(dict.fromkeys(flux_alertes(domaine) + flux_generaux()))
     if not urls or (not TOUT_RELIRE and trop_tot("%s (alertes Google)" % domaine, DELAI_ALERTES)):
         return None
     cfg = SITES_GOOGLE[domaine]
-    entrees = []
+    entrees, erreurs = [], []
     for u in urls:
-        r = get(u)
-        if not r.ok:
-            raise RuntimeError("flux d'alertes HTTP %s" % r.status_code)
-        for e in ET.fromstring(r.content).iter(ATOM + "entry"):
-            lien = ""
-            for l in e.findall(ATOM + "link"):
-                lien = l.get("href") or lien
-            jour = None
-            try:
-                jour = datetime.datetime.fromisoformat((e.findtext(ATOM + "published") or "").replace("Z", "+00:00")).date()
-            except Exception:
-                pass
-            entrees.append({"title": sans_balises(e.findtext(ATOM + "title") or "", 300),
-                            "snippet": sans_balises(e.findtext(ATOM + "content") or "", 400),
-                            "jour": jour, "link": vraie_adresse(lien)})
-    masques = [it["link"] for it in entrees if GOTO.match(it["link"])]
+        try:
+            entrees.extend(lire_flux_alertes(u))
+        except Exception as e:
+            erreurs.append(str(e)[:60])
+    if erreurs and len(erreurs) == len(urls):
+        raise RuntimeError("aucun flux d'alertes lisible (%s)" % erreurs[0])
+    candidats = [it for it in entrees if GOTO.match(it["link"]) or re.match(cfg["motif"], it["link"])]
+    masques = [it["link"] for it in candidats if GOTO.match(it["link"])]
     reels = devoiler(masques, attente=3) if masques and SERPER else {}    # /resolve de Serper : 0 crédit
     out, vus = Lot(), set()
-    for it in entrees:
+    for it in candidats:
         lien = reels.get(it["link"], "") if GOTO.match(it["link"]) else it["link"]
         o = annonce_google(it, lien, domaine, cfg)
         if o and o["url"] not in vus:
             vus.add(o["url"])
             out.append(o)
     if DEBUG:
-        log("### ALERTES %s : %d entrée(s) dans le flux, %d adresse(s) masquée(s), %d annonce(s) retenue(s)" % (
-            domaine, len(entrees), len(masques), len(out)))
+        log("### ALERTES %s : %d flux (%d illisible(s)), %d entrée(s), %d adresse(s) masquée(s), %d annonce(s) retenue(s)" % (
+            domaine, len(urls), len(erreurs), len(entrees), len(masques), len(out)))
     if not out:
-        out.note = "attente : flux d'alertes sans annonce pour l'instant (%d entrée(s))" % len(entrees)
+        out.note = "attente : aucune annonce de ce site dans les alertes pour l'instant (%d entrée(s) lues)" % len(entrees)
     del out[LIMITE:]
     return out
+
+
+def diag_alertes():
+    """Diagnostic : de quels sites viennent les liens des flux d'alertes ? (pour savoir quels relais on peut y lire)"""
+    sites, total = {}, 0
+    for u in list(dict.fromkeys(sum((flux_alertes(d) for d in SITES_GOOGLE), []) + flux_generaux())):
+        try:
+            for it in lire_flux_alertes(u):
+                total += 1
+                h = urllib.parse.urlparse(it["link"]).netloc.lower().replace("www.", "")
+                sites[h] = sites.get(h, 0) + 1
+        except Exception as e:
+            log("### ALERTES flux …%s illisible : %s" % (u[-6:], str(e)[:60]))
+    haut = sorted(sites.items(), key=lambda kv: -kv[1])[:25]
+    log("### ALERTES : %d entrée(s) dans %d flux ; sites les plus fréquents : %s" % (
+        total, len(CACHE_FLUX), ", ".join("%s (%d)" % kv for kv in haut)))
 
 
 def sonde_google():
@@ -862,6 +923,7 @@ def main():
         log("SWIMPE_IMPORT_KEY/URL absents : no-op (local).")
         return 0
     charger_etat()
+    CACHE_FLUX.clear()
     if SONDE:
         sonde_google()
         return 0
@@ -871,6 +933,7 @@ def main():
                                             for k, v in (ETAT.get("sources") or {}).items()}, ensure_ascii=False)[:1500])
         log("### RÉGLAGES : mode_google=%s · flux d'alertes configurés : %s" % (
             reglage("mode_google", "les_deux"), {d: len(flux_alertes(d)) for d in SITES_GOOGLE}))
+        diag_alertes()
     bilan, pannes, sautees = [], [], []
     for nom, lire, *reste in SOURCES:
         delai = reste[0] if reste else None
