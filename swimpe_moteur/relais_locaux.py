@@ -20,6 +20,8 @@ Principes :
   - SURVEILLANCE : chaque passage est inscrit dans le journal (edge `relais-journal`) ; si une
     source ne renvoie plus rien, le passage se termine EN ERREUR (rouge dans GitHub) et le
     bandeau « santé des offres » de l'admin l'affiche. Une source ne s'éteint plus en silence.
+  - CONTRÔLE DU SITE : à chaque passage, la page publique d'une offre récente est ouverte ; si elle
+    répond en erreur, le passage est rouge et le bandeau le dit.
 
 Lancement : python3 swimpe_moteur/relais_locaux.py   (workflow « Relais locaux », toutes les 6 h).
 No-op si SWIMPE_IMPORT_KEY est absent (exécution locale / tests).
@@ -52,6 +54,8 @@ if RATTRAPAGE:
 HEURE_GOOGLE = 6                                               # passage (UTC) qui interroge Google
 
 UA = {"User-Agent": "SwimpeBot/1.0 (+https://swimpe.com)", "Accept-Language": "fr,en;q=0.8"}
+SITE = (os.environ.get("SWIMPE_SITE") or "https://app.swimpe.com").rstrip("/")
+SOURCE_SITE = "Site Swimpe (page d'une offre)"
 VALIDITE_DEFAUT = 21   # jours de validité quand l'annonce ne donne pas de date de clôture
 
 VILLES = {
@@ -616,6 +620,44 @@ def diag_flux():
             log("### FLUX %s -> erreur %s" % (u, str(e)[:100]))
 
 
+# ───────────────────────── Contrôle du site : une offre s'ouvre-t-elle vraiment ? ─────────────────────────
+def controle_site():
+    """Ouvre, comme un visiteur, la page publique d'une offre récente du site. Renvoie une ligne pour le
+    journal, ou None si le contrôle n'a pas pu être fait.
+    Pourquoi : du 9 au 17 décembre 2026, ouvrir une offre affichait « 500 Internal Error » alors que la
+    liste des offres marchait ; personne ne l'a vu pendant 8 jours. Publier des offres ne sert à rien si
+    elles ne s'ouvrent pas : ce contrôle rend la panne visible en 6 heures au plus."""
+    if not BASE or not ANON:
+        return None
+    ligne = None
+    try:
+        r = requests.get(BASE.split("/functions/")[0] + "/rest/v1/offres_locales_pub", timeout=20,
+                         params={"select": "id,titre", "canal": "eq.lien", "order": "cree_le.desc", "limit": "1"},
+                         headers={"apikey": ANON, "Authorization": "Bearer " + ANON})
+        if r.ok:
+            ligne = (r.json() or [None])[0]
+    except Exception:
+        pass
+    if not ligne or not ligne.get("id"):
+        log("  (contrôle du site impossible : aucune offre à ouvrir)")
+        return None
+    base = {"source": SOURCE_SITE, "reperees": 0, "publiees": 0, "doublons": 0}
+    url = "%s/offre/%s" % (SITE, ligne["id"])
+    try:
+        p = requests.get(url, headers=UA, timeout=30)
+    except Exception as e:
+        return dict(base, etat="erreur : site injoignable (%s)" % str(e)[:60])
+    if p.status_code in (403, 429):                    # le pare-feu du site refuse le robot : on ne conclut rien
+        log("  (contrôle du site impossible : HTTP %s)" % p.status_code)
+        return None
+    if p.status_code != 200:
+        return dict(base, etat="erreur : ouvrir une offre répond HTTP %s (%s)" % (p.status_code, url[-40:]))
+    lettres = lambda t: re.sub(r"[^a-z0-9]", "", sans_accents(htmllib.unescape(t or "")))
+    if lettres(ligne.get("titre"))[:20] not in lettres(p.text):
+        return dict(base, etat="erreur : la page d'une offre s'ouvre sans son titre (%s)" % url[-40:])
+    return dict(base, reperees=1, etat="ok")
+
+
 # ───────────────────────── Dépôt + journal ─────────────────────────
 def entetes():
     h = {"x-import-key": CLE, "Content-Type": "application/json"}
@@ -708,9 +750,15 @@ def main():
         if solde is not None:
             bilan.append({"source": SOURCE_CREDITS, "reperees": solde, "publiees": 0, "doublons": 0, "etat": "ok"})
             log("  Crédits Google (Serper) restants : %d" % solde)
+    site = controle_site()
+    if site:
+        bilan.append(site)
+        if site["etat"] != "ok":
+            pannes.append(SOURCE_SITE)
+        log("%s %s : %s" % ("✓" if site["etat"] == "ok" else "✗", SOURCE_SITE, site["etat"]))
     journaliser(bilan)
     log("Relais locaux — publiées : %d · sources en panne : %s" % (
-        sum(b["publiees"] for b in bilan if b["source"] != SOURCE_CREDITS), ", ".join(pannes) or "aucune"))
+        sum(b["publiees"] for b in bilan if b["source"] not in (SOURCE_CREDITS, SOURCE_SITE)), ", ".join(pannes) or "aucune"))
     return 1 if pannes else 0     # rouge dans GitHub si une source ne renvoie plus rien
 
 
