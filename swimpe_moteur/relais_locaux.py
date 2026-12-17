@@ -32,6 +32,7 @@ import os
 import re
 import sys
 import time
+import unicodedata
 import xml.etree.ElementTree as ET
 
 import requests
@@ -55,7 +56,7 @@ VALIDITE_DEFAUT = 21   # jours de validité quand l'annonce ne donne pas de date
 
 VILLES = {
     "Cameroun": r"(Douala|Yaound[ée]|Bafoussam|Bamenda|Bu[ée]a|Garoua|Maroua|Bertoua|Kribi|Limb[ée]|Ebolowa|Ngaound[ée]r[ée]|Ed[ée]a|Kouss[ée]ri|Nkongsamba|Dschang"
-                r"|Kumba|Foumban|Sangm[ée]lima|Mbalmayo|Bangangt[ée]|Mbouda|Meiganga|Batouri|Yagoua|Mokolo|Guider|Kumbo|Bafang|Foumbot|Obala)",
+                r"|Kumba|Foumban|Sangm[ée]lima|Mbalmayo|Bangangt[ée]|Mbouda|Meiganga|Batouri|Yagoua|Mokolo|Kumbo|Bafang|Foumbot|Obala)",
     "Côte d'Ivoire": r"(Abidjan|Yamoussoukro|Bouak[ée]|San[- ]P[ée]dro|Korhogo|Daloa|Grand[- ]Bassam"
                      r"|Cocody|Yopougon|Marcory|Treichville|Abobo|Koumassi|Bingerville|Gagnoa|Abengourou|Soubr[ée]|Odienn[ée]|Bondoukou|Vridi|Angr[ée]|Anyama|Port[- ]Bou[ëe]t)",
     "Sénégal": r"(Dakar|Thi[èe]s|Saint[- ]Louis|Ziguinchor|Kaolack|Mbour|Touba|Rufisque|Diamniadio"
@@ -103,9 +104,26 @@ def dans(jours, base=None):
     return ((base or datetime.date.today()) + datetime.timedelta(days=jours)).isoformat()
 
 
+ACCENTS = {"Yaounde": "Yaoundé", "Buea": "Buéa", "Limbe": "Limbé", "Ngaoundere": "Ngaoundéré", "Edea": "Edéa",
+           "Kousseri": "Kousséri", "Sangmelima": "Sangmélima", "Bangangte": "Bangangté", "Bouake": "Bouaké",
+           "San Pedro": "San-Pédro", "San-Pedro": "San-Pédro", "Soubre": "Soubré", "Odienne": "Odienné", "Angre": "Angré",
+           "Port Bouet": "Port-Bouët", "Port-Bouet": "Port-Bouët", "Grand Bassam": "Grand-Bassam", "Thies": "Thiès",
+           "Saint Louis": "Saint-Louis", "Guediawaye": "Guédiawaye", "Kedougou": "Kédougou", "Sedhiou": "Sédhiou",
+           "Richard Toll": "Richard-Toll"}
+
+
+def nom_ville(brut):
+    v = net(brut).title()
+    return ACCENTS.get(v, v)
+
+
 def ville_de(texte, pays="Cameroun"):
     m = re.search(VILLES.get(pays, VILLES["Cameroun"]), texte or "", re.I)
-    return net(m.group(1)).title() if m else ""
+    return nom_ville(m.group(1)) if m else ""
+
+
+def sans_accents(s):
+    return "".join(c for c in unicodedata.normalize("NFKD", str(s or "")) if not unicodedata.combining(c)).lower()
 
 
 def type_de(texte):
@@ -301,6 +319,10 @@ SUFFIXE_SITE = re.compile(r"\s*[|\-–]\s*(?:Emploi\s*\.?\s*(?:cm|ci)|Emploi\s*S
 HORS_PAYS = re.compile(r"\b(Suisse|France|Canada|Belgique|Allemagne|Maroc|Tunisie|Alg[ée]rie|Duba[iï]|Qatar|Arabie|Europe|USA|"
                        r"[ÉE]tats[- ]Unis|Luxembourg|Espagne|Italie|Chine|Turquie|Royaume[- ]Uni|Angleterre|Paris|Montr[ée]al)\b", re.I)
 TELETRAVAIL = re.compile(r"\b(full\s+remote|remote|t[ée]l[ée]travail|[àa]\s+distance)\b", re.I)
+TOUT_LE_PAYS = re.compile(r"^(?:cameroun|cameroon|c[oô]te\s+d\W?\s*ivoire|s[ée]n[ée]gal|senegal|tout le (?:pays|territoire)|"
+                          r"national|plusieurs villes)$", re.I)
+ORPHELINS = re.compile(r"(?:\s+(?:et|de|des|du|en|à|au|aux|pour|la|le|les|d['’]|l['’]|&|-|–))+$", re.I)
+MOTS_VIDES = {"pour", "avec", "dans", "chez", "sans", "sous", "entre", "plus"}
 
 
 class Lot(list):
@@ -396,7 +418,7 @@ def devoiler(liens, attente=35):
 def villes_de(texte, pays):
     trouvees = []
     for m in re.finditer(VILLES[pays], texte or "", re.I):
-        v = net(m.group(1)).title()
+        v = nom_ville(m.group(1))
         if v not in trouvees:
             trouvees.append(v)
     return trouvees
@@ -445,12 +467,28 @@ def poste_et_lieu(titre, pays):
             elif TELETRAVAIL.search(der):
                 lieux = ["Télétravail"]
                 segs.pop()
+            elif TOUT_LE_PAYS.match(der):              # « - Cameroun » : tout le pays, pas une ville
+                segs.pop()
             elif (not tronque and len(der) <= 40 and len(der.split()) <= 3 and not PAS_UN_LIEU.search(der)
                   and all(w[:1].isupper() for w in der.split())):
                 lieux = [der]                          # petite ville ou quartier absent de nos listes (« Bonoua »)
                 segs.pop()
         break
-    return " - ".join(segs), ", ".join(dict.fromkeys(lieux)), pays
+    poste = " - ".join(segs)
+    if tronque:
+        poste = ORPHELINS.sub("", poste)               # « Technicien Industrielle et » -> « Technicien Industrielle »
+    return poste, ", ".join(dict.fromkeys(lieux)), pays
+
+
+def extrait_coherent(poste, extrait):
+    """Vrai si l'extrait Google parle bien du poste du titre. Sur ces sites, Google reprend parfois le
+    texte d'une AUTRE annonce affichée sur la même page (« offres similaires ») ou la mise en garde du
+    site : on ne publie pas ce texte-là sous le mauvais titre."""
+    e = sans_accents(extrait)
+    if not e or e.startswith("soyez vigilant"):
+        return False
+    mots = [m for m in re.findall(r"[a-z]{4,}", sans_accents(poste)) if m not in MOTS_VIDES]
+    return any(m[:6] in e for m in mots)
 
 
 def annonce_google(it, lien, domaine, cfg):
@@ -464,13 +502,16 @@ def annonce_google(it, lien, domaine, cfg):
         return None
     poste, ville, pays = pl
     extrait = net(it.get("snippet"))
-    if not ville:
-        ville = ", ".join(villes_de(extrait, pays)[:3])
+    if not extrait_coherent(poste, extrait):
+        extrait = ""                                   # texte d'une autre annonce : ni description, ni employeur, ni ville
+    if not ville:                                      # l'adresse de l'annonce contient souvent la ville
+        fin_adresse = m.group(0).rsplit("/", 1)[-1].replace("-", " ")
+        ville = ", ".join(villes_de(fin_adresse, pays)[:3]) or ", ".join(villes_de(extrait, pays)[:3])
     return {"url": m.group(0), "titre": poste[:300], "type": type_de(poste),
             "organisation": employeur_annonce("", extrait)[:200],
             "ville": ville[:120], "pays": pays,
             "expire_le": dans(VALIDITE_DEFAUT, date_google(it.get("date"))),
-            "description": (extrait + " — " if extrait else "") + "Annonce publiée sur %s." % domaine,
+            "description": (extrait + " — Annonce publiée sur %s." % domaine) if extrait else "",
             "source_domaine": domaine}
 
 
