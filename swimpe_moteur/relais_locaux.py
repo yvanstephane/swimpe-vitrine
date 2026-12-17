@@ -143,20 +143,28 @@ def main():
                 print("  ! %s : liste illisible (%s)" % (dom, str(e)[:80]), file=sys.stderr)
         liens = liens[:LIMITE]
         print("· %s : %d offre(s) repérée(s)" % (dom, len(liens)), file=sys.stderr)
-        for lien in liens:
+        for n, lien in enumerate(liens):
             try:
                 rd = get(lien)
                 if not rd.ok:
                     skip += 1
+                    if n < 2:
+                        print("  ! %s : HTTP %s" % (dom, rd.status_code), file=sys.stderr)
                     continue
                 jp = jobposting(rd.text)
                 titre = str(jp.get("title", "") or "").strip()
                 if not titre:
                     skip += 1
+                    if n < 2:
+                        ld = re.search(r'<script[^>]+application/ld\+json[^>]*>(.*?)</script>', rd.text, re.S | re.I)
+                        print("  ! %s : sans titre JSON-LD (taille=%d, ld+json=%s) %s"
+                              % (dom, len(rd.text), bool(ld), (ld.group(1).strip()[:160] if ld else "")), file=sys.stderr)
                     continue
                 code, ville = lieu_de(jp)
                 if code and code not in PAYS_OK:   # pays explicite hors cible -> on écarte
                     skip += 1
+                    if n < 2:
+                        print("  ! %s : pays hors cible (%s)" % (dom, code), file=sys.stderr)
                     continue
                 pays = PAYS_OK.get(code, "Cameroun")   # .cm : défaut Cameroun si lieu absent
                 org = jp.get("hiringOrganization", {})
