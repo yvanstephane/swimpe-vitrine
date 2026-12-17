@@ -100,10 +100,15 @@ def heures_depuis(source, reussi=False):
         return None
 
 
-def trop_tot(source, delai):
-    """Vrai si `source` a été lue AVEC SUCCÈS il y a moins de `delai` heures : inutile de la relire."""
-    h = heures_depuis(source, reussi=True)
-    return h is not None and h < delai
+def trop_tot(source, delai, apres_echec=1):
+    """Vrai s'il est trop tôt pour relire `source` : lue avec succès il y a moins de `delai` heures, ou
+    tentée sans succès il y a moins de `apres_echec` heure(s) — après une panne on réessaie vite, sans harceler."""
+    s_ = (ETAT.get("sources") or {}).get(source) or {}
+    h = heures_depuis(source)
+    if h is None:
+        return False
+    reussi = bool(s_.get("dernier_ok")) and s_.get("dernier_ok") == s_.get("dernier")
+    return h < (delai if reussi else min(delai, apres_echec))
 
 
 def reglage(cle, defaut=None):
@@ -391,7 +396,8 @@ def plan_serper(domaine):
         mode = reglage("mode_google", "les_deux")
         if mode == "sans_serper":
             return None
-        if mode == "alertes" and trop_tot("%s (alertes Google)" % domaine, 36):
+        h_alertes = heures_depuis("%s (alertes Google)" % domaine, reussi=True)
+        if mode == "alertes" and h_alertes is not None and h_alertes < 36:
             return None                                # les alertes gratuites font le travail : Serper en secours
     if os.environ.get("RELAIS_FRAICHEUR"):
         return os.environ["RELAIS_FRAICHEUR"], pages
@@ -714,7 +720,7 @@ def offres_alertes(domaine):
     moteur). None = aucun flux, ou flux lus il y a moins de 2 h. Aucune annonce pour l'instant n'est pas
     une panne (Google remplit les flux au fil des jours) ; aucun flux lisible en est une."""
     urls = list(dict.fromkeys(flux_alertes(domaine) + flux_generaux()))
-    if not urls or (not TOUT_RELIRE and trop_tot("%s (alertes Google)" % domaine, DELAI_ALERTES)):
+    if not urls or (not TOUT_RELIRE and trop_tot("%s (alertes Google)" % domaine, DELAI_ALERTES, apres_echec=DELAI_ALERTES)):
         return None
     cfg = SITES_GOOGLE[domaine]
     entrees, erreurs = [], []
