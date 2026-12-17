@@ -99,7 +99,11 @@ def offres_louma():
     return out
 
 
-# ---- jobinfocamer.com : listing <a href="/job/N/slug"><strong>titre</strong></a> + employeur voisin
+# ---- jobinfocamer.com : par regex (BeautifulSoup rate son HTML de tableaux)
+#      <a href="/job/N/slug"><strong>TITRE</strong></a> + employeur/ville dans le texte voisin
+_VILLES = r"(Douala|Yaound[ée]|Bafoussam|Bamenda|Buéa|Garoua|Maroua|Bertoua|Kribi|Limbe|Ebolowa|Ngaoundéré|Edéa|Kousséri)"
+
+
 def offres_jobinfocamer():
     out = []
     racine = "https://www.jobinfocamer.com"
@@ -108,35 +112,27 @@ def offres_jobinfocamer():
     except Exception as e:
         print("  ! jobinfocamer : listing illisible (%s)" % str(e)[:80], file=sys.stderr)
         return out
-    soup = BeautifulSoup(html_src, "html.parser")
     vus = set()
-    for a in soup.select('a[href^="/job/"]'):
-        strong = a.find("strong")
-        if not strong:
-            continue
-        href = a.get("href", "")
-        if not re.match(r"^/job/\d+/", href) or href in vus:
+    motif = re.compile(
+        r'<a[^>]+href="(/job/\d+/[^"]+)"[^>]*>\s*<strong>(.*?)</strong>\s*</a>(.{0,200})',
+        re.S | re.I)
+    for m in motif.finditer(html_src):
+        href, titre_raw, apres = m.group(1), m.group(2), m.group(3)
+        if href in vus:
             continue
         vus.add(href)
-        titre = net(strong.get_text())
+        titre = net(titre_raw)
         if not titre:
             continue
-        # employeur : texte du bloc parent, après le titre, avant la ville / le « · »
-        bloc = a.find_parent(["td", "li", "div"])
-        reste = ""
-        if bloc:
-            reste = net(bloc.get_text(" ")).replace(titre, " ", 1)
-        reste = re.sub(r"^\W+", "", reste)
-        org = re.split(r"\s+(?:·|\||Douala|Yaound|Bafoussam|Bamenda|Buéa|Garoua|Maroua|Bertoua|Publié|Postuler|CDI|CDD|Stage|STAGE)",
-                       reste, 1)[0].strip()
-        ville = ""
-        mv = re.search(r"(Douala|Yaound[ée]|Bafoussam|Bamenda|Buéa|Garoua|Maroua|Bertoua|Kribi|Limbe|Ebolowa|Ngaoundéré)", reste)
-        if mv:
-            ville = net(mv.group(1))
-        exp = iso_date(reste, "-")   # « Postuler avant le JJ-MM-AAAA »
+        apres_txt = net(re.sub(r"<[^>]+>", " ", apres))
+        org = re.split(
+            r"\s*(?:·|\||" + _VILLES + r"|Publié|Postuler|Nouveau|CDI|CDD|Stage|STAGE|\d)",
+            apres_txt, 1)[0].strip()
+        mv = re.search(_VILLES, apres_txt)
+        ville = net(mv.group(1)) if mv else ""
         typ = "stage" if re.search(r"stage|stagiaire", titre, re.I) else "emploi"
         out.append({"url": racine + href, "titre": titre, "type": typ,
-                    "organisation": org[:200], "ville": ville, "expire_le": exp,
+                    "organisation": org[:200], "ville": ville, "expire_le": "",
                     "source_domaine": "jobinfocamer.com", "_detail": False})
         if len(out) >= LIMITE:
             break
