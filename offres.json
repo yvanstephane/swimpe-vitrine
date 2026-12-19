@@ -1515,6 +1515,54 @@
       "profil_international": false
     },
     {
+      "id": "guindima-0731cee3c0",
+      "domaine_swimpe": "local",
+      "type": "concours",
+      "titre": "Concours Directs et Professionnels d'entrée à l'École Nationale d'Administration Pénitentiaire (ENAP) - Session 2026",
+      "organisation": "guindima.sn",
+      "pays": "Sénégal",
+      "ville": "",
+      "domaine": "",
+      "description": "Offre publiée sur le site officiel. Détails et candidature sur la page officielle.",
+      "comment_postuler": {
+        "mode": "lien",
+        "valeur": "https://guindima.sn/concours/detail/concours-directs-et-professionnels-dentree-a-lecole-nationale-dadministration-penitentiaire-enap-session-2026/"
+      },
+      "publie_le": "2026-12-19",
+      "expire_le": "2027-01-02",
+      "verifie": true,
+      "source_url": "https://guindima.sn/concours/detail/concours-directs-et-professionnels-dentree-a-lecole-nationale-dadministration-penitentiaire-enap-session-2026/",
+      "source_domaine": "guindima.sn",
+      "methode_verif": "auto",
+      "verifie_le": "2026-12-19",
+      "ajoute_par": "moteur",
+      "profil_international": false
+    },
+    {
+      "id": "guindima-0071325aeb",
+      "domaine_swimpe": "local",
+      "type": "concours",
+      "titre": "Concours d'entrée Élèves Ingénieurs Statisticiens Économistes (ISE Cycle Long) et Analystes Statisticiens (AS) - ENSAE Session 2027",
+      "organisation": "guindima.sn",
+      "pays": "Sénégal",
+      "ville": "",
+      "domaine": "",
+      "description": "Offre publiée sur le site officiel. Détails et candidature sur la page officielle.",
+      "comment_postuler": {
+        "mode": "lien",
+        "valeur": "https://guindima.sn/concours/detail/concours-dentree-eleves-ingenieurs-statisticiens-economistes-ise-cycle-long-et-analystes-statisticiens-as-ensae-session-2027/"
+      },
+      "publie_le": "2026-12-19",
+      "expire_le": "2027-01-02",
+      "verifie": true,
+      "source_url": "https://guindima.sn/concours/detail/concours-dentree-eleves-ingenieurs-statisticiens-economistes-ise-cycle-long-et-analystes-statisticiens-as-ensae-session-2027/",
+      "source_domaine": "guindima.sn",
+      "methode_verif": "auto",
+      "verifie_le": "2026-12-19",
+      "ajoute_par": "moteur",
+      "profil_international": false
+    },
+    {
       "id": "samabac-c556ff11fe",
       "domaine_swimpe": "local",
       "type": "concours",
@@ -1659,54 +1707,6 @@
       "profil_international": false
     },
     {
-      "id": "guindima-0731cee3c0",
-      "domaine_swimpe": "local",
-      "type": "concours",
-      "titre": "Concours Directs et Professionnels d'entrée à l'École Nationale d'Administration Pénitentiaire (ENAP) - Session 2026",
-      "organisation": "guindima.sn",
-      "pays": "Sénégal",
-      "ville": "",
-      "domaine": "",
-      "description": "Offre publiée sur le site officiel. Détails et candidature sur la page officielle.",
-      "comment_postuler": {
-        "mode": "lien",
-        "valeur": "https://guindima.sn/concours/detail/concours-directs-et-professionnels-dentree-a-lecole-nationale-dadministration-penitentiaire-enap-session-2026/"
-      },
-      "publie_le": "2026-12-19",
-      "expire_le": "2027-01-02",
-      "verifie": true,
-      "source_url": "https://guindima.sn/concours/detail/concours-directs-et-professionnels-dentree-a-lecole-nationale-dadministration-penitentiaire-enap-session-2026/",
-      "source_domaine": "guindima.sn",
-      "methode_verif": "auto",
-      "verifie_le": "2026-12-19",
-      "ajoute_par": "moteur",
-      "profil_international": false
-    },
-    {
-      "id": "guindima-0071325aeb",
-      "domaine_swimpe": "local",
-      "type": "concours",
-      "titre": "Concours d'entrée Élèves Ingénieurs Statisticiens Économistes (ISE Cycle Long) et Analystes Statisticiens (AS) - ENSAE Session 2027",
-      "organisation": "guindima.sn",
-      "pays": "Sénégal",
-      "ville": "",
-      "domaine": "",
-      "description": "Offre publiée sur le site officiel. Détails et candidature sur la page officielle.",
-      "comment_postuler": {
-        "mode": "lien",
-        "valeur": "https://guindima.sn/concours/detail/concours-dentree-eleves-ingenieurs-statisticiens-economistes-ise-cycle-long-et-analystes-statisticiens-as-ensae-session-2027/"
-      },
-      "publie_le": "2026-12-19",
-      "expire_le": "2027-01-02",
-      "verifie": true,
-      "source_url": "https://guindima.sn/concours/detail/concours-dentree-eleves-ingenieurs-statisticiens-economistes-ise-cycle-long-et-analystes-statisticiens-as-ensae-session-2027/",
-      "source_domaine": "guindima.sn",
-      "methode_verif": "auto",
-      "verifie_le": "2026-12-19",
-      "ajoute_par": "moteur",
-      "profil_international": false
-    },
-    {
       "id": "veille-1ba18c687c",
       "domaine_swimpe": "local",
       "type": "emploi",
@@ -1732,54 +1732,29 @@
       "lien_relais": "https://concoursn.com/msf-belgium-recrute-01-regional-epidemiologist-f-m-x-abidjan/"
     },
     {
-      "id": "veille-71c3410a59",
-      "domaine_swimpe": "local",
-      "type": "stage",
-      "titre": "Enketo Express for KoboToolbox",
-      "organisation": "CARE International",
-      "pays": "Cameroun",
-      "ville": "",
-      "domaine": "",
-      "description": "Enketo Express for KoboToolbox\n•\n•\n•\n•\n•\n•\n•\n•\n\nChoose Language\n\nSave Draft Submit Next\nlog out\n\nBack\n\nReturn to Beginning Go to End\n\n×\nQueue\n\nRecords are stored inside your browser until they have been uploaded (even if you turn off your computer or go offline).\n\nUpload Export\n\nQueued records, except those marked as draft , are uploaded automatically, in the background, every 5 minutes when the web page is open and an Internet connection is available.\n\nTo force an upload in between automatic attempts, click Upload.\n\nversion:\n\nNew version available reload to update\n\nClear Storage\n\n×",
-      "comment_postuler": {
-        "mode": "lien",
-        "valeur": "https://ee-kobo.care.org/x/NQNSdS1M"
-      },
-      "publie_le": "2026-12-19",
-      "expire_le": "2027-01-02",
-      "verifie": true,
-      "source_url": "https://ee-kobo.care.org/x/NQNSdS1M",
-      "source_domaine": "ee-kobo.care.org",
-      "methode_verif": "auto",
-      "verifie_le": "2026-12-19",
-      "ajoute_par": "veille-auto",
-      "profil_international": false,
-      "lien_relais": "https://cm.minajobs.net/emplois/stage-51160"
-    },
-    {
-      "id": "veille-c1b84397ea",
+      "id": "veille-68d0701252",
       "domaine_swimpe": "local",
       "type": "emploi",
-      "titre": "Fonds National de l'Emploi | Fonds National de l'Emploi",
-      "organisation": "FNE (Cameroun)",
+      "titre": "UNICEF in Cameroon | UNICEF Cameroon",
+      "organisation": "UNICEF",
       "pays": "Cameroun",
       "ville": "",
       "domaine": "",
-      "description": "Fonds National de l'Emploi | Fonds National de l'Emploi\n\n•\n\n•\n\n•\n\n•\n\n•\n\n•\n\n•\n\n•\n\n(+237) 222 22 51 81\n\nemploi@fnecm.org\n\n🇫🇷 FR\n\n|\n\n🇬🇧 EN\n\nFonds National de l'Emploi\n\nUn instrument de l'emploi\nau service de tous\n\n•\n\nAccueil\n\n•\n\nLe FNE\n\n•\n\nPrésentation du FNE\n\n•\n\nMissions & Objectifs\n\n•\n\nNos Agences\n\n•\n\n•\n\nTous les programmes\n\n•\n\nPED-CI\nProgramme Emploi Diplômé Citoyen\n\n•\n\nUSEP\nProgramme Spécial d'Emplois Urbains\n\n•\n\nPADER\nProgramme d'Appui au Développement des Emplois Ruraux\n\n•\n\nBUREAU\nBureau Cadres\n\n•\n\nMICROPAR\nProgramme de parrainage des Micro entreprises\n\n•\n\nCIIEJ\nCentre Intégré d'Information pour l'Entrepreneuriat des Jeunes\n\n•\n\nPAIRPPEV\nProgramme d'Appui à l'Insertion et la Réinsertion socio Professionnelle des Personnes Vulnérables\n\n•\n\nPED\nProgramme Emploi Diplômé\n\n•\n\nPEJ\nPacte pour l'Emploi des Jeunes\n\n•\n\nPREJ\nProgramme Retraite Emploi Jeune\n\n•\n\nIMPULSION\nImpulsion\n\n•\n\nPARIC\nProgramme d'Appui au Retour des Immigrés Camerounais\n\n•\n\nEmployeurs\n\n•\n\nEmployeurs\n\n•\n\nCVthèque\n\n•\n\n•\n\nMesures d'appui aux entreprises\n\n•\n\nChercheurs d'emploi\n\n•\n\nChercheurs d'emploi\n\n•\n\nOffres d'emploi\n\n•\n\n•\n\nMesures d'appui\n\n•\n\nDémarche de recherche d'emploi\n\n•\n\nBureau Cadres\n\n•\n\nActualités\n\n•\n\nContact\n\n•\n\nConnexion\n\n•\n\nS'inscrire\n\n•\n\nJe suis Candidat\n\n•\n\nJe suis employeur\n\nService Public de l'Emploi\n\nLe FNE, un instrument de l'emploi au service de tous\n\nLe Fonds National de l'Emploi du Cameroun met gratuitement ses services à la disposition des chercheurs d'emploi et des employeurs pour une meilleure insertion professionnelle.\n\nJe cherche un emploi\n\nJe suis employeur\n\nTous nos services sont 100% GRATUITS\n\nOffres d'emploi\n\nCVthèque\n\nProgrammes\n\nActualités\n\nNos espaces\n\nTrouvez l'espace qui correspond à votre profil\n\nEmployeurs\n\nVous êtes notre partenaire privilégié. Nous vous offrons une panoplie de services sur mesure.\n• Publier vos offres\n• Consulter les CV\n• Mesures d'appui\n\nAccéder à l'espace\n\nLe FNE\n\nDécouvrez le Fonds National de l'Emploi, ses missions, son organisation et ses programmes.\n• Présentation\n• Nos programmes\n• Nos agences\n\nEn savoir plus\n\nChercheurs d'emploi\n\nNous mettons gratuitement nos services à votre disposition pour vous aider à trouver un emploi.\n• Créer votre profil\n• Consulter les offres\n• Bénéficier d'un accompagnement\n\nAccéder à l'espace\n\nOffres d'emploi\n\nTrouvez votre emploi\n\n51 offres en cours de validité publiées par le FNE\n\nRechercher une offre\n\nMot-clé / Poste\n\nVille / Lieu\n\nMétier\n\nTous les métiers\nAbatteur\nAcupuncteur\nAgent Administratif\nAgent…",
+      "description": "•\n\n•\n\n•\n\n•\n\n•\n\n•\n\n•\n\n•\n\n•\n\n•\n\n•\n\nUNICEF in Cameroon | UNICEF Cameroon\n\n•\n\n•\n\n•\n\n•\n\n•\n\n•\n\n•\n\n•\n\n•\n\n•\n\nSkip to main content\n\nUNICEF Logo\n\nCameroon\n\nToggle navigation\n\nCurrent language: English\n\nClick to select different language\n• Current language: English\n• Français\n\n•\nVisit UNICEF Global\n\nUNICEF Logo\n\nCameroon\n\n•\n\nExplore UNICEF\n\n•\nAbout us\n\n•\nRepresentative\n\n•\nWhere we work\n\n•\nContact us\n\n•\nPartnerships\n\n•\nOpportunities\n\n•\nPress centre\n\nDonate\n\nCameroon\n\n•\nWhat we do\n\n•\nResearch and reports\n\n•\nStories\n\n•\nTake action\n\nSearch area has closed.\n\nSearch area has opened.\n\nSearch Close\n\nSearch form\n\nSearch\n\nClear search input\n\nSearch for result\n\nUNICEF in Cameroon\n\nChildren in Cameroon\n\nPartnerships are crucial for UNICEF because together, we can leverage a wide range of resources, expertise, and networks to address the complex challenges faced by children.\n\nSupport child rights in Cameroon\n\nOur campaigns\n\nU-report Cameroon\n\nU-report Cameroon\n\nU-Report is UNICEF’s digital community for young people, by young people, where they can raise their voices and share opinions on topics that matter to them.\n\nU-report Cameroon\n\nAppeal\n\nCameroon Girls’ Rights Manifesto\n\nIt is urgent to feminize child’s rights\n\nRead now\n\nCampaign\n\nGirls' Movement in Cameroon\n\nThe Girls' Movement, part of Girls Vision For The Future, aligns with UNICEF's regional effort in West and Central Africa to advance girls' rights.\n\nLearn more\n\nCampaign\n\nThe universal birth registration challenge in Cameroon\n\nMinddevel, BUNEC and UNICEF call on the 374 mayors of Cameroon to become champions of citizenship\n\nLearn more\n\nPage\n\nAdolescent girls advisory board\n\nFor every girl, leadership opportunities\n\nLearn more\n\nPage\n\nFirst forum on primary care and community health\n\nThe 1st National Forum on Primary Health Care and the Institutionalisation of Community Health is being held in Yaoundé from 19 to 21 November 2024.\n\nLearn more\n\nPage\n\nInternet of Good Things\n\nInternet of Good Things is an open-source web application platform developed by UNICEF\n\nLearn more\n\nPage\n\nI am music\n\nMusic is good for the soul… but also for the skills\n\nLearn more\n\nLatest news\n\nArticle\n\nOne Breast for Two Lives: When Breastfeeding Saves an Infant\n\nIn Zamaï, Roukayatou breastfeeds her daughter and her late sister’s baby—a lifesaving act born of knowledge and family solidarity.\n\nRead now\n\nArticle\n\nU‑Reporters, first responders in Kolofata\n\nWhen a fire strikes Kolofata and leaves 6,000 homeless, U‑Reporters respond instantly with alerts…",
       "comment_postuler": {
-        "mode": "email",
-        "valeur": "emploi@fnecm.org"
+        "mode": "lien",
+        "valeur": "https://www.unicef.org/cameroon/"
       },
       "publie_le": "2026-12-19",
       "expire_le": "2027-01-02",
       "verifie": true,
-      "source_url": "https://fnecm.org/",
-      "source_domaine": "fnecm.org",
+      "source_url": "https://www.unicef.org/cameroon/",
+      "source_domaine": "unicef.org",
       "methode_verif": "auto",
       "verifie_le": "2026-12-19",
       "ajoute_par": "veille-auto",
       "profil_international": false,
-      "lien_relais": "https://cm.minajobs.net/emplois/bourse-de-l-emploi-yafe-2026-49-postes-a-pourvoir-entretiens-sur-site-fne-yaound-51792"
+      "lien_relais": "https://cm.minajobs.net/emplois/l-unicef-recrute-04-offres-08-postes-au-cameroun-51387"
     },
     {
       "id": "veille-03305014fb",
@@ -1807,29 +1782,29 @@
       "lien_relais": "https://cm.minajobs.net/emplois/field-sales-executive-superviseur-commercial-terrain-03-postes-panzani-cameroun-51779"
     },
     {
-      "id": "veille-88f50e0776",
+      "id": "veille-7335279f85",
       "domaine_swimpe": "local",
       "type": "emploi",
-      "titre": "Opportunités | CED",
-      "organisation": "CED",
+      "titre": "Work with us - Field | INTERSOS",
+      "organisation": "INTERSOS",
       "pays": "Cameroun",
       "ville": "",
       "domaine": "",
-      "description": "•\n•\n•\n•\n• Opportunités | CED\n•\n•\n•\n\nRechercher\n\nFR EN\n\nSe connecter\n\nAccueil À propos Droit Actualité Ressources Évènements Thématiques Autres plateformes\n\nAccueil › Opportunités\nRejoindre les combats du CED\n\nStages, emplois, consultations et bourses : construisez avec nous un Cameroun où les communautés gardent la main sur leurs terres et leurs forêts.\n\nDemander un stage → Candidature spontanée\n\nStages\nMaster, licence ou fin d’études : travaillez sur de vrais dossiers, aux côtés de l’équipe.\nPostuler maintenant →\n\nEmplois\nChargés de projet, juristes, animateurs, cartographes : nos postes ouverts.\n11 offre s publiée s\n\nConsultations\nÉtudes, relectures, évaluations : missions pour consultants et experts.\n3 offre s publiée s\n\nBourses et appels\nBourses d’études, appels à communication et à projets relayés par le CED.\n2 offre s publiée s\n\nOffres ouvertes\n• Emplois Offre d’emploi : Assistant(e) de direction bilingue Publiée le 10 décembre 2026\n• Emplois Offre d’emploi : Coordonnateur(trice) des programmes Publiée le 10 décembre 2026\n• Emplois Offre d’emploi : Ingénieur(e) agroalimentaire : transformation et qualité des PFNL Publiée le 10 décembre 2026\n• Emplois Offre d’emploi : Ingénieur(e) agroalimentaire : filières et commercialisation des PFNL Publiée le 10 décembre 2026\n\nOffres passées\n• Bourses et appels Appel à communication – Colloque international de l’APAD 7 octobre 2025 , Clôturée\n• Bourses et appels Bourses CBSI de Master 2 entièrement financées en octobre 2025 29 juillet 2025 , Clôturée\n• Emplois Recrutement d’animateurs villageois à Djoum, Mintom et Lomié | Projet Natura Sud-Est 6 mai 2025 , Clôturée\n• Emplois Recrutement de Juristes Juniors Djoum, Mintom et Lomié | Projet Natura Sud-Est 6 mai 2025 , Clôturée\n• Emplois Recrutement d’animateurs villageois à Salapoumbé, Moloundou et Somalomo | Projet Natura Sud-Est 6 mai 2025 , Clôturée\n• Emplois Recrutement de 03 animateurs villageois à Salapoumbé, Moloundou et Somalomo | Projet Natura Sud-Est 30 avril 2025 , Clôturée\n• Emplois Recrutement de 04 Juristes Juniors Djoum, Mintom et Lomié | Projet Natura Sud-Est 30 avril 2025 , Clôturée\n• Emplois Recrutement de 05 animateurs villageois à Djoum, Mintom et Lomié | Projet Natura Sud-Est 30 avril 2025 , Clôturée\n• Consultations Recrutement des experts assesseurs (Nouvelle version) 1 février 2025 , Clôturée\n• Consultations Recrutement d’un Consultant en charge de la Relecture 17 janvier 2025 , Clôturée\n• Consultations Recrutement des experts assesseurs 17 ja…",
+      "description": "•\n\n•\n\n•\n\n•\n\n•\n\nWork with us - Field | INTERSOS\n\n•\n\n•\n\n•\n\n•\n\n•\n\n•\n\n•\n\n•\n\n•\n\n•\n\n•\n\n•\n\n•\n\n•\n\n•\n\n•\n\n•\n\n•\n\n•\n\n•\n\n•\n\n•\n\n•\n\n•\n\n•\n\n•\n\n•\n\n•\n\n•\n\n•\n\n•\n\n•\n•\n•\n\n•\n\n•\n\n•\n\n•\n\n•\n\n•\n\n•\n\n•\n\n•\n\n•\n\n•\n\n•\n\n•\n• Suppliers\n• Contact us\n• Twitter\n• Instagram\n• Facebook\n• Linkedin\n• Français\n• Italiano\n• About us\n• People\n• Our story\n• What We Do\n• Transparency\n• News\n• Report\n• Training\n• Work with us\n• Field\n• Headquarter\n• Internship\n• Italy\n• Support us\n• Donate monthly\n• Companies\n• Foundations\n\n•\n\nDonate now\n• Suppliers\n• Contact us\n• Twitter\n• Instagram\n• Facebook\n• Linkedin\n• Français\n• Italiano\n\nField: become an INTERSOS humanitarian aid worker\n\nINTERSOS recruits specialized staff in various disciplines to work in international crisis contexts and provide support, protection and assistance to vulnerable communities and populations. Activities include protection, health and nutrition, food security, water access and sanitation, emergency education, emergency distributions and shelters. Profiles sought include adequate prior experience, generally international, and high technical professionalism, adherence to INTERSOS humanitarian principles and mission, and strong adaptability.\n\nMost Needed Profiles\n\nProtection\n\nTo ensure that all our beneficiaries can enjoy their basic rights by ensuring their protection, we are mainly looking for technical profiles such as specialists in GBV (Gender Based Violence), CP (Child Protection) and human rights monitoring, or Technical Coordinators, but also Technical Project Managers, with direct management responsibilities for activities.\n\nPrograms\n\nThe most sought-after profiles are coordinators such as Head of Mission, Program Coordinator, and Project Manager. These roles are generally concerned with humanitarian response based on needs analysis, and the implementation and monitoring of activities. The skills required are often managerial and representative in nature, depending on the level of responsibility.\n\nHuman Resources\n\nIn a humanitarian context of increasing complexity, people management is crucial. For our missions, we are looking for Coordinators and HR managers who are responsible for managing domestic and international staff.\n\nHealth and Nutrition\n\nThe integrated multi-sectoral approach put in place by INTERSOS requires specialized profiles in the medical or paramedical profession. The most frequently available roles are Medical Coordinator, Project Medical Referent, and Medical Activity Manager.\n\nFinance\n\nWith a view to program s…",
       "comment_postuler": {
-        "mode": "email",
-        "valeur": "contact@cedcameroun.org"
+        "mode": "lien",
+        "valeur": "https://www.intersos.org/en/field-eng/#intersosorg-vacancies/vacancy-details/6b12acb68cf1aa3d877007ba/"
       },
       "publie_le": "2026-12-19",
       "expire_le": "2027-01-02",
       "verifie": true,
-      "source_url": "https://www.cedcameroun.org/opportunites/",
-      "source_domaine": "cedcameroun.org",
+      "source_url": "https://www.intersos.org/en/field-eng/#intersosorg-vacancies/vacancy-details/6b12acb68cf1aa3d877007ba/",
+      "source_domaine": "intersos.org",
       "methode_verif": "auto",
       "verifie_le": "2026-12-19",
       "ajoute_par": "veille-auto",
       "profil_international": false,
-      "lien_relais": "https://cm.minajobs.net/emplois/candidatures-spontanees-ced-centre-pour-l-environnement-et-le-developpement-51285"
+      "lien_relais": "https://cm.minajobs.net/emplois/coordinateur-trice-des-finances-intersos-cameroun-intersos-51617"
     },
     {
       "id": "veille-a7177c2a93",
