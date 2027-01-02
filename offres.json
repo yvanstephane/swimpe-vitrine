@@ -1323,6 +1323,54 @@
       "profil_international": false
     },
     {
+      "id": "l_frii_rss-ae5a74333f",
+      "domaine_swimpe": "local",
+      "type": "emploi",
+      "titre": "Côte d’Ivoire : les priorités économiques annoncées pour 2027",
+      "organisation": "",
+      "pays": "Côte d'Ivoire",
+      "ville": "",
+      "domaine": "",
+      "description": "Dans son message à la Nation du 31 décembre 2026, Alassane Ouattara a présenté les priorités économiques ivoiriennes pour 2027, de la transformation agricole au raffinage de l’or et à la production pétrolière.\n\nL’article Côte d’Ivoire : les priorités économiques annoncées pour 2027 est apparu en premier sur L-FRII .",
+      "comment_postuler": {
+        "mode": "lien",
+        "valeur": "https://l-frii.com/cote-divoire-les-priorites-economiques-annoncees-pour-2027/"
+      },
+      "publie_le": "2027-01-02",
+      "expire_le": "2027-01-23",
+      "verifie": true,
+      "source_url": "https://l-frii.com/cote-divoire-les-priorites-economiques-annoncees-pour-2027/",
+      "source_domaine": "l-frii.com",
+      "methode_verif": "auto",
+      "verifie_le": "2027-01-02",
+      "ajoute_par": "moteur",
+      "profil_international": false
+    },
+    {
+      "id": "l_frii_rss-2e6cece7eb",
+      "domaine_swimpe": "local",
+      "type": "emploi",
+      "titre": "Côte d’Ivoire : un 13e mois annoncé pour 2027",
+      "organisation": "",
+      "pays": "Côte d'Ivoire",
+      "ville": "",
+      "domaine": "",
+      "description": "Dans son message à la Nation du 31 décembre 2026, Alassane Ouattara aurait annoncé la transformation de la prime spéciale des agents de l’État en 13e mois dès 2027.\n\nL’article Côte d’Ivoire : un 13e mois annoncé pour 2027 est apparu en premier sur L-FRII .",
+      "comment_postuler": {
+        "mode": "lien",
+        "valeur": "https://l-frii.com/cote-divoire-un-13e-mois-annonce-pour-2027/"
+      },
+      "publie_le": "2027-01-02",
+      "expire_le": "2027-01-23",
+      "verifie": true,
+      "source_url": "https://l-frii.com/cote-divoire-un-13e-mois-annonce-pour-2027/",
+      "source_domaine": "l-frii.com",
+      "methode_verif": "auto",
+      "verifie_le": "2027-01-02",
+      "ajoute_par": "moteur",
+      "profil_international": false
+    },
+    {
       "id": "l_frii_rss-e7571427e3",
       "domaine_swimpe": "local",
       "type": "emploi",
@@ -1347,30 +1395,6 @@
       "profil_international": false
     },
     {
-      "id": "l_frii_rss-ee53f286bd",
-      "domaine_swimpe": "local",
-      "type": "emploi",
-      "titre": "Cameroun : les contrôles des motos-taxis dès janvier 2027",
-      "organisation": "",
-      "pays": "Cameroun",
-      "ville": "",
-      "domaine": "",
-      "description": "À Douala, les autorités camerounaises prévoient des contrôles des vendeurs de motos dès le 10 janvier 2027, puis des conducteurs et des plaques d’immatriculation à partir du 15 janvier.\n\nL’article Cameroun : les contrôles des motos-taxis dès janvier 2027 est apparu en premier sur L-FRII .",
-      "comment_postuler": {
-        "mode": "lien",
-        "valeur": "https://l-frii.com/cameroun-les-controles-des-motos-taxis-des-janvier-2027/"
-      },
-      "publie_le": "2026-12-30",
-      "expire_le": "2027-01-23",
-      "verifie": true,
-      "source_url": "https://l-frii.com/cameroun-les-controles-des-motos-taxis-des-janvier-2027/",
-      "source_domaine": "l-frii.com",
-      "methode_verif": "auto",
-      "verifie_le": "2027-01-02",
-      "ajoute_par": "moteur",
-      "profil_international": false
-    },
-    {
       "id": "unjobs-edb0ea814b",
       "domaine_swimpe": "local",
       "type": "emploi",
@@ -1388,30 +1412,6 @@
       "expire_le": "2027-01-16",
       "verifie": true,
       "source_url": "https://unjobs.org/vacancies/1798834780194",
-      "source_domaine": "unjobs.org",
-      "methode_verif": "auto",
-      "verifie_le": "2027-01-02",
-      "ajoute_par": "moteur",
-      "profil_international": false
-    },
-    {
-      "id": "unjobs-10ccf37702",
-      "domaine_swimpe": "local",
-      "type": "emploi",
-      "titre": "Project Management Specialist, Dakar",
-      "organisation": "unjobs.org",
-      "pays": "Sénégal",
-      "ville": "",
-      "domaine": "",
-      "description": "Offre publiée sur le site officiel. Détails et candidature sur la page officielle.",
-      "comment_postuler": {
-        "mode": "lien",
-        "valeur": "https://unjobs.org/vacancies/1798834780927"
-      },
-      "publie_le": "2027-01-02",
-      "expire_le": "2027-01-16",
-      "verifie": true,
-      "source_url": "https://unjobs.org/vacancies/1798834780927",
       "source_domaine": "unjobs.org",
       "methode_verif": "auto",
       "verifie_le": "2027-01-02",
@@ -1851,6 +1851,31 @@
       "ajoute_par": "veille-auto",
       "profil_international": false,
       "lien_relais": "https://cm.minajobs.net/emplois/07-postes-ouverts-chez-wcs-cameroun-wildlife-conservation-society-50607"
+    },
+    {
+      "id": "veille-f0ea25f2f8",
+      "domaine_swimpe": "local",
+      "type": "emploi",
+      "titre": "APAVE Cameroun - Current Openings",
+      "organisation": "cm.minajobs.net",
+      "pays": "Cameroun",
+      "ville": "",
+      "domaine": "",
+      "description": "Offre publiée sur le site officiel. Détails et candidature sur la page officielle.",
+      "comment_postuler": {
+        "mode": "lien",
+        "valeur": "https://apply.workable.com/apave-cameroun"
+      },
+      "publie_le": "2027-01-02",
+      "expire_le": "2027-01-16",
+      "verifie": true,
+      "source_url": "https://apply.workable.com/apave-cameroun",
+      "source_domaine": "apply.workable.com",
+      "methode_verif": "auto",
+      "verifie_le": "2027-01-02",
+      "ajoute_par": "veille-auto",
+      "profil_international": false,
+      "lien_relais": "https://cm.minajobs.net/emplois/apave-cameroun-recrute-03-postes-dans-le-secteur-financier-a-douala-52464"
     },
     {
       "id": "veille-c945e87916",
